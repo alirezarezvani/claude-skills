@@ -24,7 +24,7 @@ per-run **state file** (the single source of truth; a fresh session resumes from
 ## Quick start
 
 ```bash
-# 0. Pick the manifest (20 per-domain + the cross-domain chrome bundle under assets/harnesses/, e.g. engineering-team.json)
+# 0. Pick the manifest (20 per-domain + the cross-domain chrome, claude-code and spreadsheet bundles under assets/harnesses/, e.g. engineering-team.json)
 ls assets/harnesses/
 
 # 1. Compile the goal (refuses vague goals with exit 3 + forcing questions)
@@ -55,8 +55,13 @@ python3 scripts/harness_manifest_builder.py --domain engineering-team \
   --repo-root <repo-root> --out-dir assets/harnesses --no-timestamp
 ```
 
-The `chrome` bundle spans domains (every skill that drives a browser); its `sources` field
-lists the folders to pass back as `--include`:
+The `chrome` bundle (every skill that drives a browser), the `claude-code` bundle (every
+skill that configures or inspects Claude Code itself: settings, hooks, CLAUDE.md and
+auto-memory, skills, Agent-tool subagents, Workflow scripts, session transcripts) and the
+`spreadsheet` bundle (every skill whose tools read or write tabular data: Google Sheets and
+CSV exports from finance, CRM, billing, analytics and support tools; no tool reads `.xlsx`
+directly, so export the sheet to CSV first) span domains; a bundle's `sources` field lists
+the folders to pass back as `--include`:
 
 ```bash
 python3 scripts/harness_manifest_builder.py --bundle chrome \

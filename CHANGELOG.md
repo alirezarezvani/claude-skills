@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **agent-harness:** a `chrome` harness manifest bundling every skill that drives a browser (browser-automation, full-page-screenshot, playwright-pro, design-qa, demo-video, notebooklm), so `/cs-harness chrome <goal>` works across domains. `harness_manifest_builder.py` gains `--bundle NAME --include PATH` to build such cross-domain manifests.
+
 ## [2.14.18] - 2026-11-27 — EU regulatory refresh and database-schema-designer fixes
 
 The regulatory skills are checked again against the Official Journal as of 26 November 2026: the EU AI Act

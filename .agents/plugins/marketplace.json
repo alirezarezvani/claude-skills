@@ -309,7 +309,7 @@
       },
       "category": "development",
       "description": "48 advanced engineering skills: agent designer, agent workflow designer, RAG architect, database designer + schema designer + SQL assistant, migration architect, observability designer, dependency auditor, changelog generator, API design reviewer, API test suite builder, CI/CD pipeline builder, MCP server builder, skill security auditor, skill tester, performance profiler, focused-fix, browser-automation, full-page-screenshot, git-worktree-manager, monorepo-navigator, codebase-onboarding, interview-system-designer, runbook-generator, spec-driven-workflow, secrets-vault-manager, env-secrets-manager, pr-review-expert, self-eval, tc-tracker, feature-flags-architect, kubernetes-operator, chaos-engineering, ship-gate, slo-architect, tech-debt-tracker, agent-regression-evals, coding-agent-rollout, commit-craft, agent-run-forensics, i18n-localization, mobile-release, cloud-finops and game-universe-studio.",
-      "version": "2.14.23",
+      "version": "2.14.24",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -483,7 +483,7 @@
       },
       "category": "finance",
       "description": "4 finance skills: financial analyst (ratio analysis, DCF valuation, budgeting, forecasting), SaaS metrics coach (ARR, MRR, churn, CAC, LTV, NRR, Quick Ratio, projections), business investment advisor, and month-end close (close calendar, reconciliation proof, flux gate). 10 Python automation tools.",
-      "version": "2.14.16",
+      "version": "2.14.17",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1291,7 +1291,7 @@
       },
       "category": "development",
       "description": "Turn any domain folder of skills into a bounded agentic loop: a manifest builder inventories a domain's skills/tools/checks, a goal compiler turns a goal into a verifiable task plan (refusing vague goals with forcing questions), and a JSON-backed loop controller drives execute->verify->close with retry caps, controller-run verification (no verification theater), human escalation on exhausted budgets, and a close gate that refuses while any task is unverified or unwaived. Ships 3 stdlib Python tools, 18 committed per-domain harness manifests + JSON schema, 3 references citing the 2024-2026 agent-harness canon (Anthropic long-running harnesses, verifier's law, SWE-agent, Ralph loop, Cognition), harness-runner agent + /cs-harness command. Use when an agent or subagent should pick up a goal, define its tasks, complete and verify them, and close the loop.",
-      "version": "2.14.11",
+      "version": "2.14.12",
       "author": {
         "name": "Alireza Rezvani"
       },

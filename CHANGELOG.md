@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **agent-harness:** a `chrome` harness manifest bundling every skill that drives a browser (browser-automation, full-page-screenshot, playwright-pro, design-qa, demo-video, notebooklm), so `/cs-harness chrome <goal>` works across domains. `harness_manifest_builder.py` gains `--bundle NAME --include PATH` to build such cross-domain manifests. (#1185 via our triage PR, thanks @whatthetaff)
+
+### Changed
+- **passive-deal-screener:** the verdict test now runs in a written order (uncurable GP-behavior or structural RED → Pass; essential disclosures mostly missing → Pass as presented; else a merits verdict with conditions), an unstated loan maturity is probed rather than assumed (`GEN-09`, `EQUITY-07` only on a stated refi plan), the not-investment-advice notice is its own paragraph under every verdict and a `notice` field in JSON, and private-credit funds route to the `HML-` flags too. Two new eval fixtures and a refreshed equity example (#1188 via our triage PR, thanks @dhoovDB).
+
 ## [2.14.18] - 2026-11-27 — EU regulatory refresh and database-schema-designer fixes
 
 The regulatory skills are checked again against the Official Journal as of 26 November 2026: the EU AI Act

@@ -24,7 +24,7 @@ per-run **state file** (the single source of truth; a fresh session resumes from
 ## Quick start
 
 ```bash
-# 0. Pick the domain manifest (20 committed under assets/harnesses/, e.g. engineering-team.json)
+# 0. Pick the manifest (20 per-domain + the cross-domain chrome bundle under assets/harnesses/, e.g. engineering-team.json)
 ls assets/harnesses/
 
 # 1. Compile the goal (refuses vague goals with exit 3 + forcing questions)
@@ -52,6 +52,15 @@ Regenerate a manifest after skills change (diff-stable, CI-checkable):
 
 ```bash
 python3 scripts/harness_manifest_builder.py --domain engineering-team \
+  --repo-root <repo-root> --out-dir assets/harnesses --no-timestamp
+```
+
+The `chrome` bundle spans domains (every skill that drives a browser); its `sources` field
+lists the folders to pass back as `--include`:
+
+```bash
+python3 scripts/harness_manifest_builder.py --bundle chrome \
+  $(jq -r '.sources[] | "--include " + .' assets/harnesses/chrome.json) \
   --repo-root <repo-root> --out-dir assets/harnesses --no-timestamp
 ```
 

@@ -89,5 +89,8 @@ repo's `derive_counters.py --check` discipline.
 2. Regenerate the manifest:
    `python3 scripts/harness_manifest_builder.py --domain <domain> --repo-root . --out-dir assets/harnesses --no-timestamp`
    (run from this skill's directory).
+   For a cross-domain bundle (e.g. `chrome`, every browser-driving skill), name it and list
+   its folders: `--bundle chrome --include engineering/skills/browser-automation --include
+   engineering-team/playwright-pro ...`. The bundle manifest records them in `sources`.
 3. The richer the skill's tools and `--sample` support, the more executable checks its tasks
    get for free — `manual-evidence` tasks are the fallback, not the goal.

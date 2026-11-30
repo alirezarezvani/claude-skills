@@ -1,0 +1,15 @@
+{
+  "name": "figure-view",
+  "description": "Cmd+click a local figure link in the Herdr app to view it enlarged in a split pane beside the session: zoom, pan, fit, full pane. Installs the figure-view app mod and adds browser zoom controls to HTML diagrams.",
+  "version": "2.14.19",
+  "author": {
+    "name": "whatthetaff",
+    "url": "https://github.com/whatthetaff"
+  },
+  "homepage": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/figure-view",
+  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "skills": [
+    "./"
+  ]
+}

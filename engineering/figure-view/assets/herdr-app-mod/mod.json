@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "link_handlers": [
+    { "kind": "file", "pattern": "(?i)\\.(html?|svg|png|jpe?g|gif|webp)$" }
+  ]
+}

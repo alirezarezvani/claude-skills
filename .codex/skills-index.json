@@ -1281,7 +1281,7 @@
       "name": "figure-view",
       "source": "../../engineering/figure-view",
       "category": "engineering-advanced",
-      "description": "Use when an agent delivers a diagram, chart or image file to a person working in the Herdr desktop app, or when the person asks to enlarge, zoom or view figures in the terminal instead of the browser. Installs and drives the figure-view app mod: a Cmd+click on a file:// figure link (html, svg, png, jpg, gif, webp) opens it enlarged in a split pane beside the session, with zoom, pan, fit and full-pane controls. Also adds browser zoom controls to HTML diagrams. Not for drawing the diagram itself."
+      "description": "Use when an agent produces or hands over a diagram, chart, screenshot or other image file: render HTML, SVG, PNG, JPG, GIF or WebP figures to a PNG the agent can look at before claiming the figure is right, deliver figures as file:// links with browser zoom controls instead of inline previews that cannot be enlarged, and show them enlarged in the terminal with zoom, pan and fit. Standard-library scripts plus a local Chrome, Chromium or Edge; the viewer works in Kitty-graphics terminals (kitty, Ghostty, WezTerm, Konsole, herdr). Not for designing the figure itself."
     },
     {
       "name": "focused-fix",

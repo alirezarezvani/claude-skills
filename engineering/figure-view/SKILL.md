@@ -1,9 +1,9 @@
 ---
 name: figure-view
-description: "Use when an agent delivers a diagram, chart or image file to a person working in the Herdr desktop app, or when the person asks to enlarge, zoom or view figures in the terminal instead of the browser. Installs and drives the figure-view app mod: a Cmd+click on a file:// figure link (html, svg, png, jpg, gif, webp) opens it enlarged in a split pane beside the session, with zoom, pan, fit and full-pane controls. Also adds browser zoom controls to HTML diagrams. Not for drawing the diagram itself."
+description: "Use when an agent produces or hands over a diagram, chart, screenshot or other image file: render HTML, SVG, PNG, JPG, GIF or WebP figures to a PNG the agent can look at before claiming the figure is right, deliver figures as file:// links with browser zoom controls instead of inline previews that cannot be enlarged, and show them enlarged in the terminal with zoom, pan and fit. Standard-library scripts plus a local Chrome, Chromium or Edge; the viewer works in Kitty-graphics terminals (kitty, Ghostty, WezTerm, Konsole, herdr). Not for designing the figure itself."
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   author: whatthetaff
   category: engineering
   updated: 2026-12-01
@@ -11,84 +11,82 @@ metadata:
 
 # Figure View
 
-Figures an agent produces are only useful if the person can read them. Inline chat previews are small and
-cannot be enlarged. This skill makes every delivered figure one click away from a full-size, zoomable view
-in a pane beside the session, and keeps a browser fallback for people outside the Herdr app.
+A figure is only finished when someone has looked at it. Agents write diagrams as HTML or SVG and never see
+them render; people get a thumbnail in chat they cannot enlarge. This skill closes both gaps with two
+standard-library scripts:
 
-Use it for any figure delivered as a file in the Herdr app. Do not use it to design the figure (that is
-the diagramming skill's job), for remote SSH terminals (their files are not on this machine), or for
-terminals other than the Herdr app (Ghostty, iTerm2, the herdr TUI), where the mod does not load.
+- `scripts/render_figure.py` turns any figure into a PNG, so the agent can open the picture and check it.
+- `scripts/view_figure.py` shows a figure enlarged in the terminal, with zoom, pan and fit.
+
+Do not use it to design the figure (use a diagram skill), for remote files the browser cannot read, or as a
+general image editor.
 
 ## Before starting
 
-Check what the machine already has instead of asking:
+Check the machine instead of asking:
 
 ```bash
-herdr-app status | jq '{layout, errors}'          # the app is running, and which layout is shown
-ls ~/.config/herdr-app/mods/figure-view            # the mod is installed
-python3 scripts/install_mod.py --dry-run --json   # what an install would change
+python3 scripts/render_figure.py --sample --json     # the script runs; no browser needed for this
+python3 scripts/render_figure.py fig.html --json     # a clear error names the fix if no Chrome is found
 ```
+
+HTML, SVG, JPG, GIF and WebP need a local Chrome, Chromium or Edge (found automatically, or set with
+`--browser` / `FIGURE_VIEW_BROWSER`). A PNG within the 4-megapixel cap needs nothing.
 
 ## Modes
 
-- **Deliver a figure** (default): the mod is installed; hand over a figure so it opens enlarged.
-- **Install**: copy the mod into the app, check it, confirm the layout routes links to it.
-- **Troubleshoot**: a click opens the browser, nothing opens, or the pane stays blank.
+- **Look** (default for agents): render the figure and inspect the PNG before saying it is done.
+- **Deliver**: hand the figure to the person so they can enlarge it.
+- **View**: show it enlarged in the person's terminal.
+- **Wire in**: connect the viewer to a harness's link clicks or panes.
+
+## Workflow: look at your own figure
+
+1. Write the figure to a stable absolute path, for example `/tmp/billing-architecture.html`.
+2. `python3 scripts/render_figure.py /tmp/billing-architecture.html --json` prints `{png, width, height}`.
+   Renders are cached until the file changes.
+3. Open the PNG with the harness's image reading and check it: labels clipped, arrows crossing nodes,
+   text too small, the legend cut off. Fix the source and render again. Never describe a figure you have
+   not looked at.
 
 ## Workflow: deliver a figure
 
-1. Write the figure to a stable absolute path, for example `/tmp/<topic>-architecture.html`. Prefer an
-   HTML diagram with an inline SVG, or a PNG; both render sharply.
-2. For HTML diagrams, paste [assets/enlarge-controls.html](assets/enlarge-controls.html) into the page
+1. For HTML diagrams, paste [assets/enlarge-controls.html](assets/enlarge-controls.html) into the page
    (style block in `<head>`, controls before the `.diagram-container`) and replace `SLUG` with the
-   diagram's slug. These CSS-only Normal / Fit screen / 2x / 3x controls serve the browser view and add no
-   script, so diagram validators that reject scripts still pass.
-3. In the reply, put the figure's `file://` URL on its own line and say "Cmd+click to view it beside
-   this session". Never send only an inline preview.
-4. To open it for the person without a click: `python3 ~/.config/herdr-app/mods/figure-view/open.py
-   /tmp/<topic>-architecture.html`. It splits the focused pane, or reuses the viewer pane if one is open.
+   diagram's slug. The CSS-only Normal / Fit screen / 2x / 3x buttons work in any browser and add no script.
+2. In the reply, put the figure's `file://` URL on its own line. Most terminals open it on a modified click.
+3. Offer the terminal view when the person works in a Kitty-graphics terminal (next workflow).
 
-## Workflow: install
+## Workflow: view in the terminal
 
-1. `python3 scripts/install_mod.py` copies the mod to `~/.config/herdr-app/mods/figure-view`
-   (`$HERDR_APP_HOME` if set) and runs `herdr-app check` on it. Exit `0` is clean; `1` lists warnings.
-2. The app adds the mod to a personal layout's `link_handlers` on first sight. If the script warns that
-   the layout does not list it, the layout is a shipped one: clone it (`herdr-app do layout.clone`) and add
-   `"figure-view"` to the clone's root `link_handlers`.
-3. Prove it before saying it works: run `open.py` on a real figure with `--pane <id>` from
-   `herdr-app ls`, then `herdr-app shot /tmp/shot.png` and look at the picture. Ask the person to
-   Cmd+click once, because only a person can click.
+```bash
+python3 scripts/view_figure.py /tmp/billing-architecture.html   # in a terminal pane or split
+```
 
-Remove it with `python3 scripts/install_mod.py --uninstall`.
+The viewer checks for Kitty graphics first. Without them it prints the rendered PNG's path and exits `1`,
+so the person can open it in an image viewer. Run it in a split pane beside the session where the harness
+allows, so the conversation stays visible.
+
+To keep one viewer and switch figures, start it with `--follow` and hand figures to it:
+
+```bash
+python3 scripts/view_figure.py --follow                          # the long-running viewer pane
+python3 scripts/view_figure.py --send /tmp/next-figure.png --json
+# {"sent": true, "viewer_running": true, "viewer_command": [".../python3", ".../view_figure.py", "--follow"]}
+```
+
+When `viewer_running` is false, start `viewer_command` in a new pane. That pair is the whole integration
+contract for a harness; see the README for a Herdr example.
 
 ## Example
-
-A delivery in the reply, after writing `/tmp/billing-architecture.html` with the enlarge controls:
 
 ```markdown
 The diagram shows the four billing services and the two queues between them.
 
 file:///tmp/billing-architecture.html
 
-Cmd+click the link to view it beside this session (wheel to zoom, drag to pan, `q` to close).
+Open it to zoom in, or view it here: python3 scripts/view_figure.py /tmp/billing-architecture.html
 ```
-
-Install and prove it on a fresh machine:
-
-```bash
-python3 scripts/install_mod.py --json | jq '{exit_code, warnings}'
-PANE=$(herdr-app status | jq -r .focused_pane)
-python3 ~/.config/herdr-app/mods/figure-view/open.py /tmp/billing-architecture.html --pane "$PANE"
-herdr-app shot /tmp/figure-view-check.png   # look at it: the figure sits right of the session
-```
-
-## How it works
-
-`mod.json` claims local figure links; on a Cmd+click the app calls `link.js`, which runs `open.py`. That
-validates the path, reuses or splits the viewer pane with `herdr-app do pane.split`, and renders the figure
-to PNG in a detached child (headless Chrome for HTML and SVG, capped at 4 megapixels). `viewer.py` draws it
-with the Kitty graphics protocol and zooms by changing only the placement's crop rectangle, so the image is
-sent once. Links it will not take exit with code 2 and fall through to the next handler or the system opener.
 
 ## Viewer controls
 
@@ -97,52 +95,52 @@ sent once. Links it will not take exit with code 2 and fall through to the next 
 | `[ - ]` `[ + ]`, `+` `-`, wheel at the pointer | Zoom between fit (100%) and 800% |
 | `[ Fit ]`, `0`, double-click | Back to fit (double-click toggles fit and 200% at the pointer) |
 | Drag, arrows, `h j k l` | Pan; the figure always covers the frame |
-| `[ Full pane ]`, `z` | Toggle the pane to fill the window |
 | `[ Open in browser ]`, `o` | The original file in the default browser |
-| `[ Close ]`, `q`, Esc | Close the pane |
+| `r` | Render again |
+| `[ Close ]`, `q`, Esc | Close the viewer |
 
 ## Troubleshoot
 
 | Symptom | Cause and fix |
 | --- | --- |
-| A click opens Safari | The layout does not list `figure-view` in `link_handlers`, or the click used Ctrl (in the app on macOS the modifier is Cmd) |
-| Nothing opens | `herdr-app status` shows a load error; `~/.local/state/figure-view/figure-view.log` holds the reason |
-| Pane opens, image never appears | No Chrome, Edge or Chromium for HTML/SVG, or herdr refused the image; the pane and the log say which |
-| Viewer opened from the `herdr` CLI is invisible | Those panes belong to the herdr TUI session; use `open.py`, which drives the app |
+| `No Chrome, Chromium or Edge found` | Install one, or pass `--browser` / set `FIGURE_VIEW_BROWSER` to its executable |
+| Viewer prints a PNG path and exits 1 | The terminal has no Kitty graphics; open the PNG, or use kitty, Ghostty, WezTerm or Konsole |
+| Pane shows "could not draw the image" | The terminal refused the image size; set `FIGURE_VIEW_MAX_PIXELS` lower (default 4000000) |
+| Web fonts missing in the PNG | The render had no network; the figure falls back to system fonts |
 
-Platform details, rendering limits and the security model: [references/design.md](references/design.md).
+Rendering limits, the security model and terminal quirks: [references/design.md](references/design.md).
 
 ## Anti-patterns
 
+- **Claiming a figure looks right without rendering it.** Look at the PNG first.
 - **Delivering only an inline image.** Chat previews cannot be enlarged; always give the `file://` URL.
-- **Telling the person to Ctrl+click in the Herdr app on macOS.** That goes to the system opener.
-- **Splitting panes with the `herdr` CLI from the app.** They exist in the TUI session and never show.
-- **Claiming the figure renders without `herdr-app shot`.** Reading the pane's text cannot see images.
-- **Editing the shipped layouts or cockpit's own mods.** Clone a layout; leave other mods alone.
-- **Rendering with page scripts enabled.** Clicked pages are untrusted; keep the CSP wrapper.
+- **Rendering untrusted pages with scripts on.** Keep the script-blocking wrapper; never pass pages to a
+  browser that runs their code.
+- **Starting a new viewer for every figure.** Use `--follow` and `--send` so one pane switches figures.
+- **Editing the cached PNG.** Fix the source; the cache follows it.
 
 ## Proactive Triggers
 
-- An agent writes a diagram, chart or screenshot to a file for the person to read.
-- The person squints at or asks to enlarge an inline preview.
-- A Cmd+click on a figure opens the browser when the person wanted it beside the session.
-- A diagram skill produces HTML that will be viewed both in the terminal and in a browser.
-- Several figures are delivered in one session (one reused viewer pane, not a pane per figure).
+- An agent writes a diagram, chart or screenshot to a file and is about to describe it.
+- The person squints at, or asks to enlarge, an inline preview.
+- A diagram skill produces HTML that will be viewed both in a browser and in the terminal.
+- Several figures are delivered in one session (one `--follow` viewer, not one per figure).
+- A figure's labels or layout were changed and need a visual re-check.
 
 ## Output Artifacts
 
 | Artifact | Where |
 | --- | --- |
-| Installed mod | `~/.config/herdr-app/mods/figure-view/` |
-| Figure file with browser zoom controls | the path given in the reply |
+| Rendered PNG | `render_figure.py --json` prints its path (cache in `~/.cache/figure-view/renders/`) |
+| Figure with browser zoom controls | the HTML path given in the reply |
 | `file://` link on its own line | the reply |
-| Rendered PNG cache and log | `~/.local/state/figure-view/` |
-| Install report | `python3 scripts/install_mod.py --json` |
+| Enlarged terminal view | a pane running `view_figure.py` |
+| Viewer state and log | `~/.cache/figure-view/` |
 
 ## Related Skills
 
-- `diagramming-processes` and other diagram skills: use them to design the figure; use figure-view to
-  deliver it. Not a replacement for either.
-- `chart-designer`: use it for chart configs; render the chart to PNG or HTML, then deliver it here.
-- `readme-polish`: use it for figures embedded in a README on GitHub; figure-view only covers local viewing.
-- `demo-video`: use it for motion; figure-view shows still images and animated GIFs only as a first frame.
+- `diagramming-processes` and other diagram skills: use them to design the figure; use figure-view to check
+  and deliver it. Not a replacement for either.
+- `chart-designer`: use it for chart configs; render the chart's HTML here to check it.
+- `readme-polish`: use it for figures inside a README on GitHub; figure-view covers local viewing only.
+- `demo-video`: use it for motion; figure-view shows still images (an animated GIF shows its first frame).

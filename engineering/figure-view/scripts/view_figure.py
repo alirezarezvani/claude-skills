@@ -32,6 +32,7 @@ import termios
 import threading
 import time
 import tty
+import zlib
 from pathlib import Path
 
 # Same location rule as render_figure.py, which this script runs as a separate process.
@@ -41,7 +42,6 @@ RENDER_SCRIPT = Path(__file__).resolve().parent / "render_figure.py"
 CURRENT_FILE = HOME / "current.json"        # the figure a --follow viewer shows
 VIEWER_FILE = HOME / "viewer.json"          # the pid of the running --follow viewer
 LOG_FILE = HOME / "figure-view.log"
-SAMPLE_PNG = "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPY76oAAALrASXKcoflAAAAAElFTkSuQmCC"  # 1x1, for --sample
 IMAGE_ID = 100_000 + os.getpid() % 1_000_000   # image ids are not scoped to one pane in multiplexers
 PLACEMENT_ID = 1
 TOOLBAR_ROWS = 2                 # buttons, then a rule; both rows are the buttons' hit area (>= 24 px tall)
@@ -55,6 +55,14 @@ PAN_FRACTION = 0.15
 MOUSE_RE = re.compile(rb"\x1b\[<(\d+);(\d+);(\d+)([Mm])")
 CSI_RE = re.compile(rb"\x1b\[([0-9;?]*)([A-Za-z~])")
 CELL_RE = re.compile(rb"\x1b\[6;(\d+);(\d+)t")
+
+
+def sample_png() -> bytes:
+    """A 1 x 1 PNG built from its chunks, for --sample."""
+    def chunk(kind: bytes, data: bytes) -> bytes:
+        return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data) & 0xFFFFFFFF)
+    return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", 1, 1, 8, 2, 0, 0, 0))
+            + chunk(b"IDAT", zlib.compress(b"\x00\xbf\x45\x20")) + chunk(b"IEND", b""))
 
 
 class FigureError(Exception):
@@ -574,7 +582,7 @@ def main() -> int:
         CURRENT_FILE = Path(sample_dir.name) / "current.json"      # never touch a real viewer's state
         VIEWER_FILE = Path(sample_dir.name) / "viewer.json"
         args.send = str(Path(sample_dir.name) / "sample.png")
-        Path(args.send).write_bytes(base64.b64decode(SAMPLE_PNG))
+        Path(args.send).write_bytes(sample_png())
     if args.send:
         result, code = send(args.send)
         if args.json:

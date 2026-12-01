@@ -309,28 +309,36 @@ jobs:
               body += '\n' + fs.readFileSync('${{ steps.internal.outputs.internal_report }}', 'utf8');
             } catch (e) {}
 
-            const { data: comments } = await github.rest.issues.listComments({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              issue_number: context.issue.number,
-            });
-            const marker = '## 📊 Skill Quality Review';
-            const existing = comments.find(c => c.body.includes(marker));
-
-            if (existing) {
-              await github.rest.issues.updateComment({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                comment_id: existing.id,
-                body: body,
-              });
-            } else {
-              await github.rest.issues.createComment({
+            // Pull requests from forks get a read-only token, so commenting fails with 403.
+            // Put the report in the job summary instead of failing the check.
+            try {
+              const { data: comments } = await github.rest.issues.listComments({
                 owner: context.repo.owner,
                 repo: context.repo.repo,
                 issue_number: context.issue.number,
-                body: body,
               });
+              const marker = '## 📊 Skill Quality Review';
+              const existing = comments.find(c => c.body.includes(marker));
+
+              if (existing) {
+                await github.rest.issues.updateComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  comment_id: existing.id,
+                  body: body,
+                });
+              } else {
+                await github.rest.issues.createComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: context.issue.number,
+                  body: body,
+                });
+              }
+            } catch (error) {
+              if (error.status !== 403) throw error;
+              core.notice('No permission to comment (pull request from a fork); the report is in the job summary.');
+              await core.summary.addRaw(body).write();
             }
 
       - name: Fail on low quality or security issues

@@ -1,6 +1,6 @@
 # figure-view
 
-Cmd+click a local figure link in the [Herdr](https://herdr.dev) desktop app and the figure opens enlarged in
+Cmd+click a local figure link in the Herdr desktop app and the figure opens enlarged in
 a split pane beside the session, instead of the browser. The pane zooms, pans, fits and fills the window.
 
 - Takes `file://` links to `.html`, `.svg`, `.png`, `.jpg`, `.gif` and `.webp` files on this machine.

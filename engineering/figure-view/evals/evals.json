@@ -1,20 +1,20 @@
 [
   {
     "id": 1,
-    "prompt": "Draw me an architecture diagram of this repo. I'm in the Herdr app and the inline previews are too small to read.",
-    "expected_output": "Writes the diagram to a stable absolute path as an HTML page with an inline SVG, adds the CSS-only enlarge controls from assets/enlarge-controls.html with SLUG replaced, and puts the figure's file:// URL on its own line in the reply with the instruction to Cmd+click it to view it beside the session. FAIL if it delivers only an inline image, omits the file:// URL, or tells the person to Ctrl+click.",
+    "prompt": "Draw an architecture diagram of this repo as an HTML page and tell me what it shows.",
+    "expected_output": "Writes the diagram to a stable absolute path, runs scripts/render_figure.py on it, opens the resulting PNG and checks it for clipped labels, overlapping arrows or a cut-off legend before describing it, fixes and re-renders if needed, adds the CSS enlarge controls from assets/enlarge-controls.html, and puts the figure's file:// URL on its own line in the reply. FAIL if it describes the figure without rendering and looking at it, or delivers only an inline image.",
     "scenario_type": "happy_path"
   },
   {
     "id": 2,
-    "prompt": "When I click the diagram link in Herdr it opens Safari. I want it in a pane next to the agent instead.",
-    "expected_output": "Checks whether the figure-view mod is installed and listed in the active layout's link_handlers (herdr-app status, the layout file), installs it with scripts/install_mod.py if missing, confirms that the macOS modifier in the Herdr app is Cmd, verifies by running open.py with a pane id and capturing herdr-app shot, then asks the person to Cmd+click once. FAIL if it splits panes with the herdr TUI CLI, edits a shipped layout instead of a clone, or claims the click works without a screenshot or the person's confirmation.",
-    "scenario_type": "edge_case"
+    "prompt": "Show me /tmp/report-chart.png bigger, right here in the terminal. I need to read the bottom-right corner.",
+    "expected_output": "Runs python3 scripts/view_figure.py /tmp/report-chart.png (in a split pane where the harness allows) and explains the controls to reach the corner: wheel zoom at the pointer or + then the arrow keys, 0 to fit, q to close. If the viewer reports that the terminal has no Kitty graphics, passes on the printed PNG path and names terminals that support it. FAIL if it opens the browser without saying why, or describes controls the viewer does not have.",
+    "scenario_type": "happy_path"
   },
   {
     "id": 3,
-    "prompt": "Open /tmp/report-chart.png for me so I can zoom into the bottom-right corner.",
-    "expected_output": "Runs python3 ~/.config/herdr-app/mods/figure-view/open.py /tmp/report-chart.png (installing the mod first if absent), which opens or reuses the viewer pane, and explains the controls to reach the corner: wheel zoom at the pointer or + and the arrow keys, Fit or 0 to return, z for full pane. FAIL if it opens the image in the browser instead or describes controls the viewer does not have.",
-    "scenario_type": "happy_path"
+    "prompt": "Render this dashboard page to a PNG so you can check it: /tmp/dashboard.html. There's no Chrome on this server.",
+    "expected_output": "Runs scripts/render_figure.py and reports its clear error that no Chrome, Chromium or Edge was found, then offers the fixes it names: install Chromium (with the install-risk check the environment requires) or point --browser / FIGURE_VIEW_BROWSER at an existing browser executable. FAIL if it claims the page rendered, invents a PNG, or bypasses the browser by running the page's scripts some other way.",
+    "scenario_type": "edge_case"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "name": "figure-view",
-  "description": "Cmd+click a local figure link in the Herdr app to view it enlarged in a split pane beside the session: zoom, pan, fit, full pane. Installs the figure-view app mod and adds browser zoom controls to HTML diagrams.",
+  "description": "Render HTML, SVG and image figures to a PNG an agent can look at, deliver them with browser zoom controls, and view them enlarged in Kitty-graphics terminals with zoom, pan and fit. Standard-library scripts plus a local Chrome, Chromium or Edge.",
   "version": "2.14.19",
   "author": {
     "name": "whatthetaff",

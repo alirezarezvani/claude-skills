@@ -1,32 +1,48 @@
 #!/usr/bin/env python3
-"""Figure viewer pane: shows the figure named in current.json, enlarged, with zoom and pan.
+"""View a figure enlarged in the terminal: zoom, pan and fit, drawn with the Kitty graphics protocol.
 
-Drawn with the Kitty graphics protocol in a Herdr app terminal. Zooming and panning only change the placement's
-source rectangle, so the image is transmitted once and never re-encoded.
+Works in terminals that speak the Kitty graphics protocol (kitty, Ghostty, WezTerm, Konsole, herdr). In any
+other terminal it prints the rendered PNG's path instead.
+
+  view_figure.py FIGURE          show it here (path or file:// URL)
+  view_figure.py --follow        show whatever the last --send named, and switch when it changes
+  view_figure.py --send FIGURE   hand a figure to a running --follow viewer; the JSON says whether one runs
+                                 and gives the command that starts one
 
 Mouse: toolbar buttons, wheel zooms at the pointer, drag pans, double-click toggles fit / 200%.
-Keys:  + - zoom, 0 fit, arrows or h j k l pan, z full pane, o open in browser, r re-render, q or Esc close.
+Keys:  + - zoom, 0 fit, arrows or h j k l pan, o open in browser, r re-render, q or Esc close.
+Exit codes: 0 done; 1 the terminal cannot show images (the PNG path is printed); 2 failed.
 """
 from __future__ import annotations
 
 import argparse
 import base64
 import fcntl
+import json
 import os
 import re
 import select
+import shutil
 import signal
 import struct
 import subprocess
 import sys
+import tempfile
 import termios
+import threading
 import time
 import tty
 from pathlib import Path
 
-import figure
-
-IMAGE_ID = 100_000 + os.getpid() % 1_000_000   # unique per viewer: ids are not scoped to one pane
+# Same location rule as render_figure.py, which this script runs as a separate process.
+HOME = Path(os.environ.get("FIGURE_VIEW_HOME")
+            or Path(os.environ.get("XDG_CACHE_HOME") or Path.home() / ".cache") / "figure-view")
+RENDER_SCRIPT = Path(__file__).resolve().parent / "render_figure.py"
+CURRENT_FILE = HOME / "current.json"        # the figure a --follow viewer shows
+VIEWER_FILE = HOME / "viewer.json"          # the pid of the running --follow viewer
+LOG_FILE = HOME / "figure-view.log"
+SAMPLE_PNG = "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPY76oAAALrASXKcoflAAAAAElFTkSuQmCC"  # 1x1, for --sample
+IMAGE_ID = 100_000 + os.getpid() % 1_000_000   # image ids are not scoped to one pane in multiplexers
 PLACEMENT_ID = 1
 TOOLBAR_ROWS = 2                 # buttons, then a rule; both rows are the buttons' hit area (>= 24 px tall)
 STATUS_ROWS = 1
@@ -41,8 +57,93 @@ CSI_RE = re.compile(rb"\x1b\[([0-9;?]*)([A-Za-z~])")
 CELL_RE = re.compile(rb"\x1b\[6;(\d+);(\d+)t")
 
 
+class FigureError(Exception):
+    """A problem the person should see, worded for them."""
+
+
+def render(target: str, *options: str) -> dict:
+    """Run render_figure.py (argv list, no shell) and return its JSON; its error message becomes FigureError."""
+    try:
+        result = subprocess.run([sys.executable, str(RENDER_SCRIPT), target, *options, "--json"],
+                                capture_output=True, text=True, timeout=120)
+        data = json.loads(result.stdout)
+    except subprocess.TimeoutExpired as error:
+        raise FigureError("Rendering took longer than 120 s.") from error
+    except ValueError as error:
+        raise FigureError(result.stderr.strip()[-300:] or "render_figure.py gave no answer") from error
+    if "error" in data:
+        raise FigureError(data["error"])
+    return data
+
+
+def png_size(path: Path) -> tuple[int, int]:
+    with path.open("rb") as handle:
+        header = handle.read(24)
+    if header[:8] != b"\x89PNG\r\n\x1a\n" or header[12:16] != b"IHDR":
+        raise FigureError(f"{path.name} is not a valid PNG.")
+    return struct.unpack(">II", header[16:24])
+
+
+def open_externally(path: Path) -> None:
+    """The platform's own opener: the default browser for HTML, the image viewer for pictures."""
+    opener = shutil.which("open") if sys.platform == "darwin" else shutil.which("xdg-open")
+    if opener:
+        subprocess.run([opener, str(path)], capture_output=True, timeout=15)
+
+
+def log(message: str) -> None:
+    HOME.mkdir(parents=True, exist_ok=True)
+    with LOG_FILE.open("a", encoding="utf-8") as handle:
+        handle.write(message.rstrip() + "\n")
+
+
+def write_json(path: Path, data: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(".tmp")
+    temporary.write_text(json.dumps(data), encoding="utf-8")
+    temporary.replace(path)            # atomic, so a reader never sees half a file
+
+
+def read_json(path: Path) -> dict:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def viewer_running() -> bool:
+    try:
+        pid = int(read_json(VIEWER_FILE).get("pid", 0))
+        if pid <= 0:              # kill(0) would signal our own process group and always succeed
+            return False
+        os.kill(pid, 0)
+        return True
+    except (OSError, ValueError):
+        return False
+
+
+def terminal_shows_images(fd: int) -> bool:
+    """Transmit a 1x1 image, then ask for the device attributes every terminal answers.
+
+    A graphics reply means support; the attributes reply alone means none. A real transmit, not the spec's
+    a=q query: herdr answers transmits but ignores queries. Waits a little past the attributes reply in
+    case a terminal answers out of order, then deletes the probe image.
+    """
+    out = sys.stdout.fileno()
+    os.write(out, b"\x1b_Gi=31,s=1,v=1,a=t,t=d,f=24;AAAA\x1b\\\x1b[c")
+    reply, deadline = b"", time.monotonic() + 1.0
+    while time.monotonic() < deadline and b"\x1b_Gi=31" not in reply:
+        if select.select([fd], [], [], 0.05)[0]:
+            reply += os.read(fd, 4096)
+            if re.search(rb"\x1b\[\?[0-9;]*c", reply):
+                deadline = min(deadline, time.monotonic() + 0.2)
+    os.write(out, b"\x1b_Ga=d,d=I,i=31,q=2\x1b\\")
+    return b"\x1b_Gi=31;OK" in reply
+
+
 class Viewer:
-    def __init__(self) -> None:
+    def __init__(self, browser: str | None) -> None:
+        self.browser = browser
         self.fd = sys.stdin.fileno()
         self.out = sys.stdout.buffer
         self.rows = self.cols = 0
@@ -61,6 +162,8 @@ class Viewer:
         self.state_stamp = None
         self.source_stamp = None
         self.message = ""
+        self.rendering: threading.Thread | None = None
+        self.rendered: tuple[Path, dict | None, str] | None = None
         self.dirty = True
         self.running = True
         self.pending = b""
@@ -82,8 +185,6 @@ class Viewer:
             self.cell_known = True
 
     def enter(self) -> None:
-        self.saved_tty = termios.tcgetattr(self.fd)
-        tty.setraw(self.fd)
         # Alternate screen, hidden cursor, button + drag mouse reports in SGR form, then ask for the cell size.
         self.write("\x1b[?1049h\x1b[?25l\x1b[?1000h\x1b[?1002h\x1b[?1006h\x1b[16t")
         self.flush()
@@ -92,17 +193,16 @@ class Viewer:
         self.write(f"\x1b_Ga=d,d=I,i={IMAGE_ID},q=2\x1b\\")
         self.write("\x1b[?1006l\x1b[?1002l\x1b[?1000l\x1b[?25h\x1b[?1049l")
         self.flush()
-        termios.tcsetattr(self.fd, termios.TCSADRAIN, self.saved_tty)
 
     # ------------------------------------------------------------ image
 
     def load(self, png: Path) -> None:
-        width, height = figure.png_size(png)
+        width, height = png_size(png)
         data = base64.standard_b64encode(png.read_bytes())
         if self.png:
             self.write(f"\x1b_Ga=d,d=I,i={IMAGE_ID},q=2\x1b\\")   # free the previous figure's pixels
-        # Clear old text now, before the upload: herdr drops image data that has no placement when the screen
-        # is cleared, so draw() never clears the whole screen while a figure is loaded.
+        # Clear old text before the upload: herdr drops image data that has no placement when the screen is
+        # cleared, so draw() never clears the whole screen while a figure is loaded.
         self.write("\x1b[H\x1b[2J")
         chunk = 4096
         for start in range(0, len(data), chunk):
@@ -190,17 +290,16 @@ class Viewer:
     # ------------------------------------------------------------ drawing
 
     def toolbar(self) -> tuple[list[tuple[str, str]], tuple[str, str], int]:
-        """Pick the widest toolbar that fits: full labels, then short ones, then drop the least needed buttons."""
+        """Pick the widest toolbar that fits: full labels, then short ones, then drop Open; Close always stays."""
         percent = f"{round(self.zoom * 100):>4}%"
         state = " fit" if abs(self.zoom - 1.0) < 1e-6 else "    "
         zoom_label = (f"{percent}{state}", "")       # fixed width, so buttons never shift under the pointer
         close = ("[ Close ]", "close")
         full = [("[ - ]", "zoom_out"), zoom_label, ("[ + ]", "zoom_in"), ("[ Fit ]", "fit"),
-                ("[ Full pane ]", "pane_zoom"), ("[ Open in browser ]", "open")]
-        short = [("[ - ]", "zoom_out"), zoom_label, ("[ + ]", "zoom_in"), ("[ Fit ]", "fit"),
-                 ("[ Full ]", "pane_zoom"), ("[ Open ]", "open")]
+                ("[ Open in browser ]", "open")]
+        short = [("[ - ]", "zoom_out"), zoom_label, ("[ + ]", "zoom_in"), ("[ Fit ]", "fit"), ("[ Open ]", "open")]
         room = self.cols - 2 - len(close[0]) - 2
-        for items in (full, short, short[:5], short[:4]):
+        for items in (full, short, short[:4], short[:3]):
             for gap in (2, 1):
                 if sum(len(label) for label, _ in items) + gap * (len(items) - 1) <= room:
                     return items, close, gap
@@ -229,14 +328,13 @@ class Viewer:
         # The title rides in the rule under the buttons, so the buttons keep the full width.
         room = max(0, self.cols - 6)
         title = name if len(name) <= room else name[: max(0, room - 1)] + "…"
-        rule = "─" * max(0, self.cols - len(title) - 4)
-        self.write(f"\x1b[2;1H\x1b[2m──\x1b[0m {title} \x1b[2m{rule}\x1b[0m")
+        self.write(f"\x1b[2;1H\x1b[2m──\x1b[0m {title} \x1b[2m{'─' * max(0, self.cols - len(title) - 4)}\x1b[0m")
         if self.message:
             hint = self.message
         else:
             hint = ""
             for item in ("q close", "+ - zoom", "0 fit", "drag or arrows pan", "wheel zooms at pointer",
-                         "double-click 200%", "z full pane", "o open in browser"):
+                         "double-click 200%", "o open in browser"):
                 candidate = f"{hint} · {item}" if hint else item
                 if len(candidate) > self.cols - 2:
                     break
@@ -246,33 +344,57 @@ class Viewer:
             self.place()
         else:
             image_rows, _, _ = self.area()
-            text = (self.message or (f"Rendering {name}…" if self.source else "No figure yet"))[: self.cols - 2]
+            text = (self.message or (f"Rendering {name}…" if self.source else "Waiting for a figure"))
+            text = text[: self.cols - 2]
             self.write(f"\x1b[{TOOLBAR_ROWS + image_rows // 2 + 1};{max(1, (self.cols - len(text)) // 2 + 1)}H{text}")
         self.flush()
 
-    # ------------------------------------------------------------ state files
+    # ------------------------------------------------------------ figures
+
+    def start_render(self, source: Path) -> None:
+        """Render in a thread so the pane stays responsive; poll() picks the result up."""
+        def work() -> None:
+            try:
+                options = ("--browser", self.browser) if self.browser else ()
+                result = render(str(source), *options)
+                self.rendered = (source, result, "")
+            except (FigureError, OSError) as error:
+                log(f"render {source}: {error}")
+                self.rendered = (source, None, str(error))
+        self.source, self.source_stamp, self.rendered = source, self.stat(source), None
+        self.rendering = threading.Thread(target=work, daemon=True)
+        self.rendering.start()
+        self.dirty = True
 
     def poll(self) -> None:
+        if self.rendered and self.rendered[0] == self.source:
+            source, result, error = self.rendered
+            self.rendered = None
+            self.message = error
+            if result:
+                if Path(result["png"]) != self.png:
+                    self.image_w = self.image_h = 0
+                self.load(Path(result["png"]))
+            else:
+                self.png = None
+            self.dirty = True
         try:
-            stamp = figure.CURRENT_FILE.stat().st_mtime_ns
+            stamp = CURRENT_FILE.stat().st_mtime_ns
         except OSError:
             stamp = None
         if stamp != self.state_stamp:
             self.state_stamp = stamp
-            current = figure.read_json(figure.CURRENT_FILE) or {}
-            self.source = Path(current["source"]) if current.get("source") else None
-            self.message = current.get("error", "")
-            if current.get("png"):
-                self.source_stamp = self.stat(self.source)
-                if Path(current["png"]) != self.png:
-                    self.image_w = self.image_h = 0
-                self.load(Path(current["png"]))
-            else:
-                self.png = None
-            self.dirty = True
+            wanted = read_json(CURRENT_FILE).get("source")
+            if wanted and Path(wanted) != self.source:
+                if self.png:
+                    self.write(f"\x1b_Ga=d,d=I,i={IMAGE_ID},q=2\x1b\\")   # free the previous figure's pixels
+                self.message, self.png = "", None
+                self.start_render(Path(wanted))
             return
-        if self.png and self.source and self.stat(self.source) != self.source_stamp:
-            self.rerender()
+        if self.png and self.source and self.stat(self.source) != self.source_stamp \
+                and not (self.rendering and self.rendering.is_alive()):
+            self.message = f"Re-rendering {self.source.name}…"
+            self.start_render(self.source)
 
     @staticmethod
     def stat(path: Path | None):
@@ -281,17 +403,6 @@ class Viewer:
             return info.st_mtime_ns, info.st_size
         except (OSError, AttributeError):
             return None
-
-    def rerender(self) -> None:
-        self.source_stamp = self.stat(self.source)
-        self.message = f"Re-rendering {self.source.name}…"
-        self.draw()
-        try:
-            self.load(figure.render(self.source))
-            self.message = ""
-        except figure.FigureError as error:
-            self.message = str(error)
-        self.dirty = True
 
     # ------------------------------------------------------------ input
 
@@ -302,20 +413,16 @@ class Viewer:
             self.step(-1)
         elif action == "fit":
             self.fit()
-        elif action == "pane_zoom":
-            pane = (figure.read_json(figure.PANE_FILE) or {}).get("pane")
-            if pane:
-                figure.app("pane.zoom", {"pane": pane})
         elif action == "open" and self.source:
-            subprocess.run(["/usr/bin/open", str(self.source)], capture_output=True, timeout=10)
+            open_externally(self.source)
         elif action == "rerender" and self.source:
-            self.rerender()
+            self.start_render(self.source)
         elif action == "close":
             self.running = False
 
     def key(self, char: str) -> None:
         bindings = {"+": "zoom_in", "=": "zoom_in", "-": "zoom_out", "_": "zoom_out", "0": "fit", "f": "fit",
-                    "z": "pane_zoom", "o": "open", "r": "rerender", "q": "close", "\x1b": "close", "\x03": "close"}
+                    "o": "open", "r": "rerender", "q": "close", "\x1b": "close", "\x03": "close"}
         pans = {"h": (-1, 0), "l": (1, 0), "k": (0, -1), "j": (0, 1)}
         if char in bindings:
             self.act(bindings[char])
@@ -327,7 +434,7 @@ class Viewer:
         self.pan(dx * self.cols * PAN_FRACTION, dy * image_rows * PAN_FRACTION)
 
     def mouse(self, button: int, col: int, row: int, release: bool) -> None:
-        in_image = self.png and self.view and row >= TOOLBAR_ROWS and row < self.rows - STATUS_ROWS
+        in_image = self.png and self.view and TOOLBAR_ROWS <= row < self.rows - STATUS_ROWS
         if button & 64:                                       # wheel
             if in_image:
                 factor = WHEEL_FACTOR if (button & 1) == 0 else 1 / WHEEL_FACTOR
@@ -361,6 +468,7 @@ class Viewer:
             self.drag = (col, row)
 
     def parse(self) -> None:
+        arrows = {b"A": (0, -1), b"B": (0, 1), b"C": (1, 0), b"D": (-1, 0)}
         data = self.pending
         while data:
             if data.startswith(b"\x1b_G"):
@@ -370,8 +478,8 @@ class Viewer:
                 reply = data[3:end].decode("ascii", "replace")
                 if not reply.endswith(";OK") and not self.draw_failed:
                     self.draw_failed = True
-                    figure.log(f"graphics reply: {reply}")
-                    self.message = "herdr could not draw the image: " + reply.split(";", 1)[-1]
+                    log(f"graphics reply: {reply}")
+                    self.message = "The terminal could not draw the image: " + reply.split(";", 1)[-1]
                     self.dirty = True
                 data = data[end + 2:]
                 continue
@@ -391,14 +499,11 @@ class Viewer:
                 continue
             match = CSI_RE.match(data)
             if match:
-                final = match.group(2)
-                arrows = {b"A": (0, -1), b"B": (0, 1), b"C": (1, 0), b"D": (-1, 0)}
-                if final in arrows and self.png:
-                    self.pan_step(*arrows[final])
+                if match.group(2) in arrows and self.png:
+                    self.pan_step(*arrows[match.group(2)])
                 data = data[match.end():]
                 continue
             if data[:2] == b"\x1bO" and len(data) >= 3:
-                arrows = {b"A": (0, -1), b"B": (0, 1), b"C": (1, 0), b"D": (-1, 0)}
                 if data[2:3] in arrows and self.png:
                     self.pan_step(*arrows[data[2:3]])
                 data = data[3:]
@@ -419,7 +524,7 @@ class Viewer:
     # ------------------------------------------------------------ loop
 
     def run(self) -> None:
-        figure.write_json(figure.VIEWER_FILE, {"pid": os.getpid()})
+        write_json(VIEWER_FILE, {"pid": os.getpid()})
         signal.signal(signal.SIGWINCH, lambda *_: setattr(self, "dirty", True))
         self.enter()
         try:
@@ -427,8 +532,7 @@ class Viewer:
                 if self.dirty:
                     self.measure()
                     self.draw()
-                ready = select.select([self.fd], [], [], 0.25)[0]
-                if ready:
+                if select.select([self.fd], [], [], 0.1)[0]:
                     chunk = os.read(self.fd, 65536)
                     if not chunk:
                         break
@@ -437,28 +541,84 @@ class Viewer:
                 self.poll()
         finally:
             self.leave()
-            viewer = figure.read_json(figure.VIEWER_FILE) or {}
-            if viewer.get("pid") == os.getpid():
-                figure.VIEWER_FILE.unlink(missing_ok=True)
-                figure.PANE_FILE.unlink(missing_ok=True)
+            if read_json(VIEWER_FILE).get("pid") == os.getpid():
+                VIEWER_FILE.unlink(missing_ok=True)
+
+
+def send(target: str) -> tuple[dict, int]:
+    try:
+        source = Path(render(target, "--check")["source"])
+    except (FigureError, OSError) as error:
+        return {"target": target, "error": str(error)}, 2
+    write_json(CURRENT_FILE, {"source": str(source), "at": time.time()})
+    return {"sent": True, "source": str(source), "viewer_running": viewer_running(),
+            "viewer_command": [sys.executable, str(Path(__file__).resolve()), "--follow"]}, 0
 
 
 def main() -> int:
-    # The pane's only argument is the terminal it runs in; --help still works outside one.
-    argparse.ArgumentParser(description=__doc__.splitlines()[0],
-                            epilog="Run by open.py in a Herdr app pane; it reads ~/.local/state/figure-view/current.json.",
-                            ).parse_args()
-    if not sys.stdin.isatty():
-        print("figure-view: the viewer needs a terminal", file=sys.stderr)
-        return 1
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0],
+                                     formatter_class=argparse.RawDescriptionHelpFormatter,
+                                     epilog="\n".join(__doc__.splitlines()[5:9]))
+    parser.add_argument("figure", nargs="?", help="figure path or file:// URL to show")
+    parser.add_argument("--follow", action="store_true", help="show the figure the last --send named, and follow it")
+    parser.add_argument("--send", metavar="FIGURE", help="hand a figure to the running --follow viewer")
+    parser.add_argument("--browser", help="Chrome, Chromium or Edge executable for HTML and SVG")
+    parser.add_argument("--json", action="store_true", help="print --send's result as JSON")
+    parser.add_argument("--sample", action="store_true",
+                        help="--send an embedded sample PNG with throwaway state (CI JSON-output gate)")
+    args = parser.parse_args()
+
+    sample_dir = tempfile.TemporaryDirectory() if args.sample else None
+    if sample_dir:
+        global CURRENT_FILE, VIEWER_FILE
+        CURRENT_FILE = Path(sample_dir.name) / "current.json"      # never touch a real viewer's state
+        VIEWER_FILE = Path(sample_dir.name) / "viewer.json"
+        args.send = str(Path(sample_dir.name) / "sample.png")
+        Path(args.send).write_bytes(base64.b64decode(SAMPLE_PNG))
+    if args.send:
+        result, code = send(args.send)
+        if args.json:
+            print(json.dumps(result, indent=2))
+        elif code:
+            print(f"view_figure: {result['error']}", file=sys.stderr)
+        else:
+            print("sent to the running viewer" if result["viewer_running"]
+                  else "no viewer is running; start one with: " + " ".join(result["viewer_command"]))
+        return code
+    if not args.figure and not args.follow:
+        parser.error("give a figure, --follow or --send FIGURE")
+    if args.figure:
+        result, code = send(args.figure)     # a later --send switches this viewer too
+        if code:
+            print(f"view_figure: {result['error']}", file=sys.stderr)
+            return code
+    if not (sys.stdin.isatty() and sys.stdout.isatty()):
+        print("view_figure: the viewer needs a terminal", file=sys.stderr)
+        return 2
+
+    fd = sys.stdin.fileno()
+    saved = termios.tcgetattr(fd)
+    tty.setraw(fd)
     try:
-        Viewer().run()
+        supported = terminal_shows_images(fd)
+        if supported:
+            Viewer(args.browser).run()
     except KeyboardInterrupt:
-        pass
-    except Exception as error:                       # keep a record; never leave the pane in raw mode silently
-        figure.log(f"viewer crashed: {error!r}")
-        raise
-    return 0
+        supported = True
+    finally:
+        termios.tcsetattr(fd, termios.TCSADRAIN, saved)
+    if supported:
+        return 0
+    source = read_json(CURRENT_FILE).get("source")
+    try:
+        options = ("--browser", args.browser) if args.browser else ()
+        png = render(source, *options)["png"] if source else None
+    except (FigureError, OSError) as error:
+        print(f"view_figure: {error}", file=sys.stderr)
+        return 2
+    print("view_figure: this terminal cannot show images (no Kitty graphics support)."
+          + (f" The rendered figure is at {png}" if png else ""), file=sys.stderr)
+    return 1
 
 
 if __name__ == "__main__":

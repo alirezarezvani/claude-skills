@@ -1,0 +1,1045 @@
+{
+  "schema": "agent-harness/manifest.v1",
+  "domain": "claude-code",
+  "sources": [
+    "engineering/coding-agent-rollout",
+    "engineering/security-guidance",
+    "engineering/workflow-builder",
+    "engineering-team/self-improving-agent",
+    "engineering/agent-memory",
+    "engineering/agenthub",
+    "engineering/write-a-skill",
+    "engineering/book-to-skill",
+    "engineering/skills/skill-tester",
+    "engineering/skills/skill-security-auditor",
+    "engineering/skill-retro",
+    "engineering/skillopt-sleep",
+    "engineering/agent-run-forensics",
+    "engineering/collab-proof"
+  ],
+  "skill_count": 27,
+  "loop_defaults": {
+    "max_attempts_per_task": 3,
+    "max_loop_iterations": 12,
+    "escalate_on": [
+      "attempts_exhausted",
+      "no_verification_available",
+      "destructive_or_irreversible_action",
+      "goal_drift_detected"
+    ]
+  },
+  "skills": [
+    {
+      "name": "extract",
+      "path": "engineering-team/self-improving-agent/skills/extract",
+      "description": "Turn a fix or pattern that keeps coming up into a reusable skill with SKILL.md, reference docs and examples. Use whenever the user runs /si:extract or wants to package a recurring solution or lesson as a skill.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": true,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "memory-review",
+      "path": "engineering-team/self-improving-agent/skills/memory-review",
+      "description": "Review what the agent has learned in auto-memory: what to promote to permanent rules, stale entries to prune, duplicates to merge. Use whenever the user runs /si:memory-review or asks what you learned or what to keep.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": true,
+        "refusal_gate": false,
+        "verification": true,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "memory-status",
+      "path": "engineering-team/self-improving-agent/skills/memory-status",
+      "description": "Health check of agent auto-memory: line counts, topic files, capacity, stale entries and what to prune. Use whenever the user asks how full or healthy memory is, or runs /si:memory-status.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": true,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "promote",
+      "path": "engineering-team/self-improving-agent/skills/promote",
+      "description": "Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement. Use when the user runs /si:promote or asks to make a learned behavior permanent.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": true,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "remember",
+      "path": "engineering-team/self-improving-agent/skills/remember",
+      "description": "Save something important to auto-memory with a timestamp and context. Use whenever the user says remember this, note it for next time or don't forget, wants you to stop repeating a mistake across sessions, or a discovery is too important for auto-capture.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "self-improving-agent",
+      "path": "engineering-team/self-improving-agent/skills/self-improving-agent",
+      "description": "Curate what the agent has learned into durable project knowledge. Reviews Claude Code auto-memory (MEMORY.md and its topic files) for learnings worth keeping, promotes proven ones into CLAUDE.md or .claude/rules/, records a correction as a lesson that persists across sessions, prunes stale or duplicate entries, and turns a recurring fix into a reusable skill. Use whenever the user asks what you have learned or saved about the project, which memories should become permanent rules, to remember a lesson or stop repeating a mistake, or to clean up, audit or check memory health.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "agent-memory",
+      "path": "engineering/agent-memory/skills/agent-memory",
+      "description": "Use when an agent keeps relearning the same correction, CLAUDE.md has grown unreadable, or you need to trace where a remembered rule came from. Promotes facts through four tiers only on recurrence across sessions and days, with memory_promote.py and a human adopt step.",
+      "tools": [
+        {
+          "script": "engineering/agent-memory/skills/agent-memory/scripts/memory_core.py",
+          "wired": false,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agent-memory/skills/agent-memory/scripts/memory_core.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/agent-memory/skills/agent-memory/scripts/memory_extract.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agent-memory/skills/agent-memory/scripts/memory_extract.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/agent-memory/skills/agent-memory/scripts/memory_extract.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/agent-memory/skills/agent-memory/scripts/memory_inspect.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agent-memory/skills/agent-memory/scripts/memory_inspect.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/agent-memory/skills/agent-memory/scripts/memory_inspect.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/agent-memory/skills/agent-memory/scripts/memory_promote.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agent-memory/skills/agent-memory/scripts/memory_promote.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/agent-memory/skills/agent-memory/scripts/memory_promote.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/agent-memory/skills/agent-memory/scripts/validate_examples.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agent-memory/skills/agent-memory/scripts/validate_examples.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": true,
+        "refusal_gate": true,
+        "verification": false,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": [
+        "hook_capture_discipline.md",
+        "promotion_gate_design.md",
+        "tiered_memory_canon.md"
+      ]
+    },
+    {
+      "name": "agent-run-forensics",
+      "path": "engineering/agent-run-forensics/skills/agent-run-forensics",
+      "description": "Use when asked why an agent did something, what a past session or run changed, whether tests really passed, or to verify a session summary. Answers from the recorded transcript, not memory, with trace_finder.py, trace_timeline.py and claim_checker.py.",
+      "tools": [
+        {
+          "script": "engineering/agent-run-forensics/skills/agent-run-forensics/scripts/claim_checker.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agent-run-forensics/skills/agent-run-forensics/scripts/claim_checker.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/agent-run-forensics/skills/agent-run-forensics/scripts/claim_checker.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/agent-run-forensics/skills/agent-run-forensics/scripts/trace_core.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agent-run-forensics/skills/agent-run-forensics/scripts/trace_core.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/agent-run-forensics/skills/agent-run-forensics/scripts/trace_core.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/agent-run-forensics/skills/agent-run-forensics/scripts/trace_finder.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agent-run-forensics/skills/agent-run-forensics/scripts/trace_finder.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/agent-run-forensics/skills/agent-run-forensics/scripts/trace_finder.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/agent-run-forensics/skills/agent-run-forensics/scripts/trace_timeline.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agent-run-forensics/skills/agent-run-forensics/scripts/trace_timeline.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/agent-run-forensics/skills/agent-run-forensics/scripts/trace_timeline.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": true,
+        "verification": true,
+        "loop_discipline": true,
+        "close_out": true
+      },
+      "references": [
+        "claim_verification.md",
+        "recorded_vs_inferred.md",
+        "trace_sources.md"
+      ]
+    },
+    {
+      "name": "agenthub",
+      "path": "engineering/agenthub/skills/agenthub",
+      "description": "Run several agents on one task in parallel and keep the best result: faster code, copy variants, research angles. Use whenever the user wants multiple attempts compared or best of N; spawns agents in git worktrees, ranks and merges the winner.",
+      "tools": [
+        {
+          "script": "engineering/agenthub/skills/agenthub/scripts/board_manager.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agenthub/skills/agenthub/scripts/board_manager.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/agenthub/skills/agenthub/scripts/dag_analyzer.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agenthub/skills/agenthub/scripts/dag_analyzer.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/agenthub/skills/agenthub/scripts/dry_run.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agenthub/skills/agenthub/scripts/dry_run.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/agenthub/skills/agenthub/scripts/hub_init.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agenthub/skills/agenthub/scripts/hub_init.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/agenthub/skills/agenthub/scripts/result_ranker.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agenthub/skills/agenthub/scripts/result_ranker.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/agenthub/skills/agenthub/scripts/session_manager.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/agenthub/skills/agenthub/scripts/session_manager.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": true,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": [
+        "agent-templates.md",
+        "coordination-strategies.md",
+        "dag-patterns.md"
+      ]
+    },
+    {
+      "name": "board",
+      "path": "engineering/agenthub/skills/board",
+      "description": "Use to post or read messages on the AgentHub coordination board between competing agents.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "eval",
+      "path": "engineering/agenthub/skills/eval",
+      "description": "Rank finished AgentHub agents by metric or judge. Use when asked which agent won.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "hub-init",
+      "path": "engineering/agenthub/skills/hub-init",
+      "description": "Use for /hub-init, or to start an AgentHub competition: task, agent count and evaluation criteria.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "hub-run",
+      "path": "engineering/agenthub/skills/hub-run",
+      "description": "Use for /hub-run, or to run a whole AgentHub competition end to end: init, baseline, spawn, eval and merge.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "hub-status",
+      "path": "engineering/agenthub/skills/hub-status",
+      "description": "Use for /hub-status, or to check AgentHub agent progress, branches and DAG state.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "merge",
+      "path": "engineering/agenthub/skills/merge",
+      "description": "Use to land the winning AgentHub branch, archive the others and clean up worktrees.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "spawn",
+      "path": "engineering/agenthub/skills/spawn",
+      "description": "Launch the competing agents in isolated worktrees. Use when an AgentHub session is set up.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": true,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "book-to-skill",
+      "path": "engineering/book-to-skill/skills/book-to-skill",
+      "description": "Use when turning a book, docs folder or spec collection (PDF, EPUB, DOCX, HTML, Markdown) into an agent skill, before summarizing it by hand. Extracts with extract_document.py, compiles chapters, glossary and cheatsheet, validates with book_skill_validator.py and enforces a rights gate.",
+      "tools": [
+        {
+          "script": "engineering/book-to-skill/skills/book-to-skill/scripts/book_skill_validator.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/book-to-skill/skills/book-to-skill/scripts/book_skill_validator.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/book-to-skill/skills/book-to-skill/scripts/book_skill_validator.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/book-to-skill/skills/book-to-skill/scripts/extract_document.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/book-to-skill/skills/book-to-skill/scripts/extract_document.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/book-to-skill/skills/book-to-skill/scripts/extract_document.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/book-to-skill/skills/book-to-skill/scripts/skill_plugin_emitter.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/book-to-skill/skills/book-to-skill/scripts/skill_plugin_emitter.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/book-to-skill/skills/book-to-skill/scripts/skill_plugin_emitter.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/book-to-skill/skills/book-to-skill/scripts/token_budget_estimator.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/book-to-skill/skills/book-to-skill/scripts/token_budget_estimator.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/book-to-skill/skills/book-to-skill/scripts/token_budget_estimator.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": true,
+        "refusal_gate": true,
+        "verification": true,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": [
+        "conversion_workflow.md",
+        "document_extraction_pipeline.md",
+        "knowledge_extraction_canon.md",
+        "progressive_disclosure_budgets.md",
+        "rights_and_provenance.md"
+      ]
+    },
+    {
+      "name": "coding-agent-rollout",
+      "path": "engineering/coding-agent-rollout/skills/coding-agent-rollout",
+      "description": "Roll out Claude Code to a team: shared or managed settings, MCP and plugin approval, layered CLAUDE.md, adoption. Use whenever the user sets up Claude Code for their team or org, or asks if a rollout or settings file is right.",
+      "tools": [
+        {
+          "script": "engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/adoption_tracker.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/adoption_tracker.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/adoption_tracker.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/claude_md_layering_audit.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/claude_md_layering_audit.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/claude_md_layering_audit.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/mcp_plugin_inventory.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/mcp_plugin_inventory.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/mcp_plugin_inventory.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/settings_linter.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/settings_linter.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/settings_linter.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": true,
+        "verification": true,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": [
+        "mcp_and_plugin_governance.md",
+        "memory_and_adoption.md",
+        "settings_and_permissions.md"
+      ]
+    },
+    {
+      "name": "collab-proof",
+      "path": "engineering/collab-proof/skills/collab-proof",
+      "description": "Use for /collab-proof or a session retrospective on what Claude contributed versus what the user drove. Builds an evidence-backed split of the session's decisions and work.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": [
+        "ai-collaboration-evidence.md",
+        "developer-portfolio-proof.md",
+        "session-documentation-patterns.md",
+        "tamper-evident-proof.md"
+      ]
+    },
+    {
+      "name": "security-guidance",
+      "path": "engineering/security-guidance/skills/security-guidance",
+      "description": "Use when installing or tuning the PreToolUse security hook that warns before Claude writes command injection, XSS, SQL injection, unsafe deserialization, eval or GitHub Actions injection. Warns once per file and rule; ENABLE_SECURITY_REMINDER=0 turns it off.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": true,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": [
+        "pretooluse_hook_canon.md"
+      ]
+    },
+    {
+      "name": "skill-retro",
+      "path": "engineering/skill-retro/skills/skill-retro",
+      "description": "Use when the user wants their skills graded from real session history, asks which installed skills actually work, or wants evidence-backed skill edits. Collects local sessions with collect_sessions.py, scores them against two rubrics and gates edits with score_aggregator.py.",
+      "tools": [
+        {
+          "script": "engineering/skill-retro/skills/skill-retro/scripts/collect_sessions.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/skill-retro/skills/skill-retro/scripts/collect_sessions.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/skill-retro/skills/skill-retro/scripts/collect_sessions.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/skill-retro/skills/skill-retro/scripts/render_report.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/skill-retro/skills/skill-retro/scripts/render_report.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/skill-retro/skills/skill-retro/scripts/render_report.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/skill-retro/skills/skill-retro/scripts/score_aggregator.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/skill-retro/skills/skill-retro/scripts/score_aggregator.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/skill-retro/skills/skill-retro/scripts/score_aggregator.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": true,
+        "verification": true,
+        "loop_discipline": false,
+        "close_out": true
+      },
+      "references": [
+        "session_mining_privacy.md",
+        "skill_edit_governance.md",
+        "transcript_scoring_canon.md"
+      ]
+    },
+    {
+      "name": "skillopt-sleep",
+      "path": "engineering/skillopt-sleep/skills/skillopt-sleep",
+      "description": "Use when the user wants their Claude agent to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dream' cycle, memory/skill consolidation, or says things like 'make my agent better the more I use it', 'review my past sessions', 'learn my preferences', 'consolidate what you learned', 'run the sleep cycle', or wants to schedule offline self-optimization. Drives the skillopt_sleep engine: harvest past sessions \u2192 mine recurring tasks \u2192 replay offline \u2192 consolidate validated CLAUDE.md and SKILL.md behind a held-out gate.",
+      "tools": [],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": true,
+        "verification": false,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": []
+    },
+    {
+      "name": "skill-security-auditor",
+      "path": "engineering/skills/skill-security-auditor",
+      "description": "Use before installing any skill or plugin from an untrusted source, or when asked if a skill is safe. Scans scripts, SKILL.md and dependencies for exfiltration, dangerous calls and prompt injection with skill_security_auditor.py.",
+      "tools": [
+        {
+          "script": "engineering/skills/skill-security-auditor/scripts/skill_security_auditor.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/skills/skill-security-auditor/scripts/skill_security_auditor.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": true,
+        "verification": true,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": [
+        "threat-model.md"
+      ]
+    },
+    {
+      "name": "skill-tester",
+      "path": "engineering/skills/skill-tester",
+      "description": "Use when authoring or auditing a skill in this ecosystem, before release. Validates structure with skill_validator.py, runs its scripts with script_tester.py and grades quality and security with quality_scorer.py and security_scorer.py.",
+      "tools": [
+        {
+          "script": "engineering/skills/skill-tester/scripts/quality_scorer.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/skills/skill-tester/scripts/quality_scorer.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/skills/skill-tester/scripts/script_tester.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/skills/skill-tester/scripts/script_tester.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/skills/skill-tester/scripts/security_scorer.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/skills/skill-tester/scripts/security_scorer.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/skills/skill-tester/scripts/skill_validator.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/skills/skill-tester/scripts/skill_validator.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": true,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": [
+        "quality-scoring-rubric.md",
+        "skill-structure-specification.md",
+        "tier-requirements-matrix.md"
+      ]
+    },
+    {
+      "name": "sample-text-processor",
+      "path": "engineering/skills/skill-tester/assets/sample-skill",
+      "description": "Reference BASIC-tier skill used as a fixture by skill-tester. Counts words and characters and applies basic text transformations. Use when validating skill-tester itself or when you need a minimal, known-good skill layout to copy. Not a production skill.",
+      "tools": [
+        {
+          "script": "engineering/skills/skill-tester/assets/sample-skill/scripts/text_processor.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/skills/skill-tester/assets/sample-skill/scripts/text_processor.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": [
+        "api-reference.md"
+      ]
+    },
+    {
+      "name": "workflow-builder",
+      "path": "engineering/workflow-builder/skills/workflow-builder",
+      "description": "Use when writing or running a Claude Code Workflow-tool script (.js in .claude/workflows/) for fan-out, pipeline, loop or judge-panel sub-agents. Gathers intent with workflow_intake.py, scaffolds with scaffold_workflow.py and validates with validate_workflow.py.",
+      "tools": [
+        {
+          "script": "engineering/workflow-builder/skills/workflow-builder/scripts/scaffold_workflow.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/workflow-builder/skills/workflow-builder/scripts/scaffold_workflow.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/workflow-builder/skills/workflow-builder/scripts/scaffold_workflow.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/workflow-builder/skills/workflow-builder/scripts/validate_workflow.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/workflow-builder/skills/workflow-builder/scripts/validate_workflow.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/workflow-builder/skills/workflow-builder/scripts/validate_workflow.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/workflow-builder/skills/workflow-builder/scripts/workflow_intake.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/workflow-builder/skills/workflow-builder/scripts/workflow_intake.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/workflow-builder/skills/workflow-builder/scripts/workflow_intake.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": true,
+        "refusal_gate": true,
+        "verification": true,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": [
+        "api_reference.md",
+        "decision_and_intake_guide.md",
+        "orchestration_patterns.md"
+      ]
+    },
+    {
+      "name": "write-a-skill",
+      "path": "engineering/write-a-skill/skills/write-a-skill",
+      "description": "Create new agent skills with proper structure, progressive disclosure, and bundled resources. Use when user wants to create, write, build, or author a new skill.",
+      "tools": [
+        {
+          "script": "engineering/write-a-skill/skills/write-a-skill/scripts/_skill_frontmatter.py",
+          "wired": false,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/write-a-skill/skills/write-a-skill/scripts/_skill_frontmatter.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/write-a-skill/skills/write-a-skill/scripts/skill_description_validator.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/write-a-skill/skills/write-a-skill/scripts/skill_description_validator.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/write-a-skill/skills/write-a-skill/scripts/skill_review_checklist_runner.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/write-a-skill/skills/write-a-skill/scripts/skill_review_checklist_runner.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/write-a-skill/skills/write-a-skill/scripts/skill_structure_validator.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/write-a-skill/skills/write-a-skill/scripts/skill_structure_validator.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": true,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": [
+        "companion_tooling.md",
+        "description_design_patterns.md",
+        "progressive_disclosure_principles.md",
+        "quality_gates_for_skills.md"
+      ]
+    }
+  ]
+}

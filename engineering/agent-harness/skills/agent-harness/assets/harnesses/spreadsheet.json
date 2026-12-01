@@ -1,0 +1,777 @@
+{
+  "schema": "agent-harness/manifest.v1",
+  "domain": "spreadsheet",
+  "sources": [
+    "engineering-team/google-workspace-cli",
+    "engineering/universal-scraping-architect",
+    "finance/month-end-close",
+    "engineering/data-quality-auditor",
+    "engineering-team/skills/senior-data-engineer",
+    "engineering/cloud-finops",
+    "product-team/skills/product-analytics",
+    "product-team/skills/product-manager-toolkit",
+    "product-team/skills/product-discovery",
+    "marketing/linkedin/skills/linkedin-analytics",
+    "business-growth/support-ops",
+    "c-level-advisor/skills/cfo-advisor",
+    "c-level-advisor/skills/cro-advisor"
+  ],
+  "skill_count": 13,
+  "loop_defaults": {
+    "max_attempts_per_task": 3,
+    "max_loop_iterations": 12,
+    "escalate_on": [
+      "attempts_exhausted",
+      "no_verification_available",
+      "destructive_or_irreversible_action",
+      "goal_drift_detected"
+    ]
+  },
+  "skills": [
+    {
+      "name": "support-ops",
+      "path": "business-growth/support-ops/skills/support-ops",
+      "description": "Use for any customer support operations question - SLA attainment and breaches (first response, resolution, business hours, weekends, tickets about to breach), how many agents to schedule per hour for a phone, chat or email queue and where the roster is short (Erlang C, service level, handle time, shrinkage, occupancy, backlog), or which ticket topics to deflect with help-center articles, automate with macros or fix as product bugs. Works from a helpdesk ticket export with stdlib scripts.",
+      "tools": [
+        {
+          "script": "business-growth/support-ops/skills/support-ops/scripts/deflection_finder.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 business-growth/support-ops/skills/support-ops/scripts/deflection_finder.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 business-growth/support-ops/skills/support-ops/scripts/deflection_finder.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "business-growth/support-ops/skills/support-ops/scripts/sla_check.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 business-growth/support-ops/skills/support-ops/scripts/sla_check.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 business-growth/support-ops/skills/support-ops/scripts/sla_check.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "business-growth/support-ops/skills/support-ops/scripts/staffing_plan.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 business-growth/support-ops/skills/support-ops/scripts/staffing_plan.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 business-growth/support-ops/skills/support-ops/scripts/staffing_plan.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": true,
+        "verification": true,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": [
+        "deflection_and_kcs.md",
+        "sla_design_and_measurement.md",
+        "staffing_and_erlang_c.md"
+      ]
+    },
+    {
+      "name": "cfo-advisor",
+      "path": "c-level-advisor/skills/cfo-advisor",
+      "description": "Startup finance: runway and burn, unit economics (LTV, CAC, payback), fundraising and dilution. Load whenever the user asks how long the cash lasts, if burn is too high, or shares cash, ARR or CAC numbers.",
+      "tools": [
+        {
+          "script": "c-level-advisor/skills/cfo-advisor/scripts/burn_rate_calculator.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 c-level-advisor/skills/cfo-advisor/scripts/burn_rate_calculator.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "c-level-advisor/skills/cfo-advisor/scripts/fundraising_model.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 c-level-advisor/skills/cfo-advisor/scripts/fundraising_model.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "c-level-advisor/skills/cfo-advisor/scripts/unit_economics_analyzer.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 c-level-advisor/skills/cfo-advisor/scripts/unit_economics_analyzer.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": true,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": [
+        "cash_management.md",
+        "financial_planning.md",
+        "fundraising_playbook.md"
+      ]
+    },
+    {
+      "name": "cro-advisor",
+      "path": "c-level-advisor/skills/cro-advisor",
+      "description": "Use for B2B revenue leadership: forecasting, quotas, sales model, NRR and churn, pricing or sales capacity. Forecasts with revenue_forecast_model.py and analyzes churn with churn_analyzer.py.",
+      "tools": [
+        {
+          "script": "c-level-advisor/skills/cro-advisor/scripts/churn_analyzer.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 c-level-advisor/skills/cro-advisor/scripts/churn_analyzer.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "c-level-advisor/skills/cro-advisor/scripts/revenue_forecast_model.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 c-level-advisor/skills/cro-advisor/scripts/revenue_forecast_model.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": true,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": [
+        "nrr_playbook.md",
+        "pricing_strategy.md",
+        "sales_playbook.md"
+      ]
+    },
+    {
+      "name": "google-workspace-cli",
+      "path": "engineering-team/google-workspace-cli/skills/google-workspace-cli",
+      "description": "Use for Google Workspace admin or automation from the gws CLI (Gmail, Drive, Sheets, Calendar, Docs, Chat, Tasks). Sets up auth with auth_setup_guide.py, diagnoses with gws_doctor.py, runs recipes with gws_recipe_runner.py and audits security with workspace_audit.py.",
+      "tools": [
+        {
+          "script": "engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/auth_setup_guide.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/auth_setup_guide.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/gws_doctor.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/gws_doctor.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/gws_recipe_runner.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/gws_recipe_runner.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/output_analyzer.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/output_analyzer.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/workspace_audit.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/workspace_audit.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": true,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": [
+        "gws-command-reference.md",
+        "recipes-cookbook.md",
+        "troubleshooting.md"
+      ]
+    },
+    {
+      "name": "senior-data-engineer",
+      "path": "engineering-team/skills/senior-data-engineer",
+      "description": "Data pipelines: Airflow DAGs, Spark, dbt, Kafka, ETL/ELT, data quality checks. Load whenever a DAG or batch job times out or fails, data arrives wrong, or the user designs an ingestion pipeline.",
+      "tools": [
+        {
+          "script": "engineering-team/skills/senior-data-engineer/scripts/data_quality_validator.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering-team/skills/senior-data-engineer/scripts/data_quality_validator.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering-team/skills/senior-data-engineer/scripts/etl_performance_optimizer.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering-team/skills/senior-data-engineer/scripts/etl_performance_optimizer.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering-team/skills/senior-data-engineer/scripts/pipeline_orchestrator.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering-team/skills/senior-data-engineer/scripts/pipeline_orchestrator.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": [
+        "data_modeling_patterns.md",
+        "data_pipeline_architecture.md",
+        "dataops_best_practices.md",
+        "troubleshooting.md",
+        "workflows.md"
+      ]
+    },
+    {
+      "name": "cloud-finops",
+      "path": "engineering/cloud-finops/skills/cloud-finops",
+      "description": "Use for any cloud cost question on AWS, Azure or Google Cloud - a bill that jumped or one service that spiked (NAT gateway, egress, storage), cost anomaly alert thresholds, untagged or unallocated spend and tag cleanup for showback or chargeback, Savings Plans, Reserved Instances or committed use discounts (utilization, coverage, unused commitment, effective savings rate, whether to buy more), or whether cost per order or per customer got worse. Reads a FOCUS billing export with stdlib scripts.",
+      "tools": [
+        {
+          "script": "engineering/cloud-finops/skills/cloud-finops/scripts/allocation_check.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/cloud-finops/skills/cloud-finops/scripts/allocation_check.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/cloud-finops/skills/cloud-finops/scripts/allocation_check.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/cloud-finops/skills/cloud-finops/scripts/commitment_check.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/cloud-finops/skills/cloud-finops/scripts/commitment_check.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/cloud-finops/skills/cloud-finops/scripts/commitment_check.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/cloud-finops/skills/cloud-finops/scripts/cost_anomaly.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/cloud-finops/skills/cloud-finops/scripts/cost_anomaly.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/cloud-finops/skills/cloud-finops/scripts/cost_anomaly.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/cloud-finops/skills/cloud-finops/scripts/focus_common.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/cloud-finops/skills/cloud-finops/scripts/focus_common.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": true,
+        "verification": true,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": [
+        "anomalies_and_unit_economics.md",
+        "commitments_and_esr.md",
+        "focus_and_allocation.md"
+      ]
+    },
+    {
+      "name": "data-quality-auditor",
+      "path": "engineering/data-quality-auditor/skills/data-quality-auditor",
+      "description": "Use before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers. Profiles it with data_profiler.py, missing_value_analyzer.py and outlier_detector.py and writes a remediation plan.",
+      "tools": [
+        {
+          "script": "engineering/data-quality-auditor/skills/data-quality-auditor/scripts/data_profiler.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/data-quality-auditor/skills/data-quality-auditor/scripts/data_profiler.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/data-quality-auditor/skills/data-quality-auditor/scripts/missing_value_analyzer.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/data-quality-auditor/skills/data-quality-auditor/scripts/missing_value_analyzer.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "engineering/data-quality-auditor/skills/data-quality-auditor/scripts/outlier_detector.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/data-quality-auditor/skills/data-quality-auditor/scripts/outlier_detector.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": true,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": [
+        "data-quality-concepts.md"
+      ]
+    },
+    {
+      "name": "universal-scraping-architect",
+      "path": "engineering/universal-scraping-architect/skills/universal-scraping-architect",
+      "description": "Build a scraper or extractor for sites, PDFs or paginated APIs and validate the fields (Firecrawl or local Python). Load whenever the user wants data pulled from pages, files or an API, or a scraper broke.",
+      "tools": [
+        {
+          "script": "engineering/universal-scraping-architect/skills/universal-scraping-architect/scripts/firecrawl_example.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/universal-scraping-architect/skills/universal-scraping-architect/scripts/firecrawl_example.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/universal-scraping-architect/skills/universal-scraping-architect/scripts/firecrawl_example.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/universal-scraping-architect/skills/universal-scraping-architect/scripts/local_bs4_example.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 engineering/universal-scraping-architect/skills/universal-scraping-architect/scripts/local_bs4_example.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 engineering/universal-scraping-architect/skills/universal-scraping-architect/scripts/local_bs4_example.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "engineering/universal-scraping-architect/skills/universal-scraping-architect/scripts/validate_extraction.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 engineering/universal-scraping-architect/skills/universal-scraping-architect/scripts/validate_extraction.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": true,
+        "refusal_gate": true,
+        "verification": true,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": [
+        "firecrawl-technical-guide.md",
+        "local-extraction-patterns.md",
+        "scraping-ethics-security.md"
+      ]
+    },
+    {
+      "name": "month-end-close",
+      "path": "finance/month-end-close/skills/month-end-close",
+      "description": "Use when running, planning or speeding up a month-end (or quarter-end) close \u2014 building or reviewing the close checklist and calendar, reconciling a bank statement or sub-ledger to the general ledger, writing or reviewing flux (variance) explanations, or finding why the close takes too many days. Orders close tasks by dependency and finds the critical path, proves each reconciliation and ages what is left, and refuses to sign off material fluctuations explained with boilerplate.",
+      "tools": [
+        {
+          "script": "finance/month-end-close/skills/month-end-close/scripts/close_calendar_planner.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 finance/month-end-close/skills/month-end-close/scripts/close_calendar_planner.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 finance/month-end-close/skills/month-end-close/scripts/close_calendar_planner.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "finance/month-end-close/skills/month-end-close/scripts/flux_analyzer.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 finance/month-end-close/skills/month-end-close/scripts/flux_analyzer.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 finance/month-end-close/skills/month-end-close/scripts/flux_analyzer.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "finance/month-end-close/skills/month-end-close/scripts/reconciliation_matcher.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 finance/month-end-close/skills/month-end-close/scripts/reconciliation_matcher.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 finance/month-end-close/skills/month-end-close/scripts/reconciliation_matcher.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": true,
+        "verification": true,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": [
+        "close_calendar_and_benchmarks.md",
+        "flux_analysis_and_materiality.md",
+        "reconciliation_standards.md"
+      ]
+    },
+    {
+      "name": "linkedin-analytics",
+      "path": "marketing/linkedin/skills/linkedin-analytics",
+      "description": "Use when someone asks why their LinkedIn reach dropped, which posts worked, whether a pattern is real or how to test one. Analyzes posts with post_performance_analyzer.py, mines patterns with pattern_miner.py and plans tests with experiment_planner.py.",
+      "tools": [
+        {
+          "script": "marketing/linkedin/skills/linkedin-analytics/scripts/experiment_planner.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 marketing/linkedin/skills/linkedin-analytics/scripts/experiment_planner.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 marketing/linkedin/skills/linkedin-analytics/scripts/experiment_planner.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "marketing/linkedin/skills/linkedin-analytics/scripts/pattern_miner.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 marketing/linkedin/skills/linkedin-analytics/scripts/pattern_miner.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 marketing/linkedin/skills/linkedin-analytics/scripts/pattern_miner.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        },
+        {
+          "script": "marketing/linkedin/skills/linkedin-analytics/scripts/post_performance_analyzer.py",
+          "wired": true,
+          "supports_sample": true,
+          "verification": [
+            {
+              "cmd": "python3 marketing/linkedin/skills/linkedin-analytics/scripts/post_performance_analyzer.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            },
+            {
+              "cmd": "python3 marketing/linkedin/skills/linkedin-analytics/scripts/post_performance_analyzer.py --sample",
+              "expect_exit": 0,
+              "kind": "sample"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": true,
+        "verification": true,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": [
+        "evidence_thresholds.md",
+        "linkedin_metrics_canon.md"
+      ]
+    },
+    {
+      "name": "product-analytics",
+      "path": "product-team/skills/product-analytics",
+      "description": "Use when defining product KPIs, building metric dashboards, running cohort or retention analysis, or interpreting feature adoption trends across product stages.",
+      "tools": [
+        {
+          "script": "product-team/skills/product-analytics/scripts/metrics_calculator.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 product-team/skills/product-analytics/scripts/metrics_calculator.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": [
+        "dashboard-templates.md",
+        "metrics-frameworks.md"
+      ]
+    },
+    {
+      "name": "product-discovery",
+      "path": "product-team/skills/product-discovery",
+      "description": "Validate product ideas: map assumptions, plan discovery sprints, test problem-solution fit. Use whenever the user asks if an idea is worth building.",
+      "tools": [
+        {
+          "script": "product-team/skills/product-discovery/scripts/assumption_mapper.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 product-team/skills/product-discovery/scripts/assumption_mapper.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": false,
+        "close_out": false
+      },
+      "references": [
+        "discovery-frameworks.md"
+      ]
+    },
+    {
+      "name": "product-manager-toolkit",
+      "path": "product-team/skills/product-manager-toolkit",
+      "description": "PM toolkit: RICE prioritization, customer interview synthesis, PRDs and go-to-market. Use whenever the user asks what to build next, to rank features, write a PRD or sum up interview notes.",
+      "tools": [
+        {
+          "script": "product-team/skills/product-manager-toolkit/scripts/customer_interview_analyzer.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 product-team/skills/product-manager-toolkit/scripts/customer_interview_analyzer.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        },
+        {
+          "script": "product-team/skills/product-manager-toolkit/scripts/rice_prioritizer.py",
+          "wired": true,
+          "supports_sample": false,
+          "verification": [
+            {
+              "cmd": "python3 product-team/skills/product-manager-toolkit/scripts/rice_prioritizer.py --help",
+              "expect_exit": 0,
+              "kind": "smoke"
+            }
+          ]
+        }
+      ],
+      "agentic_signals": {
+        "goal_intake": false,
+        "refusal_gate": false,
+        "verification": false,
+        "loop_discipline": true,
+        "close_out": false
+      },
+      "references": [
+        "frameworks.md",
+        "input-output-examples.md",
+        "prd_templates.md"
+      ]
+    }
+  ]
+}

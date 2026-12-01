@@ -9,6 +9,7 @@ Keys:  + - zoom, 0 fit, arrows or h j k l pan, z full pane, o open in browser, r
 """
 from __future__ import annotations
 
+import argparse
 import base64
 import fcntl
 import os
@@ -443,6 +444,10 @@ class Viewer:
 
 
 def main() -> int:
+    # The pane's only argument is the terminal it runs in; --help still works outside one.
+    argparse.ArgumentParser(description=__doc__.splitlines()[0],
+                            epilog="Run by open.py in a Herdr app pane; it reads ~/.local/state/figure-view/current.json.",
+                            ).parse_args()
     if not sys.stdin.isatty():
         print("figure-view: the viewer needs a terminal", file=sys.stderr)
         return 1

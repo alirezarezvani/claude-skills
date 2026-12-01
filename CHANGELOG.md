@@ -8,8 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
-- **agent-harness:** a `claude-code` harness manifest bundling the 27 skills that configure or inspect Claude Code itself (coding-agent-rollout, security-guidance, workflow-builder, self-improving-agent, agent-memory, agenthub, write-a-skill, book-to-skill, skill-tester, skill-security-auditor, skill-retro, skillopt-sleep, agent-run-forensics, collab-proof), so `/cs-harness claude-code <goal>` works across domains.
-- **agent-harness:** a `spreadsheet` harness manifest bundling the 13 skills whose tools read or write tabular data (google-workspace-cli, universal-scraping-architect, month-end-close, data-quality-auditor, senior-data-engineer, cloud-finops, product-analytics, product-manager-toolkit, product-discovery, linkedin-analytics, support-ops, cfo-advisor, cro-advisor), so `/cs-harness spreadsheet <goal>` works across domains. No skill reads `.xlsx` directly: export the sheet to CSV first.
+- **agent-harness:** a `claude-code` harness manifest bundling the 27 skills that configure or inspect Claude Code itself (coding-agent-rollout, security-guidance, workflow-builder, self-improving-agent, agent-memory, agenthub, write-a-skill, book-to-skill, skill-tester, skill-security-auditor, skill-retro, skillopt-sleep, agent-run-forensics, collab-proof), so `/cs-harness claude-code <goal>` works across domains. (#1186 via #1193, thanks @whatthetaff)
+- **agent-harness:** a `spreadsheet` harness manifest bundling the 13 skills whose tools read or write tabular data (google-workspace-cli, universal-scraping-architect, month-end-close, data-quality-auditor, senior-data-engineer, cloud-finops, product-analytics, product-manager-toolkit, product-discovery, linkedin-analytics, support-ops, cfo-advisor, cro-advisor), so `/cs-harness spreadsheet <goal>` works across domains. No skill reads `.xlsx` directly: export the sheet to CSV first. (#1186 via #1193, thanks @whatthetaff)
 
 ## [2.14.19] - 2026-11-30 — agent-harness chrome bundle and passive-deal-screener fixes
 

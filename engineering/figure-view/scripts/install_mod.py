@@ -15,6 +15,7 @@ import os
 import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 MOD_NAME = "figure-view"
@@ -104,7 +105,12 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true", help="show what would change, change nothing")
     parser.add_argument("--no-check", action="store_true", help="skip `herdr-app check` after copying")
     parser.add_argument("--json", action="store_true", help="print the report as JSON")
+    parser.add_argument("--sample", action="store_true",
+                        help="dry-run install into a throwaway folder, with no app check (CI JSON-output gate)")
     args = parser.parse_args()
+    sample_dir = tempfile.TemporaryDirectory() if args.sample else None
+    if sample_dir:
+        args.dest, args.dry_run, args.no_check, args.uninstall = Path(sample_dir.name) / MOD_NAME, True, True, False
     dest = args.dest or app_home() / "mods" / MOD_NAME
     try:
         report = uninstall(dest, args.dry_run) if args.uninstall else install(dest, args.dry_run, not args.no_check)

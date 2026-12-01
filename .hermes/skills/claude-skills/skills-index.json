@@ -1,6 +1,6 @@
 {
   "source": "claude-code-skills",
-  "total_skills": 405,
+  "total_skills": 406,
   "domains": {
     "engineering": [
       {
@@ -372,6 +372,11 @@
         "name": "docker-development",
         "description": "Use for any Dockerfile or docker-compose file to write, optimize or review, before editing it. Checks layers, caching, size and security with dockerfile_analyzer.py and validates compose files with compose_validator.py.",
         "path": "engineering/docker-development"
+      },
+      {
+        "name": "figure-view",
+        "description": "Use when an agent delivers a diagram, chart or image file to a person working in the Herdr desktop app, or when the person asks to enlarge, zoom or view figures in the terminal instead of the browser. Installs and drives the figure-view app mod: a Cmd+click on a file:// figure link (html, svg, png, jpg, gif, webp) opens it enlarged in a split pane beside the session, with zoom, pan, fit and full-pane controls. Also adds browser zoom controls to HTML diagrams. Not for drawing the diagram itself.",
+        "path": "engineering/figure-view"
       },
       {
         "name": "grill-me",

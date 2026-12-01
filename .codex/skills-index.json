@@ -3,7 +3,7 @@
   "name": "claude-code-skills",
   "description": "Production-ready skill packages for AI agents - Marketing, Engineering, Product, C-Level, PM, and RA/QM",
   "repository": "https://github.com/alirezarezvani/claude-skills",
-  "total_skills": 433,
+  "total_skills": 434,
   "skills": [
     {
       "name": "agent-launcher-orchestrator",
@@ -1276,6 +1276,12 @@
       "source": "../../engineering/feature-flags-architect/skills/feature-flags-architect",
       "category": "engineering-advanced",
       "description": "Use before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up. Plans the rollout with rollout_planner.py, finds stale flags with flag_debt_scanner.py and audits kill switches with kill_switch_audit.py."
+    },
+    {
+      "name": "figure-view",
+      "source": "../../engineering/figure-view",
+      "category": "engineering-advanced",
+      "description": "Use when an agent delivers a diagram, chart or image file to a person working in the Herdr desktop app, or when the person asks to enlarge, zoom or view figures in the terminal instead of the browser. Installs and drives the figure-view app mod: a Cmd+click on a file:// figure link (html, svg, png, jpg, gif, webp) opens it enlarged in a split pane beside the session, with zoom, pan, fit and full-pane controls. Also adds browser zoom controls to HTML diagrams. Not for drawing the diagram itself."
     },
     {
       "name": "focused-fix",
@@ -2646,7 +2652,7 @@
       "description": "Software engineering and technical skills"
     },
     "engineering-advanced": {
-      "count": 110,
+      "count": 111,
       "source": "../../engineering",
       "description": "Advanced engineering skills - agents, RAG, MCP, CI/CD, databases, observability"
     },

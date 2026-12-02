@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "name": "gemini-cli-skills",
-  "total_skills": 472,
+  "total_skills": 473,
   "skills": [
     {
       "name": "content-strategist",
@@ -1304,6 +1304,11 @@
       "description": "Use before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up. Plans the rollout with rollout_planner.py, finds stale flags with flag_debt_scanner.py and audits kill switches with kill_switch_audit.py."
     },
     {
+      "name": "figure-view",
+      "category": "engineering-advanced",
+      "description": "Use when an agent produces or hands over a diagram, chart, screenshot or other image file: render HTML, SVG, PNG, JPG, GIF or WebP figures to a PNG the agent can look at before claiming the figure is right, deliver figures as file:// links with browser zoom controls instead of inline previews that cannot be enlarged, and show them enlarged in the terminal with zoom, pan and fit. Standard-library scripts plus a local Chrome, Chromium or Edge; the viewer works in Kitty-graphics terminals (kitty, Ghostty, WezTerm, Konsole, herdr). Not for designing the figure itself."
+    },
+    {
       "name": "focused-fix",
       "category": "engineering-advanced",
       "description": "Use when a whole feature or module is broken and needs fixing end to end ('make X work', 'the Y module is broken'). Maps every file and dependency of the area before changing anything. Single quick bug fixes do not need it."
@@ -2406,7 +2411,7 @@
       "description": "Engineering resources"
     },
     "engineering-advanced": {
-      "count": 98,
+      "count": 99,
       "description": "Engineering-advanced resources"
     },
     "finance": {

@@ -45,7 +45,7 @@ PATH_BROWSERS = ("google-chrome", "google-chrome-stable", "chromium", "chromium-
                  "microsoft-edge", "msedge", "chrome")
 # The wrapper page every render goes through: no script runs, whatever page was clicked.
 POLICY = ("<meta http-equiv=\"Content-Security-Policy\" "
-          "content=\"script-src 'none'; object-src 'none'; base-uri 'none'\">")
+          "content=\"script-src 'none'; object-src 'none'; base-uri 'none'; connect-src 'none'\">")
 
 
 class FigureError(Exception):
@@ -131,11 +131,14 @@ def _viewbox(svg_text: str) -> tuple[float, float] | None:
     if not tag:
         return None
     box = re.search(r"viewBox\s*=\s*[\"']\s*[-\d.]+[\s,]+[-\d.]+[\s,]+([\d.]+)[\s,]+([\d.]+)", tag.group(0))
-    if box:
-        return float(box.group(1)), float(box.group(2))
     width = re.search(r"\bwidth\s*=\s*[\"']([\d.]+)(px)?[\"']", tag.group(0))
     height = re.search(r"\bheight\s*=\s*[\"']([\d.]+)(px)?[\"']", tag.group(0))
-    return (float(width.group(1)), float(height.group(1))) if width and height else None
+    pair = box.groups() if box else (width.group(1), height.group(1)) if width and height else None
+    try:
+        size = (float(pair[0]), float(pair[1])) if pair else None
+    except ValueError:  # e.g. viewBox="0 0 . ."
+        return None
+    return size if size and size[0] > 0 and size[1] > 0 else None
 
 
 def _largest_svg(html: str) -> tuple[str, tuple[float, float]] | None:
@@ -202,6 +205,7 @@ def render(source: Path, browser: str | None = None, max_pixels: int = DEFAULT_M
         if width * height <= max_pixels:
             return {"source": str(source), "png": str(source), "width": width, "height": height, "cached": True}
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    CACHE_DIR.chmod(0o700)  # renders can hold private diagrams
     stamp = f"{RENDER_VERSION}|{source}|{stat.st_size}|{stat.st_mtime_ns}|{max_pixels}"
     out = CACHE_DIR / f"{hashlib.sha1(stamp.encode()).hexdigest()[:20]}.png"
     if out.is_file():
@@ -223,7 +227,10 @@ def render(source: Path, browser: str | None = None, max_pixels: int = DEFAULT_M
             body = f'<iframe sandbox src="{source.as_uri()}" style="border:0;width:1440px;height:900px"></iframe>'
         else:
             body, (width, height) = found
-            fonts = "\n".join(re.findall(r"<link\b[^>]*fonts\.googleapis[^>]*>", html, re.IGNORECASE))
+            # Rebuild font links from their href only, so a crafted <link> cannot pull in other hosts.
+            hrefs = re.findall(r"<link\b[^>]*\bhref\s*=\s*[\"'](https://fonts\.googleapis\.com/[^\"'<>\s]*)[\"']",
+                               html, re.IGNORECASE)
+            fonts = "\n".join(f'<link rel="stylesheet" href="{href}">' for href in hrefs)
             paper = re.search(r"--color-paper\s*:\s*(#[0-9a-fA-F]{3,8})", html)
             background = paper.group(1) if paper else background
     if vector:
@@ -283,7 +290,7 @@ def main() -> int:
             shutil.copyfile(result["png"], args.out)
             result["png"] = str(args.out.resolve())
         code = 0
-    except (FigureError, OSError) as error:
+    except (FigureError, OSError, ValueError, ZeroDivisionError) as error:
         result, code = {"target": args.target, "error": str(error)}, 2
     if args.json:
         print(json.dumps(result, indent=2))

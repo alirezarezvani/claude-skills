@@ -48,6 +48,9 @@ HTML, SVG, JPG, GIF and WebP need a local Chrome, Chromium or Edge (found automa
 3. Open the PNG with the harness's image reading and check it: labels clipped, arrows crossing nodes,
    text too small, the legend cut off. Fix the source and render again. Never describe a figure you have
    not looked at.
+4. Limit: for an HTML page, only its largest inline `<svg>` is rendered, with the page's Google Fonts
+   and paper colour. Other page `<style>` rules and `:root` custom properties are not carried over, so
+   an SVG styled by page CSS renders unstyled. Inline the styles into the SVG before you check it.
 
 ## Workflow: deliver a figure
 

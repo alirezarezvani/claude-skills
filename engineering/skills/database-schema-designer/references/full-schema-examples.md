@@ -5,14 +5,15 @@
 ### Prisma Schema
 
 ```prisma
-// schema.prisma
+// prisma/schema.prisma
 generator client {
-  provider = "prisma-client-js"
+  provider        = "prisma-client"
+  output          = "../generated/prisma"
+  previewFeatures = ["partialIndexes"]  // for the `where:` index on Task
 }
 
 datasource db {
   provider = "postgresql"
-  url      = env("DATABASE_URL")
 }
 
 // ── Multi-tenancy ─────────────────────────────────────────────────────────────
@@ -123,6 +124,62 @@ model Task {
   @@map("tasks")
 }
 
+// ── Labels, assignments, comments ─────────────────────────────────────────────
+
+model Label {
+  id        String @id @default(cuid())
+  projectId String @map("project_id")
+  name      String
+  color     String @default("#6b7280")
+
+  project Project     @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  tasks   TaskLabel[]
+
+  @@unique([projectId, name])
+  @@map("labels")
+}
+
+model TaskLabel {
+  taskId  String @map("task_id")
+  labelId String @map("label_id")
+
+  task  Task  @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  label Label @relation(fields: [labelId], references: [id], onDelete: Cascade)
+
+  @@id([taskId, labelId])
+  @@index([labelId])
+  @@map("task_labels")
+}
+
+model TaskAssignment {
+  taskId     String   @map("task_id")
+  userId     String   @map("user_id")
+  assignedAt DateTime @default(now()) @map("assigned_at")
+
+  task Task @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([taskId, userId])
+  @@index([userId])
+  @@map("task_assignments")
+}
+
+model Comment {
+  id        String    @id @default(cuid())
+  taskId    String    @map("task_id")
+  authorId  String    @map("author_id")
+  body      String
+  createdAt DateTime  @default(now()) @map("created_at")
+  updatedAt DateTime  @updatedAt @map("updated_at")
+  deletedAt DateTime? @map("deleted_at")
+
+  task   Task @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  author User @relation(fields: [authorId], references: [id])
+
+  @@index([taskId])
+  @@map("comments")
+}
+
 // ── Polymorphic attachments ───────────────────────────────────────────────────
 
 model Attachment {
@@ -168,11 +225,64 @@ model AuditLog {
   @@map("audit_logs")
 }
 
-enum Plan        { FREE STARTER GROWTH ENTERPRISE }
-enum OrgRole     { OWNER ADMIN MEMBER VIEWER }
-enum ProjectStatus { ACTIVE ARCHIVED }
-enum TaskStatus  { TODO IN_PROGRESS IN_REVIEW DONE CANCELLED }
-enum Priority    { LOW MEDIUM HIGH CRITICAL }
+enum Plan {
+  FREE
+  STARTER
+  GROWTH
+  ENTERPRISE
+}
+
+enum OrgRole {
+  OWNER
+  ADMIN
+  MEMBER
+  VIEWER
+}
+
+enum ProjectStatus {
+  ACTIVE
+  ARCHIVED
+}
+
+enum TaskStatus {
+  TODO
+  IN_PROGRESS
+  IN_REVIEW
+  DONE
+  CANCELLED
+}
+
+enum Priority {
+  LOW
+  MEDIUM
+  HIGH
+  CRITICAL
+}
+```
+
+Prisma ORM 7 reads the connection URL from `prisma.config.ts` at the project root; a `url` in the `datasource` block fails `prisma validate` with P1012.
+
+```typescript
+// prisma.config.ts
+import 'dotenv/config'
+import { defineConfig, env } from 'prisma/config'
+
+export default defineConfig({
+  schema: 'prisma/schema.prisma',
+  datasource: { url: env('DATABASE_URL') },
+})
+```
+
+`prisma migrate dev` no longer generates the client, so run `prisma generate` after it. The client is imported from the generator's `output` path and takes a driver adapter:
+
+```typescript
+// db/client.ts
+import 'dotenv/config'
+import { PrismaPg } from '@prisma/adapter-pg'
+import { PrismaClient } from '../generated/prisma/client'
+
+const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL })
+export const prisma = new PrismaClient({ adapter })
 ```
 
 ---

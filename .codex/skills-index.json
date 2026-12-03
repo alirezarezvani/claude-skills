@@ -3,7 +3,7 @@
   "name": "claude-code-skills",
   "description": "Production-ready skill packages for AI agents - Marketing, Engineering, Product, C-Level, PM, and RA/QM",
   "repository": "https://github.com/alirezarezvani/claude-skills",
-  "total_skills": 434,
+  "total_skills": 435,
   "skills": [
     {
       "name": "agent-launcher-orchestrator",
@@ -2352,6 +2352,12 @@
       "description": "Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilience Act (CRA, Regulation 2024/2847) applies, has to report an actively exploited vulnerability or security incident under Article 14 (24h/72h deadlines, ENISA Single Reporting Platform), must classify products as important or critical, pick a conformity route or support period, check an SBOM, or get to CE marking by December 2027. Four deterministic scripts with cited articles."
     },
     {
+      "name": "data-broker-removal",
+      "source": "../../ra-qm-team/skills/data-broker-removal",
+      "category": "ra-qm",
+      "description": "Use when a person wants their own listing taken off data broker or people-search sites (Spokeo, Whitepages, 192.com, Ratsit, MrKoll and others), asks how to opt out of or delete such a listing, wants to know why it came back, or a site demands ID before removing it. Covers the US with California (CCPA, DROP), the UK (UK GDPR), the EU/EEA (GDPR) and Sweden. Finds the listings, reports them, then drafts requests the person sends. Two stdlib scripts: a GDPR / UK GDPR / CCPA letter generator and a follow-up log with the legal deadlines. Not for looking up other people."
+    },
+    {
       "name": "dora-readiness",
       "source": "../../ra-qm-team/skills/dora-readiness",
       "category": "ra-qm",
@@ -2682,7 +2688,7 @@
       "description": "Project management and Atlassian skills"
     },
     "ra-qm": {
-      "count": 31,
+      "count": 32,
       "source": "../../ra-qm-team",
       "description": "Regulatory affairs and quality management skills"
     },

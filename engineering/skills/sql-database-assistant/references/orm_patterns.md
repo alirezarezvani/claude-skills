@@ -328,14 +328,14 @@ with Session() as session:
 # Generate migration from schema changes
 npx prisma migrate dev --name add_posts_table
 
+# Regenerate the client (Prisma 7: migrate dev no longer runs this)
+npx prisma generate
+
 # Apply in production
 npx prisma migrate deploy
 
 # Reset database (dev only)
 npx prisma migrate reset
-
-# Generate client after schema change
-npx prisma generate
 ```
 
 **Files:** `prisma/migrations/<timestamp>_<name>/migration.sql`
@@ -409,9 +409,14 @@ alembic current
 ## Connection Pooling
 
 ### Prisma
-```
-# In .env or connection string
-DATABASE_URL="postgresql://user:pass@host/db?connection_limit=20&pool_timeout=10"
+```typescript
+// Prisma 7: pool settings go on the driver adapter. connection_limit and
+// pool_timeout in DATABASE_URL are Prisma 6 settings and are ignored here.
+import { PrismaPg } from '@prisma/adapter-pg';
+import { PrismaClient } from './generated/prisma/client';
+
+const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL, max: 20, idleTimeoutMillis: 30000, connectionTimeoutMillis: 5000 });
+const prisma = new PrismaClient({ adapter });
 ```
 
 ### Drizzle (with node-postgres)

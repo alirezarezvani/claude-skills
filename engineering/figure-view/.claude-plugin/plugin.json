@@ -1,0 +1,15 @@
+{
+  "name": "figure-view",
+  "description": "Render HTML, SVG and image figures to a PNG an agent can look at, deliver them with browser zoom controls, and view them enlarged in Kitty-graphics terminals with zoom, pan and fit. Standard-library scripts plus a local Chrome, Chromium or Edge.",
+  "version": "2.14.19",
+  "author": {
+    "name": "whatthetaff",
+    "url": "https://github.com/whatthetaff"
+  },
+  "homepage": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/figure-view",
+  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "skills": [
+    "./"
+  ]
+}

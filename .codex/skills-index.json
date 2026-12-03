@@ -3,7 +3,7 @@
   "name": "claude-code-skills",
   "description": "Production-ready skill packages for AI agents - Marketing, Engineering, Product, C-Level, PM, and RA/QM",
   "repository": "https://github.com/alirezarezvani/claude-skills",
-  "total_skills": 433,
+  "total_skills": 434,
   "skills": [
     {
       "name": "agent-launcher-orchestrator",
@@ -1276,6 +1276,12 @@
       "source": "../../engineering/feature-flags-architect/skills/feature-flags-architect",
       "category": "engineering-advanced",
       "description": "Use before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up. Plans the rollout with rollout_planner.py, finds stale flags with flag_debt_scanner.py and audits kill switches with kill_switch_audit.py."
+    },
+    {
+      "name": "figure-view",
+      "source": "../../engineering/figure-view",
+      "category": "engineering-advanced",
+      "description": "Use when an agent produces or hands over a diagram, chart, screenshot or other image file: render HTML, SVG, PNG, JPG, GIF or WebP figures to a PNG the agent can look at before claiming the figure is right, deliver figures as file:// links with browser zoom controls instead of inline previews that cannot be enlarged, and show them enlarged in the terminal with zoom, pan and fit. Standard-library scripts plus a local Chrome, Chromium or Edge; the viewer works in Kitty-graphics terminals (kitty, Ghostty, WezTerm, Konsole, herdr). Not for designing the figure itself."
     },
     {
       "name": "focused-fix",
@@ -2646,7 +2652,7 @@
       "description": "Software engineering and technical skills"
     },
     "engineering-advanced": {
-      "count": 110,
+      "count": 111,
       "source": "../../engineering",
       "description": "Advanced engineering skills - agents, RAG, MCP, CI/CD, databases, observability"
     },

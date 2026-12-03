@@ -1,0 +1,7 @@
+site,region,request,sent_on,status
+Ratsit,se,erasure,2026-10-20,waiting
+192.com,uk,erasure,2026-11-25,waiting
+Spokeo,us-ca,opt-out,2026-11-10,waiting
+Whitepages,us-ca,delete,2026-10-01,extended
+MrKoll,se,erasure,2026-09-15,refused
+ThatsThem,other,opt-out,2026-11-28,removed

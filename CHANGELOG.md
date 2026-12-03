@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.14.20] - 2026-12-03 — figure-view, agent-harness bundles and Prisma 7 fixes
+
 ### Added
 - **figure-view** (engineering-advanced-skills): renders HTML, SVG and image figures to a PNG the agent can look at (`render_figure.py`, local Chrome, Chromium or Edge, argv-only), and views them enlarged with zoom, pan and fit in Kitty-graphics terminals (`view_figure.py`). Standard library only, works in any harness (#1192 via #1194, thanks @whatthetaff).
 - **agent-harness:** a `claude-code` harness manifest bundling the 27 skills that configure or inspect Claude Code itself (coding-agent-rollout, security-guidance, workflow-builder, self-improving-agent, agent-memory, agenthub, write-a-skill, book-to-skill, skill-tester, skill-security-auditor, skill-retro, skillopt-sleep, agent-run-forensics, collab-proof), so `/cs-harness claude-code <goal>` works across domains. (#1186 via #1193, thanks @whatthetaff)

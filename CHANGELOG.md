@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **agent-harness:** a `spreadsheet` harness manifest bundling the 13 skills whose tools read or write tabular data (google-workspace-cli, universal-scraping-architect, month-end-close, data-quality-auditor, senior-data-engineer, cloud-finops, product-analytics, product-manager-toolkit, product-discovery, linkedin-analytics, support-ops, cfo-advisor, cro-advisor), so `/cs-harness spreadsheet <goal>` works across domains. No skill reads `.xlsx` directly: export the sheet to CSV first. (#1186 via #1193, thanks @whatthetaff)
 
 ### Fixed
-- **database-schema-designer, sql-database-assistant** (engineering-advanced-skills): the Prisma examples now work on Prisma ORM 7: the connection URL moves to `prisma.config.ts`, the `prisma-client` generator needs an `output`, `prisma generate` runs after `migrate dev`, and pool settings go on the driver adapter (#1195 via #PRNUM, thanks @ankur-arch).
+- **database-schema-designer, sql-database-assistant** (engineering-advanced-skills): the Prisma examples now work on Prisma ORM 7: the connection URL moves to `prisma.config.ts`, the `prisma-client` generator needs an `output`, `prisma generate` runs after `migrate dev`, and pool settings go on the driver adapter (#1195 via #1198, thanks @ankur-arch).
 
 ## [2.14.19] - 2026-11-30 — agent-harness chrome bundle and passive-deal-screener fixes
 

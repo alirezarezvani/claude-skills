@@ -145,7 +145,7 @@ def pushback_en(region, name, request_date, asked_for, date):
         "Hello,", "",
         f"On {request_date} I asked you to erase my personal data. You replied by asking for {asked_for}.", "",
         f"Under Article 12(6) of {law} you may ask for additional information only if you have reasonable doubts about my identity, and only what is necessary to confirm it. You haven't explained any such doubt. I only ask you to remove what your page already shows: I don't ask you to send me anything.", "",
-        "Regulators have issued reprimands over similar demands:", "",
+        ("EU and EEA regulators have issued reprimands over similar demands. They don't bind UK companies, but Article 12(6) of the UK GDPR is worded the same way:" if region == "uk" else "Regulators have issued reprimands over similar demands:"), "",
         "- Norway, 16 September 2024, Norwegian Air Shuttle: photo ID requested without showing reasonable doubts (Articles 12(6), 12(2) and 5(1)(c))",
         "- Sweden, 29 October 2025, Klarna Bank: more data requested than necessary to identify the person (Articles 12(6) and 12(2))",
         "- Ireland, 16 December 2020: a copy of a national ID card required for an erasure request (Articles 5(1)(c) and 12(2), among others)", "",

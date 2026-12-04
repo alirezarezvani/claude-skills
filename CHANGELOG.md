@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- **figure-view** can now be found and installed from the Claude Code marketplace. v2.14.20 shipped the skill and bumped `engineering-advanced-skills` for it, but never added `./figure-view` to that bundle's `skills` list or gave it a marketplace entry, so no plugin exposed it. It is now in the bundle (engineering-advanced-skills 2.14.28) and listed as its own `figure-view` plugin; marketplace plugins 121 → 122. Codex still skips it, as it does every plugin with a root SKILL.md.
+- **finance-skills** (2.14.18): the marketplace and plugin descriptions now list the bundle's real five skills. They said "4 finance skills" (and "3" in plugin.json), never mentioned stock-analysis or passive-deal-screener, and named business-investment-advisor, which ships as its own plugin, so a marketplace search for either skill found nothing. Added keywords for both; tool count corrected from 10 to 17.
+
 ## [2.14.20] - 2026-12-03 — figure-view, agent-harness bundles and Prisma 7 fixes
 
 ### Added

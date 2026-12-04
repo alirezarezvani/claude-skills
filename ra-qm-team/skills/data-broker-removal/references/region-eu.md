@@ -28,9 +28,9 @@ Use these in the pushback letter.
 
 | Regulator | Date | What happened | Link | Last checked |
 |---|---|---|---|---|
-| Norway | 16 Sep 2024 | Norwegian Air Shuttle reprimanded for asking for photo ID without showing reasonable doubt | https://edpb.europa.eu/system/files/2025-02/nosa-2024-09-decisionpublic.PDF | 2026-11-30 |
-| Sweden (IMY) | 29 Oct 2025 | Klarna Bank reprimanded for asking for more data than needed to identify the person | https://www.edpb.europa.eu/system/files/2026-07/decision-no-3682.pdf | 2026-11-30 |
-| Ireland | 16 Dec 2020 | Reprimand for requiring a copy of a national ID card for an erasure request | https://www.edpb.europa.eu/system/files/2021-10/ie_2020-12_summarypublic.pdf | 2026-11-30 |
+| Norway | 16 Sep 2024 | Norwegian Air Shuttle reprimanded for asking for photo ID without showing reasonable doubt | https://edpb.europa.eu/system/files/2025-02/nosa-2024-09-decisionpublic.PDF | 2026-12-04 |
+| Sweden (IMY) | 29 Oct 2025 | Klarna Bank reprimanded for asking for more data than needed to identify the person | https://www.edpb.europa.eu/system/files/2026-07/decision-no-3682.pdf | 2026-12-04 |
+| Ireland | 16 Dec 2020 | Reprimand for requiring a copy of a national ID card for an erasure request | https://www.edpb.europa.eu/system/files/2021-10/ie_2020-12_summarypublic.pdf | 2026-12-04 |
 
 The first two were about access requests. The ID rule in Article 12(6) covers erasure requests too.
 

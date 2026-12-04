@@ -125,7 +125,7 @@ python3 scripts/followup_log.py --log requests.csv          # today's view
 python3 scripts/followup_log.py --log requests.csv --json   # for another tool
 ```
 
-It gives each request its legal deadline (GDPR and UK GDPR one month, CCPA opt-out 15 business days, CCPA delete 45 days, otherwise a 45-day check-in) and the next step: wait, reminder, or complaint to IMY, the ICO, CalPrivacy or the national data protection authority. Exit 1 means something is overdue, refused or due within a week. Offer to re-check on the due date; don't set up schedules unasked.
+It gives each request its legal deadline (GDPR and UK GDPR one month, CCPA opt-out 15 business days, CCPA delete 45 days, otherwise a 45-day check-in) and the next step: wait, reminder, or complaint to IMY, the ICO, CalPrivacy or the national data protection authority. Exit 1 means something is overdue, refused or due within a week; each row's `state` in `--json` says which. A CCPA delete request still "waiting" after the 10-business-day receipt deadline shows as `check`. Offer to re-check on the due date; don't set up schedules unasked.
 
 ### Step 9: Wrap up
 

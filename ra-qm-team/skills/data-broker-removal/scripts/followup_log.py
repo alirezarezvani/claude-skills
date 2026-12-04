@@ -19,8 +19,15 @@ Log columns: site, region, request, sent_on (YYYY-MM-DD), status
 (waiting | extended | answered | removed | refused). Personal details don't
 belong in the log: use the site name, not the listing link.
 
-Exit codes: 0 = nothing due, 1 = something overdue, refused or due soon,
-2 = invalid input.
+CCPA delete requests also get confirm_receipt_by (10 business days, 11 CCR
+7021(a)). Once that date has passed and the status is still "waiting", the
+state is "check": ask the site whether it got the request. It doesn't change
+the exit code.
+
+Exit codes: 0 = nothing due, 1 = something overdue, refused or due soon
+(the "state" of each request in --json tells these apart), 2 = invalid input.
+If any row is invalid the exit code is 2, even though the valid rows are still
+assessed and printed.
 """
 
 import argparse
@@ -137,6 +144,9 @@ def assess(rows, as_of, soon_days):
             state, action = "overdue", reminder + COMPLAIN[region]
         elif days_left <= soon_days:
             state, action = "due-soon", "Watch the inbox and the spam folder; check the listing on the due date."
+        elif status == "waiting" and extra.get("confirm_receipt_by", "9999-12-31") < as_of.isoformat():
+            state, action = "check", (f"The site had to confirm receipt by {extra['confirm_receipt_by']} (11 CCR 7021(a)). "
+                                      "If it hasn't, ask whether it got the request. The answer is still due on the due date.")
         else:
             state, action = "ok", "Wait. Nothing to do yet."
         item = {"site": site, "region": region, "request": request, "sent_on": sent.isoformat(),

@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
-- **data-broker-removal** (ra-qm-skills): helps a person find their own listings on data-broker and people-search sites and draft GDPR, UK GDPR or CCPA removal requests for the US with California, the UK, the EU/EEA and Sweden. It drafts only: the person sends every request. Ships `request_letter.py` (erasure, objection, ID-pushback, opt-out and delete letters that warn on new personal data) and `followup_log.py` (statutory deadlines per request) (#1202 via #PRNUM, thanks @mh-mansouri).
+- **data-broker-removal** (ra-qm-skills): helps a person find their own listings on data-broker and people-search sites and draft GDPR, UK GDPR or CCPA removal requests for the US with California, the UK, the EU/EEA and Sweden. It drafts only: the person sends every request. Ships `request_letter.py` (erasure, objection, ID-pushback, opt-out and delete letters that warn on new personal data) and `followup_log.py` (statutory deadlines per request) (#1202 via #1203, thanks @mh-mansouri).
 
 ## [2.14.20] - 2026-12-03 — figure-view, agent-harness bundles and Prisma 7 fixes
 

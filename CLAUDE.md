@@ -888,6 +888,7 @@ When I correct you, or you catch yourself making a mistake: before continuing ad
 ## Lessons
 
 - (Claude adds rules here)
+- The marketplace is named `claude-code-skills` (the `name` in `.claude-plugin/marketplace.json`), not the repo name: install commands are `claude plugin install <plugin>@claude-code-skills`. Read the name from the file before writing an install line.
 - Never hand-run the `sync-*-skills.py` scripts into the repo: incremental runs keep stale links for dual-published skills. Regenerate every mirror with `python3 scripts/check_harness_mirrors.py --fix` and commit the result; gate G13 fails a PR whose `.codex/`, `.gemini/`, `.vibe/` or `.hermes/` tree differs from a fresh sync, and `harness-compat.yml` installs the real Codex, Gemini, Hermes and Vibe CLIs to prove each one loads every skill.
 - Codex skips any installed skill folder that contains `.claude-plugin/`, and Gemini skips a SKILL.md without a frontmatter `name:`; both failures are silent, which is why the harness checks list what the real CLI discovered instead of trusting the installer's output.
 - Never write `/cs-<name>`: Claude Code runs plugin commands as `/<plugin>:<name>` or bare `/<name>` (verified on 2.1.306), so a command file `cs-foo.md` is `/cs-foo`, and a generic skill name like `decide` is written `/c-level-agents:decide`. `scripts/check_command_refs.py` blocks regressions.

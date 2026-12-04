@@ -102,6 +102,8 @@ def load_rows(path, text=None):
         rows = data.get("requests", []) if isinstance(data, dict) else data
         if not isinstance(rows, list):
             raise ValueError("JSON log must be a list of requests or {\"requests\": [...]}")
+        if not all(isinstance(r, dict) for r in rows):
+            raise ValueError("each request in the JSON log must be an object")
         return rows
     return list(csv.DictReader(io.StringIO(text)))
 

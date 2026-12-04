@@ -13,9 +13,9 @@ Reviewed: 2026-11-30. General information, not legal advice. Each link was opene
 | Right | Rule | Source | Last checked |
 |---|---|---|---|
 | Erasure | In certain cases, such as data no longer needed, unlawful use, or a successful objection. Not absolute: freedom of expression is an exception. | UK GDPR Art. 17, https://www.legislation.gov.uk/eur/2016/679/article/17 | 2026-11-30 |
-| Time to answer | One month. It can be extended by two months if you're told why within the first month. The clock starts when the site has any ID information it was entitled to ask for. | Data (Use and Access) Act 2025, s. 76, https://www.legislation.gov.uk/ukpga/2025/18/section/76 | 2026-11-30 |
+| Time to answer | One month. It can be extended by two months if you're told why within the first month. The clock starts when the site has any ID information it was entitled to ask for. | Data (Use and Access) Act 2025, s. 76, https://www.legislation.gov.uk/ukpga/2025/18/section/76 | 2026-12-04 |
 | ID | Extra information only with "reasonable doubts" about who is asking | UK GDPR Art. 12(6), https://www.legislation.gov.uk/eur/2016/679/article/12 | 2026-11-30 |
-| Complain to the company | It must make complaining easy, confirm receipt within 30 days and tell you the outcome. In force since 19 June 2026. | Data Protection Act 2018, s. 164A, https://www.legislation.gov.uk/ukpga/2018/12/section/164A | 2026-11-30 |
+| Complain to the company | It must make complaining easy, confirm receipt within 30 days and tell you the outcome. In force since 19 June 2026. | Data Protection Act 2018, s. 164A, https://www.legislation.gov.uk/ukpga/2018/12/section/164A | 2026-12-04 |
 
 The rule that pauses the clock while a company asks what you mean covers access requests only, not erasure.
 

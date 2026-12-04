@@ -29,7 +29,7 @@ Reviewed: 2026-11-30. General information, not legal advice. Each link was opene
 | Verifying a delete request | The site must try what it already holds first. Verification must be free. No notarized papers unless the site pays for them. | 7060(c) to (e) |
 | A helper acting for you | The site may ask for your signed permission, and may ask you to confirm it or verify who you are | 7063(a) |
 
-Source: CCPA regulations, official text in force from 1 January 2026, https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf (last checked 2026-11-30).
+Source: CCPA regulations, official text in force from 1 January 2026, https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf. The sections cited here and in `scripts/request_letter.py` (7021, 7022(f)(1), 7026(d), (f) and (g), 7060(b) to (e)) were last checked against it on 2026-12-04.
 
 **Limits.** Only California residents have these rights, and only larger or data-selling businesses are covered. Publicly available information, such as property records, is outside the law, and the delete right covers only data collected from the user. So a site can refuse to delete a listing built on other sources. DROP and the opt-out work better for people-search sites. Law: CCPA statute, https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf (last checked 2026-11-30).
 

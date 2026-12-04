@@ -68,13 +68,19 @@ PATTERNS = [
 ]
 
 
-def check_new_data(field, value):
-    """Warn when free text looks like a detail the listing may not show."""
-    found = []
-    for label, rx in PATTERNS:
-        if rx.search(value):
+def check_new_data(field, value, patterns=PATTERNS):
+    """Warn about each kind of detail in free text that the listing may not show.
+
+    Patterns are tried in order. Text already matched by an earlier pattern is
+    skipped, so a date or personal number isn't also reported as a phone number.
+    """
+    found, taken = [], []
+    for label, rx in patterns:
+        spans = [m.span() for m in rx.finditer(value)
+                 if not any(m.start() < end and start < m.end() for start, end in taken)]
+        if spans:
+            taken += spans
             found.append(f"--{field} contains what looks like {label}. Use only what the listing already shows; remove it unless the listing shows it.")
-            break
     return found
 
 
@@ -227,6 +233,10 @@ def build(args):
             warnings.append("--listing-url does not start with http:// or https://.")
     for field, value in (("name", name), ("reason", reason), ("asked-for", args.asked_for or "")):
         warnings += check_new_data(field, value)
+    if request != "id-pushback" and link != PH_LINK:
+        # A search link can carry what the user typed. Page ids often look like
+        # phone numbers or dates, so only emails and personal numbers are checked here.
+        warnings += check_new_data("listing-url", link, PATTERNS[:2])
     if len(reason) > 200:
         warnings.append("--reason is long. Keep it short and not sensitive.")
 

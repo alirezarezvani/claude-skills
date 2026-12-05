@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "name": "gemini-cli-skills",
-  "total_skills": 473,
+  "total_skills": 474,
   "skills": [
     {
       "name": "content-strategist",
@@ -2179,6 +2179,11 @@
       "description": "Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilience Act (CRA, Regulation 2024/2847) applies, has to report an actively exploited vulnerability or security incident under Article 14 (24h/72h deadlines, ENISA Single Reporting Platform), must classify products as important or critical, pick a conformity route or support period, check an SBOM, or get to CE marking by December 2027. Four deterministic scripts with cited articles."
     },
     {
+      "name": "data-broker-removal",
+      "category": "ra-qm",
+      "description": "Use when a person wants their own listing taken off data broker or people-search sites (Spokeo, Whitepages, 192.com, Ratsit, MrKoll and others), asks how to opt out of or delete such a listing, wants to know why it came back, or a site demands ID before removing it. Covers the US with California (CCPA, DROP), the UK (UK GDPR), the EU/EEA (GDPR) and Sweden. Finds the listings, reports them, then drafts requests the person sends. Not for looking up other people."
+    },
+    {
       "name": "dora-readiness",
       "category": "ra-qm",
       "description": "Use when a bank, payment or e-money institution, investment firm, insurer, crypto-asset service provider or fund manager in the EU faces DORA (Regulation 2022/2554, Digital Operational Resilience Act) - is an ICT outage or cyber incident major, when the initial (4h/24h), intermediate (72h) and final reports are due, weekends included; the register of information; ICT or cloud contracts missing audit rights, exit plans or other Article 30 terms; scope and the simplified framework for small firms. Not for DORA DevOps metrics. Three deterministic scripts with cited articles."
@@ -2447,7 +2452,7 @@
       "description": "Project-management resources"
     },
     "ra-qm": {
-      "count": 23,
+      "count": 24,
       "description": "Ra-qm resources"
     },
     "research": {

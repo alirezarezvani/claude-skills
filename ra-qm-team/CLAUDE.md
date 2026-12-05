@@ -1,6 +1,6 @@
 # Regulatory Affairs & Quality Management Skills - Claude Code Guidance
 
-This guide covers the RA/QM compliance skills for HealthTech/MedTech companies: the 14 core skills below, plus the standalone readiness plugins listed under "Standalone compliance plugins".
+This guide covers the RA/QM compliance skills for HealthTech/MedTech companies: the 14 core skills below, plus the standalone readiness plugins listed under "Standalone compliance plugins" and the individual-privacy skill under "Individual privacy".
 
 ## RA/QM Skills Overview
 
@@ -37,6 +37,9 @@ This guide covers the RA/QM compliance skills for HealthTech/MedTech companies: 
 - cmmc-readiness - CMMC 2.0 Level 2
 - access-lifecycle - user access review evidence
 - eu-ai-act-specialist, iso42001-specialist - AI regulation and AI management systems
+
+**Individual privacy (bundled in ra-qm-skills, not a standalone plugin):**
+- data-broker-removal - a person's own listings on data broker and people-search sites: find them, draft GDPR / UK GDPR / CCPA removal requests the person sends, track the legal deadlines
 
 ## Compliance Frameworks
 

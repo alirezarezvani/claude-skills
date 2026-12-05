@@ -94,7 +94,7 @@ product-skills 3286
 prompt-governance 224
 pulse 220
 pw 1490
-ra-qm-skills 7169
+ra-qm-skills 7654
 readme-polish 439
 reflect-skill 230
 research-ops-skills 1572

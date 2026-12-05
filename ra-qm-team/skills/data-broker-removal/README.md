@@ -28,7 +28,7 @@ Both are standard-library Python 3 with no network calls. Exit codes: 0 fine, 1 
 | Path | Contents |
 |---|---|
 | `SKILL.md` | Workflow, hard rules, anti-patterns |
-| `references/` | Region files, parent companies, safety stops, final tips |
+| `references/` | Region files, parent companies, safety stops, report and request detail, anti-patterns, final tips |
 | `scripts/` | Letter generator and follow-up log |
 | `assets/requests.example.csv` | A sample request log |
 | `evals/evals.json` | Three behaviour cases |

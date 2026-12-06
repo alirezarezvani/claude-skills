@@ -70,6 +70,9 @@ Before creating competitor pages, understand:
 
 ## Page Formats
 
+### Testimonials and switcher stories
+Testimonials, switcher stories, customer counts and ratings come only from the user. If they gave none, keep the section as a clearly marked placeholder (`[switcher quote from a real customer]`) and say what to collect. Never write a quote or a name yourself.
+
 ### Format 1: [Competitor] Alternative (Singular)
 
 **Search intent**: User is actively looking to switch from a specific competitor
@@ -166,7 +169,7 @@ Include tier-by-tier comparison, what's included, hidden costs, and total cost c
 Be explicit about ideal customer for each option. Honest recommendations build trust.
 
 ### Migration Section
-Cover what transfers, what needs reconfiguration, support offered, and quotes from customers who switched.
+Cover what transfers, what needs reconfiguration, support offered, and quotes from customers who switched. Import tools, migration help and time estimates come from the user's product facts. If they gave none, describe generic export-and-recreate steps or leave a `[migration support we offer]` slot, and don't state the competitor's export or import features unless the user supplied them.
 
 **For detailed templates**: See [references/templates.md](references/templates.md)
 

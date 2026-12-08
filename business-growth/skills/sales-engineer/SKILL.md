@@ -52,7 +52,7 @@ python scripts/competitive_matrix_builder.py competitive_data.json --format json
 python -c "import json; d=json.load(open('phase2_competitive.json')); print('Differentiators:', d['differentiators']); print('Vulnerabilities:', d['vulnerabilities'])"
 ```
 
-**Output:** Solution architecture, competitive positioning, technical differentiation strategy.
+**Output:** Solution architecture, competitive positioning, technical differentiation strategy. Competitor capabilities, gaps and pricing come from data the user or the competitive_data.json gives. If there is none, argue from your own product facts and list competitor points as things to verify; don't state them as fact.
 
 **Validation checkpoint:** Confirm at least one strong differentiator exists per customer priority before proceeding to Phase 3. If no differentiators found, escalate to Product Team (see Integration Points).
 
@@ -132,7 +132,7 @@ python -c "import json; p=json.load(open('phase4_poc_plan.json')); print('Go/No-
 
 **Purpose:** Parse RFP/RFI requirements, score coverage, identify gaps, and generate bid/no-bid recommendations.
 
-**Coverage Categories:** Full (100%), Partial (50%), Planned (25%), Gap (0%).  
+**Coverage Categories:** Full (100%), Partial (50%), Planned (25%), Gap (0%). Assign each from what the product facts say, not from what would help the bid. A Planned item gets a roadmap date only if the product team gave one; otherwise write `date not committed` and never propose one.  
 **Priority Weighting:** Must-Have 3×, Should-Have 2×, Nice-to-Have 1×.
 
 **Bid/No-Bid Logic:**

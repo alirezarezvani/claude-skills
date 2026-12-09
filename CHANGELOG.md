@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- **c-level-agents, compliance-os, engineering-advanced-skills**: the `vendor/` trees those plugins ship are now real files instead of relative symlinks, so a checkout made with `core.symlinks=false` — which is what `claude plugin marketplace add` produces on Windows — no longer turns them into 30-60 byte pointer files. All 299 `${CLAUDE_PLUGIN_ROOT}/vendor/...` references in those plugins resolve under every checkout setting; `scripts/test_vendor_materialization.py` keeps it that way (#1196).
+
 ## [2.14.20] - 2026-12-03 — figure-view, agent-harness bundles and Prisma 7 fixes
 
 ### Added

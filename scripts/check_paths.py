@@ -28,6 +28,11 @@ import sys
 EXCLUDED_DIRS = {
     ".git", ".codex", ".gemini", ".hermes", ".vibe", "docs", "audit",
     "node_modules", ".github", ".claude", ".claude-plugin",
+    # vendor/ trees are verbatim copies of skills that live elsewhere in the
+    # repo, so their own ../ sibling references belong to the source location,
+    # not to the copy. A plugin's ${CLAUDE_PLUGIN_ROOT}/vendor/... references are
+    # still checked: those live in the plugin's own SKILL.md/agent/command files.
+    "vendor",
 }
 
 # Token-style paths anchored on a canonical content dir, with a known extension.

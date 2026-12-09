@@ -74,6 +74,10 @@ def canonical_walk(root: Path):
             if entry.is_dir():
                 if current == root and entry.name in EXCLUDED_TOP_LEVEL:
                     continue
+                # vendor/ holds copies of skills that already live elsewhere in the
+                # tree, so counting them would double the headline skill count.
+                if entry.name == "vendor":
+                    continue
                 stack.append(entry)
             elif entry.is_file():
                 yield entry

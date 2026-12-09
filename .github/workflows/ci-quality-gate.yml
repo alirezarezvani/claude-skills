@@ -197,6 +197,14 @@ jobs:
         run: |
           python3 scripts/test_derive_counters.py
 
+      # G1 only fails a broken ${CLAUDE_PLUGIN_ROOT}/vendor/... reference when the
+      # link cannot resolve, which is what a checkout with core.symlinks=true
+      # hides. This asserts the invariant itself, so a vendor/ tree shipped as a
+      # symlink fails here instead of only on a Windows install (issue #1196).
+      - name: Vendor materialization guard (blocking)
+        run: |
+          python3 scripts/test_vendor_materialization.py
+
       - name: Verified tier and hero config (gate G15 — blocking)
         run: |
           python3 scripts/build_verified_tier.py --check

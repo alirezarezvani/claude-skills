@@ -57,12 +57,12 @@ def one_stage(urls, users, secs, body, timeout):
         while time.monotonic() < stop:
             url = urls[n % len(urls)]
             n += 1
-            req = urllib.request.Request(url, data=data, method="POST" if data else "GET",
+            req = urllib.request.Request(url, data=data, method="POST" if data else "GET",  # noqa: SEC-AUDITOR (only the URLs the user passes; localhost unless --allow-host, by design)
                                          headers={"Content-Type": "application/json",
                                                   "User-Agent": "ai-built-to-last crowd test"})
             t0 = time.monotonic()
             try:
-                with urllib.request.urlopen(req, timeout=timeout) as r:
+                with urllib.request.urlopen(req, timeout=timeout) as r:  # noqa: SEC-AUDITOR (only the URLs the user passes; localhost unless --allow-host, by design)
                     r.read()
                     good = 200 <= r.status < 400
             except (urllib.error.URLError, OSError, ValueError):

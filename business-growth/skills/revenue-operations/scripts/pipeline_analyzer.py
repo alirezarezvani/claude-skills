@@ -13,7 +13,11 @@ import argparse
 import json
 import sys
 from datetime import datetime, date
-from typing import Any
+from typing import Any, Optional
+
+
+# Stages that have left the pipeline
+CLOSED_STAGES = ("Closed Won", "Closed Lost")
 
 
 def safe_divide(numerator: float, denominator: float, default: float = 0.0) -> float:
@@ -39,10 +43,12 @@ def calculate_coverage_ratio(deals: list[dict], quota: float) -> dict[str, Any]:
 
     Target: 3-4x pipeline coverage for healthy pipeline.
     """
-    total_pipeline = sum(d["value"] for d in deals if d["stage"] != "Closed Won")
-    ratio = safe_divide(total_pipeline, quota)
+    total_pipeline = sum(d["value"] for d in deals if d["stage"] not in CLOSED_STAGES)
+    ratio = total_pipeline / quota if quota > 0 else None
 
-    if ratio >= 4.0:
+    if ratio is None:
+        rating = "N/A"  # nothing to cover without a quota
+    elif ratio >= 4.0:
         rating = "Strong"
     elif ratio >= 3.0:
         rating = "Healthy"
@@ -54,7 +60,7 @@ def calculate_coverage_ratio(deals: list[dict], quota: float) -> dict[str, Any]:
     return {
         "total_pipeline_value": total_pipeline,
         "quota": quota,
-        "coverage_ratio": round(ratio, 2),
+        "coverage_ratio": None if ratio is None else round(ratio, 2),
         "rating": rating,
         "target": "3.0x - 4.0x",
     }
@@ -84,14 +90,14 @@ def calculate_stage_conversion_rates(
         to_stage = stages[i + 1]
         from_count = stage_counts[from_stage]
         to_count = stage_counts[to_stage]
-        rate = safe_divide(to_count, from_count) * 100
+        rate = to_count / from_count * 100 if from_count else None
 
         conversions.append({
             "from_stage": from_stage,
             "to_stage": to_stage,
             "from_count": from_count,
             "to_count": to_count,
-            "conversion_rate_pct": round(rate, 1),
+            "conversion_rate_pct": None if rate is None else round(rate, 1),
         })
 
     return conversions
@@ -106,15 +112,14 @@ def calculate_sales_velocity(deals: list[dict]) -> dict[str, Any]:
     if not deals:
         return {
             "num_opportunities": 0,
-            "avg_deal_size": 0,
-            "win_rate_pct": 0,
-            "avg_cycle_days": 0,
-            "velocity_per_day": 0,
-            "velocity_per_month": 0,
+            "avg_deal_size": None,
+            "win_rate_pct": None,
+            "avg_cycle_days": None,
+            "velocity_per_day": None,
+            "velocity_per_month": None,
         }
 
     won_deals = [d for d in deals if d["stage"] == "Closed Won"]
-    open_deals = [d for d in deals if d["stage"] != "Closed Won"]
     all_considered = deals
 
     num_opportunities = len(all_considered)
@@ -126,17 +131,22 @@ def calculate_sales_velocity(deals: list[dict]) -> dict[str, Any]:
         sum(d["age_days"] for d in all_considered), num_opportunities
     )
 
-    velocity_per_day = safe_divide(
-        num_opportunities * avg_deal_size * win_rate, avg_cycle_days
-    )
+    # Without a positive cycle length there is no rate per day
+    velocity_per_day = None
+    if avg_cycle_days > 0:
+        velocity_per_day = (
+            num_opportunities * avg_deal_size * win_rate / avg_cycle_days
+        )
 
     return {
         "num_opportunities": num_opportunities,
         "avg_deal_size": round(avg_deal_size, 2),
         "win_rate_pct": round(win_rate * 100, 1),
         "avg_cycle_days": round(avg_cycle_days, 1),
-        "velocity_per_day": round(velocity_per_day, 2),
-        "velocity_per_month": round(velocity_per_day * 30, 2),
+        "velocity_per_day": None if velocity_per_day is None else round(velocity_per_day, 2),
+        "velocity_per_month": (
+            None if velocity_per_day is None else round(velocity_per_day * 30, 2)
+        ),
     }
 
 
@@ -167,7 +177,7 @@ def analyze_deal_aging(
     at_risk_deals = 0
 
     for deal in deals:
-        if deal["stage"] == "Closed Won":
+        if deal["stage"] in CLOSED_STAGES:
             continue
 
         stage = deal["stage"]
@@ -210,7 +220,7 @@ def assess_pipeline_risk(
     - Stage distribution health
     - Coverage gap by quarter
     """
-    open_deals = [d for d in deals if d["stage"] != "Closed Won"]
+    open_deals = [d for d in deals if d["stage"] not in CLOSED_STAGES]
     total_pipeline = sum(d["value"] for d in open_deals)
 
     # Concentration risk
@@ -273,7 +283,9 @@ def assess_pipeline_risk(
     quarterly_target = quota / 4
     coverage_gaps = []
     for quarter, value in sorted(quarterly_coverage.items()):
-        coverage = safe_divide(value, quarterly_target)
+        if quota <= 0:
+            break  # no target to fall short of
+        coverage = value / quarterly_target
         if coverage < 3.0:
             coverage_gaps.append({
                 "quarter": quarter,
@@ -289,15 +301,18 @@ def assess_pipeline_risk(
         risk_factors += 2
     if len(empty_stages) > 0:
         risk_factors += 1
-    if len(coverage_gaps) > 0:
+    # With nothing open there is no quarter to list, but every quarter is short
+    if len(coverage_gaps) > 0 or (quota > 0 and not open_deals):
         risk_factors += 1
-    if safe_divide(total_pipeline, quota) < 3.0:
+    if quota > 0 and total_pipeline / quota < 3.0:
         risk_factors += 2
 
     if risk_factors >= 4:
         overall_risk = "HIGH"
     elif risk_factors >= 2:
         overall_risk = "MEDIUM"
+    elif quota <= 0:
+        overall_risk = "N/A"  # coverage was not checked, so LOW would be a guess
     else:
         overall_risk = "LOW"
 
@@ -324,19 +339,28 @@ def analyze_pipeline(data: dict) -> dict[str, Any]:
     deals = data["deals"]
     quota = data["quota"]
     stages = data["stages"]
+    # A lost deal left from some earlier stage; it did not pass through the rest
+    funnel = [stage for stage in stages if stage != "Closed Lost"]
     average_cycle_days = data.get("average_cycle_days", 45)
 
     return {
         "coverage": calculate_coverage_ratio(deals, quota),
-        "stage_conversions": calculate_stage_conversion_rates(deals, stages),
+        "stage_conversions": calculate_stage_conversion_rates(deals, funnel),
         "velocity": calculate_sales_velocity(deals),
         "aging": analyze_deal_aging(deals, average_cycle_days, stages),
-        "risk": assess_pipeline_risk(deals, quota, stages),
+        "risk": assess_pipeline_risk(deals, quota, funnel),
     }
 
 
-def format_currency(value: float) -> str:
-    """Format a number as currency."""
+def format_value(value: Optional[float], unit: str) -> str:
+    """Format a number with its unit, or n/a when it has no value."""
+    return "n/a" if value is None else f"{value}{unit}"
+
+
+def format_currency(value: Optional[float]) -> str:
+    """Format a number as currency, or n/a when it has no value."""
+    if value is None:
+        return "n/a"
     if value >= 1_000_000:
         return f"${value / 1_000_000:,.1f}M"
     elif value >= 1_000:
@@ -358,7 +382,10 @@ def format_text_report(results: dict) -> str:
     lines.append("-" * 40)
     lines.append(f"  Total Pipeline:   {format_currency(cov['total_pipeline_value'])}")
     lines.append(f"  Quota Target:     {format_currency(cov['quota'])}")
-    lines.append(f"  Coverage Ratio:   {cov['coverage_ratio']}x  (Target: {cov['target']})")
+    lines.append(
+        f"  Coverage Ratio:   {format_value(cov['coverage_ratio'], 'x')}  "
+        f"(Target: {cov['target']})"
+    )
     lines.append(f"  Rating:           {cov['rating']}")
 
     # Stage Conversions
@@ -368,7 +395,7 @@ def format_text_report(results: dict) -> str:
     for conv in results["stage_conversions"]:
         lines.append(
             f"  {conv['from_stage']} -> {conv['to_stage']}: "
-            f"{conv['conversion_rate_pct']}% "
+            f"{format_value(conv['conversion_rate_pct'], '%')} "
             f"({conv['to_count']}/{conv['from_count']})"
         )
 
@@ -379,8 +406,8 @@ def format_text_report(results: dict) -> str:
     lines.append("-" * 40)
     lines.append(f"  Opportunities:    {vel['num_opportunities']}")
     lines.append(f"  Avg Deal Size:    {format_currency(vel['avg_deal_size'])}")
-    lines.append(f"  Win Rate:         {vel['win_rate_pct']}%")
-    lines.append(f"  Avg Cycle:        {vel['avg_cycle_days']} days")
+    lines.append(f"  Win Rate:         {format_value(vel['win_rate_pct'], '%')}")
+    lines.append(f"  Avg Cycle:        {format_value(vel['avg_cycle_days'], ' days')}")
     lines.append(f"  Velocity/Day:     {format_currency(vel['velocity_per_day'])}")
     lines.append(f"  Velocity/Month:   {format_currency(vel['velocity_per_month'])}")
 

@@ -12,14 +12,7 @@ Usage:
 import argparse
 import json
 import sys
-from typing import Any
-
-
-def safe_divide(numerator: float, denominator: float, default: float = 0.0) -> float:
-    """Safely divide two numbers, returning default if denominator is zero."""
-    if denominator == 0:
-        return default
-    return numerator / denominator
+from typing import Any, Optional
 
 
 # --- Benchmark tables ---
@@ -152,6 +145,15 @@ def rate_metric(metric_name: str, value: float) -> dict[str, str]:
     }
 
 
+def without_value(label: str, rating: str = "N/A") -> dict[str, str]:
+    """Return the rating fields for a metric whose ratio has no meaningful value.
+
+    "N/A" means the inputs say nothing about efficiency. "Red" is for inputs that
+    are clearly bad even though the ratio itself cannot be read.
+    """
+    return {"rating": rating, "label": label, "percentile": "N/A"}
+
+
 def calculate_magic_number(net_new_arr: float, sm_spend: float) -> dict[str, Any]:
     """Calculate Magic Number.
 
@@ -163,13 +165,18 @@ def calculate_magic_number(net_new_arr: float, sm_spend: float) -> dict[str, Any
         sm_spend: Sales & marketing spend in the prior period.
 
     Returns:
-        Magic number value with rating and benchmark.
+        Magic number value with rating and benchmark. The value is None when there
+        is no S&M spend to measure against.
     """
-    value = safe_divide(net_new_arr, sm_spend)
-    benchmark = rate_metric("magic_number", value)
+    value = None
+    if sm_spend > 0:
+        value = net_new_arr / sm_spend
+        benchmark = rate_metric("magic_number", value)
+    else:
+        benchmark = without_value("Undefined - no S&M spend to measure against")
 
     return {
-        "value": round(value, 2),
+        "value": None if value is None else round(value, 2),
         "net_new_arr": net_new_arr,
         "sm_spend": sm_spend,
         "formula": "Net New ARR / Prior Period S&M Spend",
@@ -197,20 +204,32 @@ def calculate_ltv_cac(
         cac: Customer acquisition cost.
 
     Returns:
-        LTV:CAC ratio with component values, rating, and benchmark.
+        LTV:CAC ratio with component values, rating, and benchmark. The LTV is
+        None without positive churn, and the ratio is None without an LTV or a CAC.
     """
     gross_margin = gross_margin_pct / 100
     churn_rate = annual_churn_rate_pct / 100
 
     arpa_annual = arpa_monthly * 12
-    ltv = safe_divide(arpa_annual * gross_margin, churn_rate)
-    ratio = safe_divide(ltv, cac)
-
-    benchmark = rate_metric("ltv_cac_ratio", ratio)
+    ltv = None
+    ratio = None
+    if arpa_monthly < 0:
+        benchmark = without_value("Undefined - ARPA is negative, check the input")
+    elif churn_rate <= 0:
+        benchmark = without_value(
+            "Undefined - LTV has no limit without churn, use CAC payback"
+        )
+    else:
+        ltv = arpa_annual * gross_margin / churn_rate
+        if cac > 0:
+            ratio = ltv / cac
+            benchmark = rate_metric("ltv_cac_ratio", ratio)
+        else:
+            benchmark = without_value("Undefined - no acquisition cost to compare with")
 
     return {
-        "ratio": round(ratio, 1),
-        "ltv": round(ltv, 2),
+        "ratio": None if ratio is None else round(ratio, 1),
+        "ltv": None if ltv is None else round(ltv, 2),
         "cac": cac,
         "arpa_monthly": arpa_monthly,
         "arpa_annual": arpa_annual,
@@ -236,16 +255,26 @@ def calculate_cac_payback(
         gross_margin_pct: Gross margin as percentage.
 
     Returns:
-        CAC payback months with rating and benchmark.
+        CAC payback months with rating and benchmark. The months are None when
+        there is no CAC to recover or no gross profit to recover it from.
     """
     gross_margin = gross_margin_pct / 100
     monthly_contribution = arpa_monthly * gross_margin
-    payback_months = safe_divide(cac, monthly_contribution)
-
-    benchmark = rate_metric("cac_payback_months", payback_months)
+    payback_months = None
+    if arpa_monthly < 0:
+        benchmark = without_value("Undefined - ARPA is negative, check the input")
+    elif cac <= 0:
+        benchmark = without_value("Undefined - no acquisition cost to recover")
+    elif monthly_contribution <= 0:
+        benchmark = without_value(
+            "Never pays back - no gross profit per account", rating="Red"
+        )
+    else:
+        payback_months = cac / monthly_contribution
+        benchmark = rate_metric("cac_payback_months", payback_months)
 
     return {
-        "months": round(payback_months, 1),
+        "months": None if payback_months is None else round(payback_months, 1),
         "cac": cac,
         "arpa_monthly": arpa_monthly,
         "gross_margin_pct": gross_margin_pct,
@@ -262,18 +291,37 @@ def calculate_burn_multiple(net_burn: float, net_new_arr: float) -> dict[str, An
     Formula: Net Burn / Net New ARR
     Target: <2x (lower is better)
 
+    The multiple prices growth, so it only exists when ARR grew. Dividing anyway
+    would rate a company that burns cash while shrinking (positive / negative) and
+    one that shrinks without burning (negative / negative) as efficient.
+
     Args:
-        net_burn: Net cash burn in the period.
+        net_burn: Net cash burn in the period (negative when cash was generated).
         net_new_arr: Net new ARR added in the period.
 
     Returns:
-        Burn multiple with rating and benchmark.
+        Burn multiple with rating and benchmark. The value is None when ARR did
+        not grow.
     """
-    value = safe_divide(net_burn, net_new_arr)
-    benchmark = rate_metric("burn_multiple", value)
+    value = None
+    if net_new_arr > 0:
+        value = net_burn / net_new_arr
+        benchmark = rate_metric("burn_multiple", value)
+        if net_burn < 0:
+            benchmark["label"] = "Below 0x - Generating cash while growing"
+    elif net_burn <= 0:
+        benchmark = without_value("Undefined - no cash burned and no ARR growth")
+    elif net_new_arr == 0:
+        benchmark = without_value(
+            "Undefined - cash burned with no net new ARR, report burn in dollars"
+        )
+    else:
+        benchmark = without_value(
+            "No multiple - burning cash while ARR shrinks", rating="Red"
+        )
 
     return {
-        "value": round(value, 2),
+        "value": None if value is None else round(value, 2),
         "net_burn": net_burn,
         "net_new_arr": net_new_arr,
         "formula": "Net Burn / Net New ARR",
@@ -328,15 +376,24 @@ def calculate_ndr(
         churned_arr: Revenue lost from customer churn.
 
     Returns:
-        NDR percentage with rating and benchmark.
+        NDR percentage with rating and benchmark. The percentage is None when
+        there was no ARR to retain or a movement has the wrong sign.
     """
     ending_arr = beginning_arr + expansion_arr - contraction_arr - churned_arr
-    ndr_pct = safe_divide(ending_arr, beginning_arr) * 100
-
-    benchmark = rate_metric("ndr_pct", ndr_pct)
+    ndr_pct = None
+    if beginning_arr <= 0:
+        benchmark = without_value("Undefined - no beginning ARR to retain")
+    elif min(expansion_arr, contraction_arr, churned_arr) < 0:
+        # A loss entered as a negative amount would be added back as growth.
+        benchmark = without_value(
+            "Undefined - enter expansion, contraction and churn as positive amounts"
+        )
+    else:
+        ndr_pct = ending_arr / beginning_arr * 100
+        benchmark = rate_metric("ndr_pct", ndr_pct)
 
     return {
-        "ndr_pct": round(ndr_pct, 1),
+        "ndr_pct": None if ndr_pct is None else round(ndr_pct, 1),
         "beginning_arr": beginning_arr,
         "expansion_arr": expansion_arr,
         "contraction_arr": contraction_arr,
@@ -346,6 +403,17 @@ def calculate_ndr(
         "target": ">110%",
         **benchmark,
     }
+
+
+# (result key, display name, value field, unit)
+METRICS_ORDER = [
+    ("magic_number", "Magic Number", "value", ""),
+    ("ltv_cac", "LTV:CAC Ratio", "ratio", ":1"),
+    ("cac_payback", "CAC Payback", "months", " months"),
+    ("burn_multiple", "Burn Multiple", "value", "x"),
+    ("rule_of_40", "Rule of 40", "value", "%"),
+    ("ndr", "Net Dollar Retention", "ndr_pct", "%"),
+]
 
 
 def generate_recommendations(metrics: dict) -> list[str]:
@@ -358,6 +426,11 @@ def generate_recommendations(metrics: dict) -> list[str]:
         List of recommendation strings.
     """
     recs = []
+
+    # Metrics without a value: say why instead of quoting a number
+    for key, name, field, _ in METRICS_ORDER:
+        if metrics[key][field] is None:
+            recs.append(f"{name} has no value for this input. {metrics[key]['label']}.")
 
     # Magic Number
     mn = metrics["magic_number"]
@@ -389,7 +462,7 @@ def generate_recommendations(metrics: dict) -> list[str]:
 
     # CAC Payback
     cp = metrics["cac_payback"]
-    if cp["rating"] == "Red":
+    if cp["rating"] == "Red" and cp["months"] is not None:
         recs.append(
             f"CAC payback is {cp['months']} months (target <18). Capital recovery is too slow. "
             "Reduce acquisition costs or increase gross-margin-weighted ARPA."
@@ -397,7 +470,7 @@ def generate_recommendations(metrics: dict) -> list[str]:
 
     # Burn Multiple
     bm = metrics["burn_multiple"]
-    if bm["rating"] == "Red":
+    if bm["rating"] == "Red" and bm["value"] is not None:
         recs.append(
             f"Burn multiple is {bm['value']}x (target <2x). Cash consumption relative to "
             "growth is unsustainable. Prioritize operating efficiency and path to profitability."
@@ -494,8 +567,15 @@ def calculate_all_metrics(data: dict) -> dict[str, Any]:
     return metrics
 
 
-def format_currency(value: float) -> str:
-    """Format a number as currency."""
+def format_value(value: Optional[float], unit: str) -> str:
+    """Format a metric value with its unit, or n/a when it has no value."""
+    return "n/a" if value is None else f"{value}{unit}"
+
+
+def format_currency(value: Optional[float]) -> str:
+    """Format a number as currency, or n/a when it has no value."""
+    if value is None:
+        return "n/a"
     if abs(value) >= 1_000_000:
         return f"${value / 1_000_000:,.1f}M"
     elif abs(value) >= 1_000:
@@ -511,25 +591,16 @@ def format_text_report(results: dict) -> str:
     lines.append("=" * 70)
 
     # Metric summary table
-    metrics_order = [
-        ("magic_number", "Magic Number", lambda m: f"{m['value']}"),
-        ("ltv_cac", "LTV:CAC Ratio", lambda m: f"{m['ratio']}:1"),
-        ("cac_payback", "CAC Payback", lambda m: f"{m['months']} months"),
-        ("burn_multiple", "Burn Multiple", lambda m: f"{m['value']}x"),
-        ("rule_of_40", "Rule of 40", lambda m: f"{m['value']}%"),
-        ("ndr", "Net Dollar Retention", lambda m: f"{m['ndr_pct']}%"),
-    ]
-
     lines.append("")
     lines.append("METRICS SUMMARY")
     lines.append("-" * 70)
     lines.append(f"  {'Metric':25s} {'Value':>12s} {'Rating':>8s} {'Target':>15s}")
     lines.append(f"  {'':25s} {'':>12s} {'':>8s} {'':>15s}")
 
-    for key, name, fmt_fn in metrics_order:
+    for key, name, field, unit in METRICS_ORDER:
         m = results[key]
         lines.append(
-            f"  {name:25s} {fmt_fn(m):>12s} {m['rating']:>8s} {m['target']:>15s}"
+            f"  {name:25s} {format_value(m[field], unit):>12s} {m['rating']:>8s} {m['target']:>15s}"
         )
 
     # Detailed breakdown
@@ -540,7 +611,7 @@ def format_text_report(results: dict) -> str:
     # Magic Number
     mn = results["magic_number"]
     lines.append("")
-    lines.append(f"  MAGIC NUMBER: {mn['value']}")
+    lines.append(f"  MAGIC NUMBER: {format_value(mn['value'], '')}")
     lines.append(f"    Net New ARR:         {format_currency(mn['net_new_arr'])}")
     lines.append(f"    S&M Spend:           {format_currency(mn['sm_spend'])}")
     lines.append(f"    Rating:              {mn['rating']} - {mn['label']}")
@@ -549,7 +620,7 @@ def format_text_report(results: dict) -> str:
     # LTV:CAC
     lc = results["ltv_cac"]
     lines.append("")
-    lines.append(f"  LTV:CAC RATIO: {lc['ratio']}:1")
+    lines.append(f"  LTV:CAC RATIO: {format_value(lc['ratio'], ':1')}")
     lines.append(f"    Customer LTV:        {format_currency(lc['ltv'])}")
     lines.append(f"    CAC:                 {format_currency(lc['cac'])}")
     lines.append(f"    ARPA (Monthly):      {format_currency(lc['arpa_monthly'])}")
@@ -561,7 +632,7 @@ def format_text_report(results: dict) -> str:
     # CAC Payback
     cp = results["cac_payback"]
     lines.append("")
-    lines.append(f"  CAC PAYBACK: {cp['months']} months")
+    lines.append(f"  CAC PAYBACK: {format_value(cp['months'], ' months')}")
     lines.append(f"    CAC:                 {format_currency(cp['cac'])}")
     lines.append(f"    Monthly Contribution:{format_currency(cp['monthly_contribution'])}")
     lines.append(f"    Rating:              {cp['rating']} - {cp['label']}")
@@ -570,7 +641,7 @@ def format_text_report(results: dict) -> str:
     # Burn Multiple
     bm = results["burn_multiple"]
     lines.append("")
-    lines.append(f"  BURN MULTIPLE: {bm['value']}x")
+    lines.append(f"  BURN MULTIPLE: {format_value(bm['value'], 'x')}")
     lines.append(f"    Net Burn:            {format_currency(bm['net_burn'])}")
     lines.append(f"    Net New ARR:         {format_currency(bm['net_new_arr'])}")
     lines.append(f"    Rating:              {bm['rating']} - {bm['label']}")
@@ -588,7 +659,7 @@ def format_text_report(results: dict) -> str:
     # NDR
     ndr = results["ndr"]
     lines.append("")
-    lines.append(f"  NET DOLLAR RETENTION: {ndr['ndr_pct']}%")
+    lines.append(f"  NET DOLLAR RETENTION: {format_value(ndr['ndr_pct'], '%')}")
     lines.append(f"    Beginning ARR:       {format_currency(ndr['beginning_arr'])}")
     lines.append(f"    Expansion:           +{format_currency(ndr['expansion_arr'])}")
     lines.append(f"    Contraction:         -{format_currency(ndr['contraction_arr'])}")

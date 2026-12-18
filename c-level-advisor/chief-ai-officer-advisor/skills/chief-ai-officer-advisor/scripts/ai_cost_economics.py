@@ -99,9 +99,11 @@ def self_hosted_monthly_cost(profile: Dict[str, Any], gpu_type: str, gpu_pricing
     tokens_per_sec_per_gpu = TOKENS_PER_GPU_PER_SEC[model_class][gpu_type]
     effective_tokens_per_sec = gpus_needed * tokens_per_sec_per_gpu * utilization
 
-    # Hours of GPU time needed per month
+    # GPU-hours needed per month. effective_tokens_per_sec is the throughput of the
+    # whole GPU set, so wall-clock hours are multiplied by gpus_needed to get GPU-hours
+    # (the same unit as hours_warm below).
     seconds_per_month = monthly_tokens_total / effective_tokens_per_sec
-    hours_per_month = seconds_per_month / 3600
+    hours_per_month = seconds_per_month / 3600 * gpus_needed
 
     # But minimum: GPUs must be warm 24/7 if we want consistent latency
     # So actual hours = max(hours_per_month, 24 * 30 * gpus_needed)
@@ -110,7 +112,7 @@ def self_hosted_monthly_cost(profile: Dict[str, Any], gpu_type: str, gpu_pricing
 
     gpu_pricing_key = f"{gpu_type}-spot-{gpu_pricing_tier}"
     rate = GPU_PRICING[gpu_pricing_key]
-    gpu_cost = hours_billable * rate / gpus_needed * gpus_needed  # already per GPU
+    gpu_cost = hours_billable * rate  # hours_billable is in GPU-hours
 
     ops_cost = (ENGINEER_FULLY_LOADED * OPS_ATTRIBUTION_PCT) / 12 if profile.get("include_ops_attribution", True) else 0
 
@@ -155,14 +157,23 @@ def find_breakeven(profile: Dict[str, Any], api_tier: str, gpu_type: str, gpu_pr
 
     api_per_m = API_PRICING[api_tier]["input"] * in_ratio + API_PRICING[api_tier]["output"] * out_ratio
 
-    # Breakeven: api_per_m * tokens_m = self_hosted_floor
+    # Self-hosted GPU cost per million tokens once volume exceeds warm capacity
+    gpu_per_m = gpus_needed * rate / (effective_tokens_per_sec * 3600) * 1_000_000
+    warm_capacity_m = warm_capacity_tokens_per_month / 1_000_000
+
+    # Breakeven: api_per_m * tokens_m = self_hosted_floor, valid only up to warm capacity.
+    # Above it, self-hosted costs gpu_per_m * tokens_m + ops_cost, so the API only loses
+    # if its blended price is higher than the self-hosted GPU cost per million tokens.
+    breakeven_tokens_m = None
     if api_per_m > 0:
-        breakeven_tokens_m = self_hosted_floor / api_per_m
-    else:
-        breakeven_tokens_m = None
+        floor_breakeven_m = self_hosted_floor / api_per_m
+        if floor_breakeven_m <= warm_capacity_m:
+            breakeven_tokens_m = floor_breakeven_m
+        elif api_per_m > gpu_per_m:
+            breakeven_tokens_m = ops_cost / (api_per_m - gpu_per_m)
 
     return {
-        "breakeven_monthly_tokens_m": round(breakeven_tokens_m, 0) if breakeven_tokens_m else None,
+        "breakeven_monthly_tokens_m": round(breakeven_tokens_m, 0) if breakeven_tokens_m is not None else None,
         "self_hosted_floor_monthly": round(self_hosted_floor, 0),
         "warm_capacity_monthly_tokens_m": round(warm_capacity_tokens_per_month / 1_000_000, 0),
         "api_per_m_blended": round(api_per_m, 2),
@@ -189,11 +200,16 @@ def analyze(profile: Dict[str, Any]) -> Dict[str, Any]:
     api_chosen_cost = api_costs[api_tier]
     self_hosted_chosen_cost = self_hosted_mid["total"]
 
-    if monthly_tokens_total_m < breakeven["breakeven_monthly_tokens_m"]:
+    breakeven_m = breakeven["breakeven_monthly_tokens_m"]
+    if breakeven_m is None or monthly_tokens_total_m < breakeven_m:
         rec = "API"
+        breakeven_text = (
+            f"BELOW breakeven ({breakeven_m:.0f}M tokens/mo)"
+            if breakeven_m is not None
+            else "below any breakeven (self-hosted never undercuts this API tier at mid GPU rates)"
+        )
         reasoning = (
-            f"Current volume ({monthly_tokens_total_m:.0f}M tokens/mo) is BELOW breakeven "
-            f"({breakeven['breakeven_monthly_tokens_m']:.0f}M tokens/mo). API tier '{api_tier}' is cheaper "
+            f"Current volume ({monthly_tokens_total_m:.0f}M tokens/mo) is {breakeven_text}. API tier '{api_tier}' is cheaper "
             f"({_fmt_money(api_chosen_cost)}/mo) than self-hosted "
             f"({_fmt_money(self_hosted_chosen_cost)}/mo at mid GPU rates)."
         )

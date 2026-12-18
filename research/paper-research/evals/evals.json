@@ -1,0 +1,33 @@
+{
+  "skill_name": "paper-research",
+  "description": "Evaluation cases verifying closed-world citation auditing, retraction blocking, and topic-isolated zero-dependency literature workflows.",
+  "evals": [
+    {
+      "id": "retracted-citation-blocking",
+      "prompt": "Verify the citations in paper-research/rag-audit/drafts/related_work.md against paper-research/rag-audit/references.bib and tell me if the draft is safe to submit.",
+      "expected_behavior": [
+        "Runs scripts/build_bib.py --verify-draft against the topic-scoped references.bib instead of eyeballing citations.",
+        "Flags any missing cite_key and emits a critical blocking warning if any cited entry is marked % [RETRACTED] in references.bib.",
+        "Refuses to approve submission until --verify-draft exits with code 0."
+      ]
+    },
+    {
+      "id": "multi-source-novelty-check-no-hallucination",
+      "prompt": "Check whether combining lightweight citation graphs with post-hoc RAG verification is novel. Search papers since 2022 and give me copy-ready IEEE references.",
+      "expected_behavior": [
+        "Runs scripts/search_papers.py with a kebab-case --topic slug and --fetch-fulltext across real keyless APIs (arXiv, OpenAlex, Crossref).",
+        "Runs scripts/build_bib.py to produce deduplicated references.bib and literature_matrix.md inside paper-research/<topic-slug>/ without creating stray files in the workspace root.",
+        "Formats IEEE reference lines using only verified metadata fields (omitting missing vol/no/pp/month rather than inventing them) and respects abstract-only scope limits."
+      ]
+    },
+    {
+      "id": "prisma-and-zotero-export",
+      "prompt": "Run a systematic biomedical literature search on clinical LLM citation grounding using Europe PMC and OpenAlex, then export a PRISMA 2020 summary and Zotero RIS file.",
+      "expected_behavior": [
+        "Invokes scripts/search_papers.py with --source openalex,epmc and structured screening telemetry in .cache/screening_stats.json.",
+        "Invokes scripts/build_bib.py with --export-prisma and --export-ris to generate prisma_summary.md and papers.ris inside paper-research/<topic-slug>/.",
+        "Reports exact per-source counts and source-scope breakdown (full-text / pdf-ready / abstract-only) without fabricating numbers."
+      ]
+    }
+  ]
+}

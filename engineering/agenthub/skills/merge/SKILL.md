@@ -43,9 +43,11 @@ For each non-winning agent:
 # Create archive tag (preserves commits forever)
 git tag hub/archive/{session-id}/{agent-id} hub/{session-id}/{agent-id}/attempt-1
 
-# Delete branch ref (commits preserved via tag)
-git branch -D hub/{session-id}/{agent-id}/attempt-1
+# Verify: prints the tag name only if the tag points at the branch tip
+git tag --list hub/archive/{session-id}/{agent-id} --points-at hub/{session-id}/{agent-id}/attempt-1
 ```
+
+If the verify command prints nothing, stop and report. Keep that branch and its worktree.
 
 ### 4. Clean Up Worktrees
 
@@ -53,7 +55,16 @@ git branch -D hub/{session-id}/{agent-id}/attempt-1
 python {skill_path}/scripts/session_manager.py --cleanup {session-id}
 ```
 
-### 5. Post Merge Summary
+### 5. Delete Loser Branches
+
+Run this after step 4, because git refuses to delete a branch that is checked out in a worktree:
+
+```bash
+# Delete branch ref (commits preserved via tag)
+git branch -D hub/{session-id}/{agent-id}/attempt-1
+```
+
+### 6. Post Merge Summary
 
 Write `.agenthub/board/results/merge-summary.md`:
 
@@ -73,7 +84,7 @@ channel: results
 - **Worktrees cleaned**: {count}
 ```
 
-### 6. Update State
+### 7. Update State
 
 ```bash
 python {skill_path}/scripts/session_manager.py --update {session-id} --state merged

@@ -198,6 +198,11 @@ def _div(a: Optional[float], b: Optional[float]) -> Optional[float]:
     return a / b
 
 
+def _first(*values: Optional[float]) -> Optional[float]:
+    """First value that is not None, so an explicit 0 is kept (unlike `or`)."""
+    return next((v for v in values if v is not None), None)
+
+
 # --------------------------------------------------------------------------- #
 # Result / finding model
 # --------------------------------------------------------------------------- #
@@ -521,10 +526,11 @@ def scenario_value(row: Dict[str, Any], doc: Dict[str, Any],
     g1 = rate(row.get("stage1_growth"))
     if base is not None and g1 is not None:
         d = doc.get("dcf") if isinstance(doc.get("dcf"), dict) else {}
-        n1 = get(row, "stage1_years") or get(d, "stage1_years") or 10
-        fade = get(row, "fade_years") or get(d, "fade_years") or 0
-        term_g = rate(row.get("terminal_growth")) or rate(d.get("terminal_growth"))
-        wacc = rate(row.get("wacc")) or rate(d.get("wacc"))
+        n1 = _first(get(row, "stage1_years"), get(d, "stage1_years"), 10)
+        fade = _first(get(row, "fade_years"), get(d, "fade_years"), 0)
+        term_g = _first(rate(row.get("terminal_growth")),
+                        rate(d.get("terminal_growth")))
+        wacc = _first(rate(row.get("wacc")), rate(d.get("wacc")))
         net_debt = get(row, "net_debt")
         if net_debt is None:
             net_debt = get(d, "net_debt") or 0.0

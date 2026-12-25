@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "name": "gemini-cli-skills",
-  "total_skills": 473,
+  "total_skills": 474,
   "skills": [
     {
       "name": "content-strategist",
@@ -1219,6 +1219,11 @@
       "description": "Use when the user wants to get better at using Claude ('coach me', 'teach me Claude tricks', 'make me a power user'). Rates their prompts with prompt_rater.py and surfaces one relevant power-user tip per turn after activation."
     },
     {
+      "name": "claude-mem",
+      "category": "engineering-advanced",
+      "description": "Persistent cross-session agent memory via Claude-Mem 3-step progressive disclosure (search, timeline, get_observations) over local worker HTTP API or MCP (stdio and OAuth 2.1 Streamable-HTTP). Use when recalling prior project decisions, inspecting observation timelines, saving durable notes with secret redaction, or configuring claude-mem MCP."
+    },
+    {
       "name": "cloud-finops",
       "category": "engineering-advanced",
       "description": "Use for any cloud cost question on AWS, Azure or Google Cloud - a bill that jumped or one service that spiked (NAT gateway, egress, storage), cost anomaly alert thresholds, untagged or unallocated spend and tag cleanup for showback or chargeback, Savings Plans, Reserved Instances or committed use discounts (utilization, coverage, unused commitment, effective savings rate, whether to buy more), or whether cost per order or per customer got worse. Reads a FOCUS billing export with stdlib scripts."
@@ -2411,7 +2416,7 @@
       "description": "Engineering resources"
     },
     "engineering-advanced": {
-      "count": 99,
+      "count": 100,
       "description": "Engineering-advanced resources"
     },
     "finance": {

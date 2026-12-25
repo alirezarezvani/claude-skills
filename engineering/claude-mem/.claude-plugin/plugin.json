@@ -1,0 +1,15 @@
+{
+  "name": "claude-mem",
+  "description": "Persistent cross-session agent memory via Claude-Mem 3-step progressive disclosure (search -> timeline -> get_observations) over the local worker HTTP API (http://127.0.0.1:37777), pinned stdio MCP (npx -y claude-mem@17.18.1 mcp), and OAuth 2.1 Streamable-HTTP MCP (https://cmem.ai/api/mcp) with strict project isolation and secret redaction.",
+  "version": "2.14.27",
+  "author": {
+    "name": "ajsai47",
+    "url": "https://github.com/ajsai47"
+  },
+  "homepage": "https://github.com/thedotmack/claude-mem",
+  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "skills": [
+    "./skills/claude-mem"
+  ]
+}

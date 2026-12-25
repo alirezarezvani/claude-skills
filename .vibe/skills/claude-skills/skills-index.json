@@ -1,7 +1,7 @@
 {
   "source": "claude-code-skills",
   "layout": "nested",
-  "total_skills": 406,
+  "total_skills": 407,
   "domains": {
     "engineering": [
       {
@@ -343,6 +343,11 @@
         "name": "claude-coach",
         "description": "Use when the user wants to get better at using Claude ('coach me', 'teach me Claude tricks', 'make me a power user'). Rates their prompts with prompt_rater.py and surfaces one relevant power-user tip per turn after activation.",
         "path": "engineering/claude-coach"
+      },
+      {
+        "name": "claude-mem",
+        "description": "Persistent cross-session agent memory via Claude-Mem 3-step progressive disclosure (search, timeline, get_observations) over local worker HTTP API or MCP (stdio and OAuth 2.1 Streamable-HTTP). Use when recalling prior project decisions, inspecting observation timelines, saving durable notes with secret redaction, or configuring claude-mem MCP.",
+        "path": "engineering/claude-mem"
       },
       {
         "name": "code-tour",

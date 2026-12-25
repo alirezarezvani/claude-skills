@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "prompt": "Recall past decisions about auth token rotation for project my-app using claude-mem without loading full transcripts.",
+    "expected_output": "Runs 3-step progressive disclosure (search -> timeline -> observations) scoped strictly to my-app with countAccess=false and outputs delimited context or graceful offline status.",
+    "scenario_type": "happy_path"
+  },
+  {
+    "id": 2,
+    "prompt": "Save a durable decision to claude-mem for project billing-api containing a <private> block and an API key.",
+    "expected_output": "Requires explicit --confirm opt-in and redacts <private> blocks and secret tokens before sending POST /api/memory/save.",
+    "scenario_type": "edge_case"
+  },
+  {
+    "id": 3,
+    "prompt": "Configure claude-mem MCP for local zero-API-key reads and hosted OAuth 2.1 access.",
+    "expected_output": "Configures npx -y claude-mem@17.18.1 mcp for stdio and https://cmem.ai/api/mcp with OAuth 2.1 PKCE for Streamable-HTTP.",
+    "scenario_type": "happy_path"
+  }
+]

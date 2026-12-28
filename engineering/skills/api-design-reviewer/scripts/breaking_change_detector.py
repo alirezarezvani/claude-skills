@@ -551,6 +551,7 @@ class BreakingChangeDetector:
                                 old_response: Dict, new_response: Dict) -> None:
         """Compare individual response details."""
         response_path = f"{base_path}/{status_code}"
+        self._compare_response_headers(response_path, old_response, new_response)
         
         # Compare content types and schemas
         old_content = old_response.get('content', {})
@@ -558,6 +559,53 @@ class BreakingChangeDetector:
         
         self._compare_content_types(response_path, old_content, new_content, f"response {status_code}")
     
+    @staticmethod
+    def _local_component(spec: Dict, value: Dict, section: str) -> Optional[Dict]:
+        """Follow local OpenAPI component references only. Unknown is distinct from absent."""
+        prefix = f"#/components/{section}/"
+        seen = set()
+        while isinstance(value, dict) and '$ref' in value:
+            ref = value['$ref']
+            if not isinstance(ref, str) or not ref.startswith(prefix) or ref in seen:
+                return None
+            seen.add(ref)
+            value = spec.get('components', {}).get(section, {}).get(ref[len(prefix):])
+        return value if isinstance(value, dict) else None
+
+    def _compare_response_headers(self, path: str, old_response: Dict, new_response: Dict) -> None:
+        """Clients may depend on required headers, e.g. Location after a 202."""
+        old = self._local_component(self.old_spec, old_response, 'responses')
+        new = self._local_component(self.new_spec, new_response, 'responses')
+        if old is None or new is None:
+            return
+
+        current = {name.lower(): header for name, header in new.get('headers', {}).items()}
+        for name, header in old.get('headers', {}).items():
+            key = name.lower()
+            # OpenAPI describes Content-Type via the response's content map.
+            if key == 'content-type':
+                continue
+            before = self._local_component(self.old_spec, header, 'headers')
+            if before is None or before.get('required') is not True:
+                continue
+            if key in current:
+                after = self._local_component(self.new_spec, current[key], 'headers')
+                if after is None or after.get('required') is True:
+                    continue
+
+            reason = "made optional" if key in current else "removed"
+            self.report.add_change(Change(
+                change_type=ChangeType.BREAKING,
+                severity=ChangeSeverity.HIGH,
+                category="responses",
+                path=f"{path}/headers/{name}",
+                message=f"Required response header '{name}' {reason}",
+                old_value=header,
+                new_value=current.get(key),
+                migration_guide=f"Keep returning '{name}' until clients can handle its absence",
+                impact_description=f"Clients relying on '{name}' may no longer process the response"
+            ))
+
     def _compare_content_types(self, base_path: str, old_content: Dict, new_content: Dict, context: str) -> None:
         """Compare content types and their schemas."""
         old_types = set(old_content.keys())

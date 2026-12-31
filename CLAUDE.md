@@ -164,7 +164,9 @@ See [standards/git/git-workflow-standards.md](standards/git/git-workflow-standar
 
 ## Current Version
 
-**Version:** v2.14.20 (figure-view, agent-harness bundles and Prisma 7 fix release: new figure-view skill renders HTML, SVG and image figures to a PNG the agent can look at (#1192 via #1194); `claude-code` and `spreadsheet` harness manifests (#1186 via #1193); database-schema-designer and sql-database-assistant Prisma examples work on Prisma 7 (#1195 via #1198). See CHANGELOG.md [2.14.20].)
+**Version:** v2.14.21 (four new skills and 14 community fixes: rds-pg14-audit prices RDS PostgreSQL 14 Extended Support (#1221 via #1245); data-broker-removal drafts GDPR, UK GDPR and CCPA removal requests (#1202 via #1203); metric-contracts (#1180); new-hire-onboarding (#1182); worked examples in 13 SKILL.md files and Contents lists on 504 reference files (#1243, #1244, #1246); 14 community fixes (#1242). See CHANGELOG.md [2.14.21].)
+
+**Previously: v2.14.20** (figure-view, agent-harness bundles and Prisma 7 fix release: new figure-view skill renders HTML, SVG and image figures to a PNG the agent can look at (#1192 via #1194); `claude-code` and `spreadsheet` harness manifests (#1186 via #1193); database-schema-designer and sql-database-assistant Prisma examples work on Prisma 7 (#1195 via #1198). See CHANGELOG.md [2.14.20].)
 
 **Previously: v2.14.19** (agent-harness chrome bundle and passive-deal-screener fix release: cross-domain `chrome` harness manifest with `--bundle/--include` (#1185) and an ordered verdict test, maturity probes and a JSON `notice` field in passive-deal-screener (#1188), both via #1189. See CHANGELOG.md [2.14.19].)
 
@@ -863,7 +865,7 @@ This repository publishes skills to **ClawHub** (clawhub.com) as the distributio
    **Historical regressions (now reversed upstream):** The `./` prefix was briefly forbidden between CC v2.1.107 and v2.1.144 (issues #539, #686). That window is closed; the `./` prefix is required again. Do **not** reintroduce the bare-string form for new manifests.
 
    **Enforcement:** `scripts/check_plugin_json.py --all` runs in `ci-quality-gate.yml` on every PR. It hard-fails on any non-`./`-prefixed string that isn't the legacy `"skills"` literal, on empty strings/arrays, and on non-string array entries. When CC tightens its path validator again in the future, update both the validator (`_check_skills_string` / `_check_skills_array`) and this section together — they must move in lockstep.
-6. **Version follows repo versioning.** ClawHub package versions must match the repo release version (currently v2.14.20).
+6. **Version follows repo versioning.** ClawHub package versions must match the repo release version (currently v2.14.21).
 
 ## Anti-Patterns to Avoid
 
@@ -911,6 +913,6 @@ When I correct you, or you catch yourself making a mistake: before continuing ad
 
 ---
 
-**Last Updated:** December 3, 2026
-**Version:** v2.14.20 (figure-view, agent-harness bundles and Prisma 7 fixes — see CHANGELOG.md)
+**Last Updated:** December 31, 2026
+**Version:** v2.14.21 (rds-pg14-audit, data-broker-removal, metric-contracts, new-hire-onboarding and community fixes — see CHANGELOG.md)
 **Status:** 441 production-ready skills across 21 domains, 123 marketplace plugins, docs site live (counters derived via `scripts/derive_counters.py`)

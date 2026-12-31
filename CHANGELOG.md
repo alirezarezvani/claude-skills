@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- **rds-pg14-audit** (engineering-advanced-skills): `pg14_surcharge.py` warns when a Multi-AZ DB cluster has fewer than its three member rows, which made the total too low, and when `MultiAZ` holds a value other than true or false (for example `"yes"`), which it prices as single-AZ.
+
 ## [2.14.21] - 2026-12-31 — rds-pg14-audit, data-broker-removal, metric-contracts, new-hire-onboarding and 14 community fixes
 
 ### Added

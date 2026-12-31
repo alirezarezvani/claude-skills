@@ -1,5 +1,14 @@
 # Pipeline Management Framework
 
+## Contents
+
+- [Pipeline Stage Definitions](#pipeline-stage-definitions)
+- [Conversion Benchmarks by Segment](#conversion-benchmarks-by-segment)
+- [Sales Velocity Optimization](#sales-velocity-optimization)
+- [Pipeline Inspection Cadence](#pipeline-inspection-cadence)
+- [Pipeline Hygiene](#pipeline-hygiene)
+- [Pipeline Risk Indicators](#pipeline-risk-indicators)
+
 Best practices for pipeline management including stage definitions, conversion benchmarks, velocity optimization, and inspection cadence.
 
 ---

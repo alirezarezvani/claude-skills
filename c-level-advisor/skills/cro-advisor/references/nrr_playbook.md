@@ -1,5 +1,14 @@
 # NRR Playbook
 
+## Contents
+
+- [NRR Deep Dive](#nrr-deep-dive)
+- [Churn Anatomy](#churn-anatomy)
+- [Customer Health Scoring](#customer-health-scoring)
+- [Expansion Revenue Strategies](#expansion-revenue-strategies)
+- [Customer Success Integration](#customer-success-integration)
+- [Cohort-Based Retention Analysis](#cohort-based-retention-analysis)
+
 Net Revenue Retention is the single most important metric for a SaaS company's health and valuation. A company with 120% NRR grows even if it closes zero new deals. A company with 80% NRR is filling a bucket with a hole in it.
 
 ---

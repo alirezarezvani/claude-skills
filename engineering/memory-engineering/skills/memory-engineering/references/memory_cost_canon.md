@@ -1,5 +1,16 @@
 # Memory Cost Canon — what remembering actually costs
 
+## Contents
+
+- [1. The finding that reorders your priorities](#1-the-finding-that-reorders-your-priorities)
+- [2. Normalize by correct answers, never by accuracy alone](#2-normalize-by-correct-answers-never-by-accuracy-alone)
+- [3. The four paradigm families](#3-the-four-paradigm-families)
+- [4. Footprint grows monotonically, because nothing forgets](#4-footprint-grows-monotonically-because-nothing-forgets)
+- [5. The ten system recommendations](#5-the-ten-system-recommendations)
+- [6. Amortization: the question behind recommendation 4](#6-amortization-the-question-behind-recommendation-4)
+- [Sources](#sources)
+- [Related tools in this skill](#related-tools-in-this-skill)
+
 > The Stanford lens: *what does remembering cost?*
 >
 > Every figure below is attributed and carries a confidence level. Where the

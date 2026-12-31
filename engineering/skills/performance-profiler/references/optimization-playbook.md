@@ -1,5 +1,12 @@
 # Optimization Playbook — Template, Checklist, Pitfalls, Best Practices
 
+## Contents
+
+- [Before/After Measurement Template](#beforeafter-measurement-template)
+- [Optimization Checklist](#optimization-checklist)
+- [Common Pitfalls](#common-pitfalls)
+- [Best Practices](#best-practices)
+
 The advisory layer behind the performance-profiler workflow: use this when
 writing up an optimization, scanning for quick wins, or reviewing a
 performance PR.

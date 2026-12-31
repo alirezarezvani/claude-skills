@@ -1,5 +1,12 @@
 # Model Build-vs-Buy — The Decision: "API, fine-tune, or build?"
 
+## Contents
+
+- [The Three Paths](#the-three-paths)
+- [Decision Tree (use the calculator for the full version)](#decision-tree-use-the-calculator-for-the-full-version)
+- [The Eval-First Discipline](#the-eval-first-discipline)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision per use case: **should we call a frontier API, fine-tune a smaller model, or build from scratch?**
 
 Pair with `scripts/model_buildvsbuy_calculator.py` for use-case-specific TCO.

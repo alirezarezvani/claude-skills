@@ -1,5 +1,18 @@
 # AEO vs SEO — The Two Disciplines, Their Overlap, and When To Invest In Each
 
+## Contents
+
+- [The Goal Difference](#the-goal-difference)
+- [The Audience Difference](#the-audience-difference)
+- [What Overlaps](#what-overlaps)
+- [What Differs](#what-differs)
+- [The Strategic Choice](#the-strategic-choice)
+- [The Numbers (2026 industry estimates)](#the-numbers-2026-industry-estimates)
+- [Integration: SEO + AEO as One Strategy](#integration-seo--aeo-as-one-strategy)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Discipline](#operational-discipline)
+- [Citations (8 sources)](#citations-8-sources)
+
 This reference answers one decision: **for a given content piece or strategy, should we optimize for SEO (search rankings), AEO (LLM citations), or both?** The answer: **both, but with different tactical investments**.
 
 ## The Goal Difference

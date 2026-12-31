@@ -1,5 +1,16 @@
 # Contracts Playbook — Standard Startup Agreements
 
+## Contents
+
+- [1. Master Service Agreement (MSA) — Vendor Side (you signing theirs)](#1-master-service-agreement-msa--vendor-side-you-signing-theirs)
+- [2. Customer SaaS Agreement (your paper)](#2-customer-saas-agreement-your-paper)
+- [3. Non-Disclosure Agreement (NDA)](#3-non-disclosure-agreement-nda)
+- [4. Data Processing Agreement (DPA)](#4-data-processing-agreement-dpa)
+- [5. Employment Agreement / Offer Letter](#5-employment-agreement--offer-letter)
+- [6. Contractor / 1099 Agreement](#6-contractor--1099-agreement)
+- [7. Equity Agreements (Option Grants, Advisor Grants)](#7-equity-agreements-option-grants-advisor-grants)
+- [Quick Triage Heuristics](#quick-triage-heuristics)
+
 Reference for the 7 contracts every startup signs in its first 5 years and the clause traps to avoid in each. **Not legal advice.** Bring redlines to qualified counsel.
 
 ## 1. Master Service Agreement (MSA) — Vendor Side (you signing theirs)

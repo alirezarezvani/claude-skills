@@ -1,5 +1,22 @@
 # Jira Automation Examples
 
+## Contents
+
+- [Auto-Assignment Rules](#auto-assignment-rules)
+- [Status Sync Rules](#status-sync-rules)
+- [Notification Rules](#notification-rules)
+- [Field Automation Rules](#field-automation-rules)
+- [Escalation Rules](#escalation-rules)
+- [Sprint Automation Rules](#sprint-automation-rules)
+- [Approval Workflow Rules](#approval-workflow-rules)
+- [Integration Rules](#integration-rules)
+- [Quality & Testing Rules](#quality--testing-rules)
+- [Documentation Rules](#documentation-rules)
+- [Time Tracking Rules](#time-tracking-rules)
+- [Advanced Conditional Rules](#advanced-conditional-rules)
+- [Smart Value Examples](#smart-value-examples)
+- [Best Practices](#best-practices)
+
 ## Auto-Assignment Rules
 
 ### Auto-assign by component

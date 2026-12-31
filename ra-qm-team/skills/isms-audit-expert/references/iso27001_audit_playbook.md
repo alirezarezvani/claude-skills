@@ -1,5 +1,14 @@
 # ISO/IEC 27001:2022 Internal Audit Playbook
 
+## Contents
+
+- [When to Use This Playbook](#when-to-use-this-playbook)
+- [The 7-Phase Audit Workflow](#the-7-phase-audit-workflow)
+- [Annex A Scope Prioritization (for fieldwork)](#annex-a-scope-prioritization-for-fieldwork)
+- [Common Stage 1 / Stage 2 Findings (the patterns)](#common-stage-1--stage-2-findings-the-patterns)
+- [Cross-Framework Reuse](#cross-framework-reuse)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **how do we prepare for and conduct an ISO 27001 internal audit (Clause 9.2) that produces actionable findings without burning the auditee team?**
 
 Pair with `scripts/isms_audit_scheduler.py` (this skill) for cadence + auditor independence and with `compliance-os/scripts/audit_simulator.py` for mock-audit preparation.

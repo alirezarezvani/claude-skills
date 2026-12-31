@@ -1,5 +1,16 @@
 # Policy and Account Safety — the rules that end the project if you break them
 
+## Contents
+
+- [1. What the User Agreement actually prohibits (§8.2 "Don'ts")](#1-what-the-user-agreement-actually-prohibits-82-donts)
+- [2. Third-party tools](#2-third-party-tools)
+- [3. What actually triggers a restriction](#3-what-actually-triggers-a-restriction)
+- [4. Rate limits worth knowing (🟡 observed, not published)](#4-rate-limits-worth-knowing--observed-not-published)
+- [5. Content rules that cost reach rather than the account](#5-content-rules-that-cost-reach-rather-than-the-account)
+- [6. Things this plugin refuses even where LinkedIn permits them](#6-things-this-plugin-refuses-even-where-linkedin-permits-them)
+- [7. Regional obligations the plugin surfaces but cannot resolve](#7-regional-obligations-the-plugin-surfaces-but-cannot-resolve)
+- [Sources](#sources)
+
 Organic LinkedIn growth is a compounding asset with a single point of failure:
 the account. A restriction resets it to zero and there is no appeals process you
 can schedule around. This is why this plugin gates every lane through

@@ -1,5 +1,13 @@
 # Cross-Tool Setup
 
+## Contents
+
+- [How different CLIs discover project-level instructions](#how-different-clis-discover-project-level-instructions)
+- [Multi-tool vault](#multi-tool-vault)
+- [Per-tool quickstart](#per-tool-quickstart)
+- [Running the scripts directly (any tool)](#running-the-scripts-directly-any-tool)
+- [MCP exposure (future)](#mcp-exposure-future)
+
 The LLM Wiki plugin is tool-agnostic. The **scripts** are pure Python stdlib and run anywhere. Only the **schema loader file** (the file the tool reads to understand conventions) differs per tool.
 
 ## How different CLIs discover project-level instructions

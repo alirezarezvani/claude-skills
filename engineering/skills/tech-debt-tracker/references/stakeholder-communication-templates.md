@@ -1,5 +1,15 @@
 # Stakeholder Communication Templates
 
+## Contents
+
+- [Introduction](#introduction)
+- [Executive Summary Templates](#executive-summary-templates)
+- [Product Management Templates](#product-management-templates)
+- [Engineering Team Templates](#engineering-team-templates)
+- [Customer-Facing Templates](#customer-facing-templates)
+- [Internal Communication Templates](#internal-communication-templates)
+- [Communication Best Practices](#communication-best-practices)
+
 ## Introduction
 
 Effective communication about technical debt is crucial for securing resources, setting expectations, and maintaining stakeholder trust. This document provides templates and guidelines for communicating technical debt status, impact, and recommendations to different stakeholder groups.

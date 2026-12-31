@@ -1,5 +1,18 @@
 # Synthesis Framework
 
+## Contents
+
+- [The Problem with Multi-Role Output](#the-problem-with-multi-role-output)
+- [Phase 1: Collect and Read](#phase-1-collect-and-read)
+- [Phase 2: Extract Themes](#phase-2-extract-themes)
+- [Phase 3: Surface Conflicts](#phase-3-surface-conflicts)
+- [Phase 4: Derive Action Items](#phase-4-derive-action-items)
+- [Phase 5: Identify the Founder Decision Point](#phase-5-identify-the-founder-decision-point)
+- [Output Format](#output-format)
+- [Quality Standards for Synthesis](#quality-standards-for-synthesis)
+- [Common Synthesis Failures](#common-synthesis-failures)
+- [When Synthesis Reveals Deadlock](#when-synthesis-reveals-deadlock)
+
 How to turn multiple role outputs into a single, useful response for the founder. Synthesis is the highest-value function of the Chief of Staff — it's not about summarizing, it's about integrating.
 
 ---

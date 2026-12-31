@@ -1,5 +1,13 @@
 # Page Formats
 
+## Contents
+
+- [1. Entity page](#1-entity-page)
+- [2. Concept page](#2-concept-page)
+- [3. Source summary page](#3-source-summary-page)
+- [4. Comparison page](#4-comparison-page)
+- [5. Synthesis page](#5-synthesis-page)
+
 Every wiki page has the same skeleton: YAML frontmatter + a section structure that matches its category. Below are the five canonical formats. Templates live in `assets/page-templates/`.
 
 ## 1. Entity page

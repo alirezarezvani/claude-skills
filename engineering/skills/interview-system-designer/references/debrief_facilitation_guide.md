@@ -1,5 +1,16 @@
 # Interview Debrief Facilitation Guide
 
+## Contents
+
+- [Pre-Debrief Preparation](#pre-debrief-preparation)
+- [Debrief Meeting Structure](#debrief-meeting-structure)
+- [Facilitation Best Practices](#facilitation-best-practices)
+- [Bias Interruption Strategies](#bias-interruption-strategies)
+- [Decision Documentation Framework](#decision-documentation-framework)
+- [Common Debrief Challenges and Solutions](#common-debrief-challenges-and-solutions)
+- [Post-Debrief Actions](#post-debrief-actions)
+- [Continuous Improvement Framework](#continuous-improvement-framework)
+
 This guide provides a comprehensive framework for conducting effective, unbiased interview debriefs that lead to consistent hiring decisions. Use this to facilitate productive discussions that focus on evidence-based evaluation.
 
 ## Pre-Debrief Preparation

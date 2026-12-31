@@ -1,5 +1,17 @@
 # Discount Governance Canon
 
+## Contents
+
+- [1. OpenView Partners — Annual SaaS Benchmarks (2018-2025)](#1-openview-partners--annual-saas-benchmarks-2018-2025)
+- [2. David Skok — For Entrepreneurs ("Discount Math")](#2-david-skok--for-entrepreneurs-discount-math)
+- [3. Tomasz Tunguz — Discount Distribution Studies (Redpoint)](#3-tomasz-tunguz--discount-distribution-studies-redpoint)
+- [4. Bessemer Venture Partners — State of the Cloud (annual)](#4-bessemer-venture-partners--state-of-the-cloud-annual)
+- [5. KeyBanc Capital Markets — Annual SaaS Survey (formerly Pacific Crest)](#5-keybanc-capital-markets--annual-saas-survey-formerly-pacific-crest)
+- [6. Bridge Group — SaaS AE Compensation & Approval Research](#6-bridge-group--saas-ae-compensation--approval-research)
+- [7. RevOps Co-op — Policy Design Playbooks](#7-revops-co-op--policy-design-playbooks)
+- [8. Forrester — Deal Desk & Commercial Policy Research](#8-forrester--deal-desk--commercial-policy-research)
+- [Synthesis: how the canon maps to this skill](#synthesis-how-the-canon-maps-to-this-skill)
+
 Authoritative sources on **how mature SaaS companies govern discounts off list price** — the rules of engagement that the commercial-policy skill operationalizes. Cite these in any policy doc this skill produces.
 
 The unifying claim across every source below: **discount discipline correlates more strongly with retention and gross margin expansion than top-of-funnel velocity.** Bands aren't conservative for the sake of it — they protect the LTV math that funds the next year of GTM.

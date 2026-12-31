@@ -1,5 +1,12 @@
 # SaaS Pricing Canon
 
+## Contents
+
+- [Core principle](#core-principle)
+- [The five pricing models](#the-five-pricing-models)
+- [Authoritative sources](#authoritative-sources)
+- [How this skill uses the canon](#how-this-skill-uses-the-canon)
+
 Curated, opinionated knowledge base for pricing model selection. This is the source material
 behind `pricing_model_picker.py`'s scoring rules.
 

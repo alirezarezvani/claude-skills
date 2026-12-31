@@ -1,5 +1,13 @@
 # Research-Pack Conventions — The Agent Integrity Rules Canon
 
+## Contents
+
+- [The Five Rules (Verbatim)](#the-five-rules-verbatim)
+- [Why Each Rule Exists](#why-each-rule-exists)
+- [Cross-Skill Audit (PR #657)](#cross-skill-audit-pr-657)
+- [Citations (7 sources)](#citations-7-sources)
+- [Operational Checklist](#operational-checklist)
+
 This reference answers exactly one decision: **what disciplines must every research-pack skill follow, and where do those disciplines come from?**
 
 The 7-skill research pack (`pulse`, `litreview`, `grants`, `syllabus`, `patent`, `dossier`, `notebooklm`) plus the orchestrator (`research`) share an inherited rule set. PR #657's cross-skill consistency audit locked these rules down so they don't drift between skills.

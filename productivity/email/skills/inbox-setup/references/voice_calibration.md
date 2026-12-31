@@ -1,5 +1,17 @@
 # Voice Calibration — Extracting Style from Sent-Email Samples
 
+## Contents
+
+- [The Core Claim](#the-core-claim)
+- [What S3.SAMPLES Asks For](#what-s3samples-asks-for)
+- [What `voice_sample_analyzer.py` Extracts](#what-voice_sample_analyzerpy-extracts)
+- [How Self-Description (S3.Q1-Q6) Combines With Samples](#how-self-description-s3q1-q6-combines-with-samples)
+- [When Samples Aren't Available](#when-samples-arent-available)
+- [Common Anti-Patterns](#common-anti-patterns)
+- [Operational Checklist (Per Setup Run)](#operational-checklist-per-setup-run)
+- [Why This Reference Exists](#why-this-reference-exists)
+- [Citations](#citations)
+
 This reference answers exactly one decision: **why are real sent-email samples the highest-quality voice signal for inbox-triage's draft generation, and how does the skill extract usable patterns from them deterministically?**
 
 Pair with `scripts/voice_sample_analyzer.py` for the deterministic extraction.

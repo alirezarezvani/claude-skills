@@ -1,5 +1,18 @@
 # Channel Anti-Patterns
 
+## Contents
+
+- [1. Channel-led deals from your own pipeline = direct cost + partner cut](#1-channel-led-deals-from-your-own-pipeline--direct-cost--partner-cut)
+- [2. No overhead allocation = false partner-margin lift](#2-no-overhead-allocation--false-partner-margin-lift)
+- [3. Ignoring enablement time as cost](#3-ignoring-enablement-time-as-cost)
+- [4. MDF without ROI tracking](#4-mdf-without-roi-tracking)
+- [5. Channel-mix dogma ("we don't sell direct") blocks profitable segments](#5-channel-mix-dogma-we-dont-sell-direct-blocks-profitable-segments)
+- [6. Treating influenced as sourced](#6-treating-influenced-as-sourced)
+- [7. No cost-attribution for channel-manager headcount](#7-no-cost-attribution-for-channel-manager-headcount)
+- [8. Channel ROI computed without retention differential](#8-channel-roi-computed-without-retention-differential)
+- [Bonus anti-pattern: the "we'll figure out attribution later" trap](#bonus-anti-pattern-the-well-figure-out-attribution-later-trap)
+- [How this skill detects the anti-patterns](#how-this-skill-detects-the-anti-patterns)
+
 The eight anti-patterns this skill is built to detect, with citations. Most channel-economics decisions fail because of these patterns, not because the math is wrong.
 
 ---

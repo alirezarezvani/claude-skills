@@ -1,5 +1,14 @@
 # Process Frameworks for Startup Operations
 
+## Contents
+
+- [Part 1: Theory of Constraints (TOC) Applied to Startups](#part-1-theory-of-constraints-toc-applied-to-startups)
+- [Part 2: Lean Operations for Tech Companies](#part-2-lean-operations-for-tech-companies)
+- [Part 3: Process Mapping Techniques](#part-3-process-mapping-techniques)
+- [Part 4: Automation Decision Framework](#part-4-automation-decision-framework)
+- [Part 5: Change Management for Process Rollouts](#part-5-change-management-for-process-rollouts)
+- [Framework Selection Guide](#framework-selection-guide)
+
 > Theory of Constraints, Lean, process mapping, automation, and change management — applied to real startup contexts, not factory floors.
 
 ---

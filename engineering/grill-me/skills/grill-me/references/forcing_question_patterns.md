@@ -1,5 +1,16 @@
 # Forcing-Question Patterns for Plan Interrogation
 
+## Contents
+
+- [What Makes a Question "Forcing"](#what-makes-a-question-forcing)
+- [Six Forcing-Question Patterns](#six-forcing-question-patterns)
+- [The "Recommended Answer" Rule (per Matt)](#the-recommended-answer-rule-per-matt)
+- [One-at-a-Time Discipline (per Matt)](#one-at-a-time-discipline-per-matt)
+- [Codebase Exploration > Speculation (per Matt)](#codebase-exploration--speculation-per-matt)
+- [Anti-Patterns](#anti-patterns)
+- [How `question_generator.py` Implements This](#how-question_generatorpy-implements-this)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what makes a question "forcing" vs "soft", and how do we ask forcing questions that resolve decisions?**
 
 Pair with `scripts/question_generator.py` for templated forcing questions.

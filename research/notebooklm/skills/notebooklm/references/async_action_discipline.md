@@ -1,5 +1,20 @@
 # Async Action Discipline — Fire-and-Notify for Slow UI Operations
 
+## Contents
+
+- [The Core Trade-Off](#the-core-trade-off)
+- [The Fire-and-Notify Pattern](#the-fire-and-notify-pattern)
+- [Per-Action Timing Catalog](#per-action-timing-catalog)
+- [Wait-Discipline Details](#wait-discipline-details)
+- [Notify-Discipline Details](#notify-discipline-details)
+- [What Goes Wrong With Synchronous Waiting](#what-goes-wrong-with-synchronous-waiting)
+- [What Goes Wrong With Premature Notify](#what-goes-wrong-with-premature-notify)
+- [Tooling](#tooling)
+- [Edge Cases](#edge-cases)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist (Per Action)](#operational-checklist-per-action)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **for each NotebookLM action, does the skill wait synchronously OR fire and notify the user?**
 
 ## The Core Trade-Off

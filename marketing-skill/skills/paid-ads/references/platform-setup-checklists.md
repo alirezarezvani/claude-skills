@@ -1,5 +1,14 @@
 # Platform Setup Checklists
 
+## Contents
+
+- [Google Ads Setup](#google-ads-setup)
+- [Meta Ads Setup](#meta-ads-setup)
+- [LinkedIn Ads Setup](#linkedin-ads-setup)
+- [Twitter/X Ads Setup](#twitterx-ads-setup)
+- [TikTok Ads Setup](#tiktok-ads-setup)
+- [Universal Pre-Launch Checklist](#universal-pre-launch-checklist)
+
 Complete setup checklists for major ad platforms.
 
 ## Google Ads Setup

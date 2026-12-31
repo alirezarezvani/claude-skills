@@ -1,5 +1,17 @@
 # Performance Reference
 
+## Contents
+
+- [The Golden Rule](#the-golden-rule)
+- [requestAnimationFrame Pattern](#requestanimationframe-pattern)
+- [will-change Usage Rules](#will-change-usage-rules)
+- [IntersectionObserver Pattern](#intersectionobserver-pattern)
+- [content-visibility: auto](#content-visibility-auto)
+- [Asset Optimization Rules](#asset-optimization-rules)
+- [Mobile Performance](#mobile-performance)
+- [Chrome DevTools Performance Checklist](#chrome-devtools-performance-checklist)
+- [GSAP Performance Tips](#gsap-performance-tips)
+
 ## The Golden Rule
 
 **Only animate properties that the browser can handle on the GPU compositor thread:**

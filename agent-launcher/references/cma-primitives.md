@@ -1,5 +1,21 @@
 # Claude Managed Agents — Core Primitives & Limits
 
+## Contents
+
+- [The four core primitives](#the-four-core-primitives)
+- [Agent configuration](#agent-configuration)
+- [Environment configuration](#environment-configuration)
+- [Session lifecycle](#session-lifecycle)
+- [Tools & permissions](#tools--permissions)
+- [Outcomes — the self-grading loop (Phase 3 grade→iterate)](#outcomes--the-self-grading-loop-phase-3-gradeiterate)
+- [Memory stores (cross-session persistence)](#memory-stores-cross-session-persistence)
+- [Vaults & credentials](#vaults--credentials)
+- [Multi-agent sessions](#multi-agent-sessions)
+- [Scheduled deployments — native cron (Phase 4 recurring loop)](#scheduled-deployments--native-cron-phase-4-recurring-loop)
+- [Rate limits & structural constraints](#rate-limits--structural-constraints)
+- [Not eligible / notable](#not-eligible--notable)
+- [Sources](#sources)
+
 Reference for every tool and skill in this plugin. Semantics are drawn from the
 public Claude Managed Agents (CMA) documentation
 (https://platform.claude.com/docs/en/managed-agents/overview). Payload shapes the

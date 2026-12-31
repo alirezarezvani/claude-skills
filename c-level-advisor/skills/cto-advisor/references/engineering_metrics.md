@@ -1,5 +1,16 @@
 # Engineering Metrics & KPIs Guide
 
+## Contents
+
+- [Metrics Framework](#metrics-framework)
+- [Metrics Dashboards](#metrics-dashboards)
+- [Implementation Guide](#implementation-guide)
+- [Metric Anti-patterns](#metric-anti-patterns)
+- [OKR Framework for Engineering](#okr-framework-for-engineering)
+- [Reporting Templates](#reporting-templates)
+- [Tool Recommendations](#tool-recommendations)
+- [Success Indicators](#success-indicators)
+
 ## Metrics Framework
 
 ### DORA Metrics (DevOps Research and Assessment)

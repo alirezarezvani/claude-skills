@@ -1,5 +1,15 @@
 # Launch Playbook — How to Launch a Free Tool for Maximum Impact
 
+## Contents
+
+- [The Launch Mindset](#the-launch-mindset)
+- [Pre-Launch Checklist (1–2 Weeks Before)](#pre-launch-checklist-12-weeks-before)
+- [Launch Week — The Sequence](#launch-week--the-sequence)
+- [Post-Launch: Weeks 2-4](#post-launch-weeks-2-4)
+- [Measurement — First 90 Days](#measurement--first-90-days)
+- [When a Launch Flops](#when-a-launch-flops)
+- [Tools That Keep Working (Maintenance)](#tools-that-keep-working-maintenance)
+
 A free tool with no distribution is just code sitting on a server. This playbook gives you the launch sequence that turns a new tool into traffic, leads, and backlinks.
 
 ---

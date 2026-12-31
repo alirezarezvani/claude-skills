@@ -1,5 +1,17 @@
 # DRAFTS ONLY — The Never-Send Safety Discipline
 
+## Contents
+
+- [The Core Rule](#the-core-rule)
+- [Why This Property Is Non-Negotiable](#why-this-property-is-non-negotiable)
+- [How to Tell Drafts From Sends in Tool Calls](#how-to-tell-drafts-from-sends-in-tool-calls)
+- [What `draft_safety_validator.py` Does](#what-draft_safety_validatorpy-does)
+- [What Triage Does Instead Of Sending](#what-triage-does-instead-of-sending)
+- [Edge Cases](#edge-cases)
+- [How To Verify The Discipline Holds](#how-to-verify-the-discipline-holds)
+- [Anti-Patterns](#anti-patterns)
+- [Citations](#citations)
+
 This reference answers exactly one decision: **why is "drafts only — never send" the non-negotiable safety property, and how is it enforced?**
 
 ## The Core Rule

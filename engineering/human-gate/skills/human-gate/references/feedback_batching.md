@@ -1,5 +1,15 @@
 # Batched, anchored feedback: why the artifact beats the message
 
+## Contents
+
+- [1. The problem with prose feedback](#1-the-problem-with-prose-feedback)
+- [2. Batching: the review, not the comment](#2-batching-the-review-not-the-comment)
+- [3. Anchoring: locating feedback so it survives edits](#3-anchoring-locating-feedback-so-it-survives-edits)
+- [4. Severity vocabulary: the cheapest quality upgrade](#4-severity-vocabulary-the-cheapest-quality-upgrade)
+- [5. EDIT items and the verbatim rule](#5-edit-items-and-the-verbatim-rule)
+- [6. Why the sidecar is plain Markdown](#6-why-the-sidecar-is-plain-markdown)
+- [Sources](#sources)
+
 The design claim behind this skill: **human feedback should be a structured artifact,
 not a chat message.** This document is the argument and the prior art.
 

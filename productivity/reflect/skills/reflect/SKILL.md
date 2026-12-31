@@ -159,6 +159,20 @@ The closing is always specific — never "you should think more about this" or "
 | `scripts/conversation_depth_analyzer.py` | Count turns + detect implicit-trigger signals (10+ detail turns, frustration markers) |
 | `scripts/directional_recommendation_validator.py` | Verify output ends with Continue / Pivot / Pause + specific reasoning |
 
+## Run the tools
+
+```bash
+python3 scripts/conversation_depth_analyzer.py --conversation chat.txt   # should reflect be offered?
+python3 scripts/bias_pattern_detector.py --conversation chat.txt         # sunk cost, anchoring, ...
+python3 scripts/directional_recommendation_validator.py --output reflect_output.txt   # check the reply before sending
+```
+
+Try the embedded cases first: `conversation_depth_analyzer.py --sample` returns
+`OFFER_REFLECT` (19 turns, 8 frustration markers, 4 dead ends), and
+`directional_recommendation_validator.py --sample-fail` returns FAIL because the closing
+400 characters hold no Continue / Pivot / Pause recommendation. Every `--output json` run
+is machine-readable.
+
 ## References
 
 - [`references/cognitive_bias_canon.md`](references/cognitive_bias_canon.md) — 5 biases + recognition cues (7+ sources)

@@ -1,5 +1,13 @@
 # EU AI Act ↔ ISO 42001 ↔ NIST AI RMF ↔ GDPR — Cross-Framework Mapping
 
+## Contents
+
+- [Framework Reuse Cheat Sheet](#framework-reuse-cheat-sheet)
+- [Article-by-Article Detailed Mapping](#article-by-article-detailed-mapping)
+- [NIST AI RMF ↔ EU AI Act Cross-Walk](#nist-ai-rmf--eu-ai-act-cross-walk)
+- [GDPR ↔ EU AI Act Interaction](#gdpr--eu-ai-act-interaction)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **for each EU AI Act obligation, what existing framework evidence can I reuse?**
 
 The point: minimize duplicate work. EU AI Act compliance for high-risk systems requires significant artefacts (Annex IV technical documentation, Article 9 risk management, Article 17 QMS, Article 72 post-market monitoring). Most of these can be satisfied — partly or fully — by evidence from existing ISO 42001 / ISO 27001 / GDPR programs.

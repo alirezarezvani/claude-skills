@@ -1,5 +1,17 @@
 # Hook discipline — running on someone else's critical path
 
+## Contents
+
+- [1. Fail open, always](#1-fail-open-always)
+- [2. Two latency limits, and conflating them is the common error](#2-two-latency-limits-and-conflating-them-is-the-common-error)
+- [3. Readers take no lock](#3-readers-take-no-lock)
+- [4. The two timeouts are on different axes](#4-the-two-timeouts-are-on-different-axes)
+- [5. Where silent loss is logged, and why not stderr](#5-where-silent-loss-is-logged-and-why-not-stderr)
+- [6. Never emit two contradictory lines unmarked](#6-never-emit-two-contradictory-lines-unmarked)
+- [7. A recalled contested claim is never a bare claim](#7-a-recalled-contested-claim-is-never-a-bare-claim)
+- [8. Every hook is independently disableable](#8-every-hook-is-independently-disableable)
+- [Sources](#sources)
+
 Three hooks carry this skill. Two of them run on a path where being slow or
 crashing is worse than being absent. This file is the standard they are held to.
 

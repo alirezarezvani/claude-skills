@@ -1,5 +1,19 @@
 # SLO Cookbook: A Practical Guide to Service Level Objectives
 
+## Contents
+
+- [Introduction](#introduction)
+- [Fundamentals](#fundamentals)
+- [Choosing Good SLIs](#choosing-good-slis)
+- [Setting SLO Targets](#setting-slo-targets)
+- [Error Budget Management](#error-budget-management)
+- [Implementation Patterns](#implementation-patterns)
+- [Advanced Topics](#advanced-topics)
+- [Common Mistakes and How to Avoid Them](#common-mistakes-and-how-to-avoid-them)
+- [SLO Review Process](#slo-review-process)
+- [Tooling and Automation](#tooling-and-automation)
+- [Getting Started Checklist](#getting-started-checklist)
+
 ## Introduction
 
 Service Level Objectives (SLOs) are a key tool for managing service reliability. This cookbook provides practical guidance for implementing SLOs that actually improve system reliability rather than just creating meaningless metrics.

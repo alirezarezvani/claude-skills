@@ -1,5 +1,16 @@
 # Google Workspace CLI Command Reference
 
+## Contents
+
+- [Global Flags (verified)](#global-flags-verified)
+- [Environment Variables (verified)](#environment-variables-verified)
+- [Services](#services)
+- [Helper Commands (verified `+`-prefixed surface)](#helper-commands-verified--prefixed-surface)
+- [Schema Introspection](#schema-introspection)
+- [Authentication Commands (verified)](#authentication-commands-verified)
+- [Recipe Commands (local catalog, not built into gws)](#recipe-commands-local-catalog-not-built-into-gws)
+- [Persona Commands (local catalog, not built into gws)](#persona-commands-local-catalog-not-built-into-gws)
+
 Working reference for the `gws` CLI ([github.com/googleworkspace/cli](https://github.com/googleworkspace/cli)) covering services, helper commands, global flags, and environment variables.
 
 > **Verify against your installed version.** `gws` builds its command surface dynamically from Google's Discovery Service and is pre-v1.0. Treat command syntax in this document as a template: confirm exact syntax with `gws --help`, `gws <service> --help`, or `gws schema <service>.<resource>.<method>` before scripting. Verified-from-upstream facts: install via `npm install -g @googleworkspace/cli`; discovery commands follow `gws <service> <resource> <method>` with `--params` (query/path params as JSON) and `--json` (request body); helpers are `+`-prefixed (e.g. `gws gmail +send`); all output is structured JSON.

@@ -1,5 +1,14 @@
 # Competitive Intelligence Playbook
 
+## Contents
+
+- [OSINT Sources for Competitor Tracking](#osint-sources-for-competitor-tracking)
+- [Competitive Battlecard Format](#competitive-battlecard-format)
+- [Win/Loss Analysis Framework](#winloss-analysis-framework)
+- [Competitive Positioning Map Construction](#competitive-positioning-map-construction)
+- [Intelligence Sharing Across Roles](#intelligence-sharing-across-roles)
+- [How to Track Without Obsessing](#how-to-track-without-obsessing)
+
 ## OSINT Sources for Competitor Tracking
 
 ### Free, Reliable Sources

@@ -1,5 +1,16 @@
 # Progressive Disclosure and Token Budgets
 
+## Contents
+
+- [1. The three-tier disclosure model](#1-the-three-tier-disclosure-model)
+- [2. Why SKILL.md is capped at 4,000 tokens](#2-why-skillmd-is-capped-at-4000-tokens)
+- [3. Why chapters live in separate files](#3-why-chapters-live-in-separate-files)
+- [4. The per-chapter matrix](#4-the-per-chapter-matrix)
+- [5. Supporting-file budgets](#5-supporting-file-budgets)
+- [6. The description is a routing decision, not a summary](#6-the-description-is-a-routing-decision-not-a-summary)
+- [7. Budget-check discipline](#7-budget-check-discipline)
+- [Sources](#sources)
+
 Every number in this skill's Step 7–9 budget tables traces to a specific failure mode. This
 document says where each came from and what breaks when it is exceeded.
 

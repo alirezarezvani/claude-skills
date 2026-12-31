@@ -1,5 +1,14 @@
 # Asset Pipeline Reference
 
+## Contents
+
+- [Step 1 — Run the Inspection Script](#step-1--run-the-inspection-script)
+- [Step 2 — Judge Whether Background Removal Is Actually Needed](#step-2--judge-whether-background-removal-is-actually-needed)
+- [Step 3 — Resize to Depth-Appropriate Dimensions](#step-3--resize-to-depth-appropriate-dimensions)
+- [Step 4 — Inform the User (Required for Every Asset)](#step-4--inform-the-user-required-for-every-asset)
+- [Step 5 — CSS Workaround (Only After User Approves)](#step-5--css-workaround-only-after-user-approves)
+- [Step 6 — CSS Rules for Transparent Images](#step-6--css-rules-for-transparent-images)
+
 Every image asset must be inspected and judged before use in any 2.5D site.
 The AI inspects, judges, and informs — it does NOT auto-remove backgrounds.
 

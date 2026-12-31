@@ -1,5 +1,12 @@
 # GTM Patterns for SaaS
 
+## Contents
+
+- [Container Architecture](#container-architecture)
+- [Pattern Library](#pattern-library)
+- [GTM Version Control](#gtm-version-control)
+- [Common GTM Mistakes](#common-gtm-mistakes)
+
 Common Google Tag Manager configurations for SaaS applications.
 
 ---

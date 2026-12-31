@@ -1,5 +1,17 @@
 # Description Design Patterns for Skills
 
+## Contents
+
+- [Matt Pocock's Foundational Rule](#matt-pococks-foundational-rule)
+- [The Four Format Rules (per Matt)](#the-four-format-rules-per-matt)
+- [Good vs Bad Examples (Matt's pattern, expanded)](#good-vs-bad-examples-matts-pattern-expanded)
+- [The Trigger Sentence Pattern](#the-trigger-sentence-pattern)
+- [Vocabulary Selection](#vocabulary-selection)
+- [Length Optimization](#length-optimization)
+- [Anti-Patterns to Avoid](#anti-patterns-to-avoid)
+- [Pre-Commit Discipline](#pre-commit-discipline)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **how do we write a skill description that an agent actually picks correctly when faced with a long skill list?**
 
 Pair with `scripts/skill_description_validator.py` for automated enforcement.

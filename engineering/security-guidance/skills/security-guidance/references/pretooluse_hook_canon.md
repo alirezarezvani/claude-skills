@@ -1,5 +1,17 @@
 # PreToolUse Hook Discipline — When To Block, When To Warn
 
+## Contents
+
+- [The Three Exit Codes](#the-three-exit-codes)
+- [The Decision Matrix](#the-decision-matrix)
+- [Session-State Caching](#session-state-caching)
+- [False-Positive Tolerance](#false-positive-tolerance)
+- [When Substring Detection Is Enough](#when-substring-detection-is-enough)
+- [Hook Performance Discipline](#hook-performance-discipline)
+- [Disable-Via-Env-Var Discipline](#disable-via-env-var-discipline)
+- [Anti-Patterns](#anti-patterns)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers one decision: **when designing a PreToolUse hook for Claude Code, when should it block the tool call (exit 2) vs. just warn (exit 0 with stderr message)?** The answer depends on **reversibility × severity × false-positive rate**.
 
 ## The Three Exit Codes

@@ -1,5 +1,14 @@
 # Redaction Checklist
 
+## Contents
+
+- [Regex patterns the linter catches](#regex-patterns-the-linter-catches)
+- [What regex cannot catch — manual review](#what-regex-cannot-catch--manual-review)
+- [Whitelist mechanism](#whitelist-mechanism)
+- [Mode behaviour](#mode-behaviour)
+- [When the linter has done its job](#when-the-linter-has-done-its-job)
+- [Sources](#sources)
+
 > Redact any sensitive information, such as API keys, passwords, or personally identifiable information.
 
 The `redaction_linter.py` script automates the regex-catchable patterns. This document covers (1) what the regex patterns look for, (2) the manual-review step for what regex cannot catch, and (3) the whitelist mechanism for true false positives.

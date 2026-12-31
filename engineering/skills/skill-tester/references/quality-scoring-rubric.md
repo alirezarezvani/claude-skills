@@ -1,5 +1,18 @@
 # Quality Scoring Rubric
 
+## Contents
+
+- [Overview](#overview)
+- [Scoring Framework](#scoring-framework)
+- [Documentation Quality (20% Weight)](#documentation-quality-20-weight)
+- [Code Quality (20% Weight)](#code-quality-20-weight)
+- [Completeness (20% Weight)](#completeness-20-weight)
+- [Usability (20% Weight)](#usability-20-weight)
+- [Scoring Calculations](#scoring-calculations)
+- [Quality Improvement Recommendations](#quality-improvement-recommendations)
+- [Security (Optional, 20% Weight when enabled)](#security-optional-20-weight-when-enabled)
+- [Quality Assurance Process](#quality-assurance-process)
+
 **Version**: 2.0.0  
 **Last Updated**: 2026-03-27  
 **Authority**: Claude Skills Engineering Team  

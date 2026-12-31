@@ -1,5 +1,16 @@
 # Channel Economics Canon
 
+## Contents
+
+- [1. David Skok — *For Entrepreneurs*: SaaS Metrics 2.0](#1-david-skok--for-entrepreneurs-saas-metrics-20)
+- [2. Bessemer Venture Partners — *State of the Cloud* (annual)](#2-bessemer-venture-partners--state-of-the-cloud-annual)
+- [3. Tomasz Tunguz — Channel CAC analyses](#3-tomasz-tunguz--channel-cac-analyses)
+- [4. Pacific Crest / KeyBanc Capital Markets — Annual SaaS Survey](#4-pacific-crest--keybanc-capital-markets--annual-saas-survey)
+- [5. Madhavan Ramanujam — *Monetizing Innovation* — channel chapter](#5-madhavan-ramanujam--monetizing-innovation--channel-chapter)
+- [6. Jay McBain (Canalys) — Channel research](#6-jay-mcbain-canalys--channel-research)
+- [7. KeyBanc + OpenView — Joint *Channel Maturity Benchmark*](#7-keybanc--openview--joint-channel-maturity-benchmark)
+- [How this skill uses the canon](#how-this-skill-uses-the-canon)
+
 The authoritative reference set for direct-vs-partner economics, channel ROI computation, and channel-mix decision-making. Use this when validating the assumptions inside `cost_to_serve_calculator.py`, `channel_roi_analyzer.py`, and `channel_mix_optimizer.py`.
 
 ---

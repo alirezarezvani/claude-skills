@@ -1,5 +1,20 @@
 # ISO/IEC 42001 Annex A — 38 Controls Catalogue
 
+## Contents
+
+- [Structure of Annex A](#structure-of-annex-a)
+- [A.2 — Policies (severity if missing: CRITICAL)](#a2--policies-severity-if-missing-critical)
+- [A.3 — Internal Organization (severity: MAJOR)](#a3--internal-organization-severity-major)
+- [A.4 — Resources (severity: MAJOR)](#a4--resources-severity-major)
+- [A.5 — Impact Assessment (severity: CRITICAL)](#a5--impact-assessment-severity-critical)
+- [A.6 — AI System Lifecycle (severity: CRITICAL)](#a6--ai-system-lifecycle-severity-critical)
+- [A.7 — Data for AI Systems (severity: CRITICAL)](#a7--data-for-ai-systems-severity-critical)
+- [A.8 — Information for Interested Parties (severity: MAJOR)](#a8--information-for-interested-parties-severity-major)
+- [A.9 — Use of AI Systems (severity: MAJOR)](#a9--use-of-ai-systems-severity-major)
+- [A.10 — Third-Party & Customer Relationships (severity: MAJOR)](#a10--third-party--customer-relationships-severity-major)
+- [How to Read This Catalogue](#how-to-read-this-catalogue)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **for each Annex A control, what does implementation look like, what evidence does the auditor want, and what's the severity if it's missing?**
 
 Pair with `scripts/ai_risk_register_builder.py` to map risks to controls.

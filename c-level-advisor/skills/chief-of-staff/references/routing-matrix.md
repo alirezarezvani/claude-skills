@@ -1,5 +1,14 @@
 # Routing Matrix
 
+## Contents
+
+- [Routing by Domain](#routing-by-domain)
+- [When to Invoke Multiple Roles](#when-to-invoke-multiple-roles)
+- [When NOT to Invoke Multiple Roles](#when-not-to-invoke-multiple-roles)
+- [Escalation Criteria → Board Meeting](#escalation-criteria--board-meeting)
+- [Role Registry](#role-registry)
+- [Complementary Skills Registry](#complementary-skills-registry)
+
 Detailed routing rules for the Chief of Staff. When a founder asks a question, find the best match in this matrix, then apply the scoring rules to determine single-role, multi-role, or board meeting.
 
 ---

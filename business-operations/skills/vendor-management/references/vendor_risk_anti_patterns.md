@@ -1,5 +1,16 @@
 # Vendor Risk Anti-Patterns — Lessons from Real Breaches
 
+## Contents
+
+- [1. SolarWinds Orion (2020) — Fourth-party / supply-chain compromise](#1-solarwinds-orion-2020--fourth-party--supply-chain-compromise)
+- [2. Target / Fazio Mechanical (2013) — HVAC vendor pivot](#2-target--fazio-mechanical-2013--hvac-vendor-pivot)
+- [3. NotPetya / M.E.Doc (2017) — Trusted update mechanism weaponized](#3-notpetya--medoc-2017--trusted-update-mechanism-weaponized)
+- [4. Capital One (2019) — AWS misconfiguration via former employee](#4-capital-one-2019--aws-misconfiguration-via-former-employee)
+- [5. Verkada (2021) — Camera vendor super-admin compromise](#5-verkada-2021--camera-vendor-super-admin-compromise)
+- [6. Okta (2022) — Lapsus$ / Sitel third-party support compromise](#6-okta-2022--lapsus--sitel-third-party-support-compromise)
+- [7. Log4Shell / log4j (2021) — Open-source dependency as a vendor](#7-log4shell--log4j-2021--open-source-dependency-as-a-vendor)
+- [Synthesis: The 7 vendor-risk anti-patterns to avoid](#synthesis-the-7-vendor-risk-anti-patterns-to-avoid)
+
 The strongest argument for serious TPRM discipline is post-mortems from real third-party-originated incidents. This reference catalogues seven canonical breaches and the operational anti-patterns each one demonstrates.
 
 The point of this reference is **not** to scare. The point is: every one of these incidents had a vendor-management anti-pattern at its root, and most of them were avoidable with the discipline this skill enforces.

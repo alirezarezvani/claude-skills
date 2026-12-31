@@ -1,5 +1,20 @@
 # License Compatibility Matrix
 
+## Contents
+
+- [Understanding License Types](#understanding-license-types)
+- [Compatibility Matrix](#compatibility-matrix)
+- [Detailed Compatibility Rules](#detailed-compatibility-rules)
+- [Common Compatibility Scenarios](#common-compatibility-scenarios)
+- [License Combination Rules](#license-combination-rules)
+- [Distribution Considerations](#distribution-considerations)
+- [Compliance Best Practices](#compliance-best-practices)
+- [Risk Mitigation Strategies](#risk-mitigation-strategies)
+- [Common Misconceptions](#common-misconceptions)
+- [Quick Reference Decision Tree](#quick-reference-decision-tree)
+- [Tools and Resources](#tools-and-resources)
+- [Conclusion](#conclusion)
+
 This document provides a comprehensive reference for understanding license compatibility when combining open source software dependencies in your projects.
 
 ## Understanding License Types

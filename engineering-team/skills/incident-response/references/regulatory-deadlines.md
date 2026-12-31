@@ -1,5 +1,13 @@
 # Regulatory Notification Deadlines
 
+## Contents
+
+- [Deadline Summary Table](#deadline-summary-table)
+- [GDPR — Detailed Requirements](#gdpr--detailed-requirements)
+- [PCI-DSS v4.0 — Detailed Requirements](#pci-dss-v40--detailed-requirements)
+- [HIPAA — Detailed Requirements](#hipaa--detailed-requirements)
+- [Notification Clock Management](#notification-clock-management)
+
 Reference table for incident notification deadlines under major regulatory frameworks. The notification clock starts at the moment an incident is declared, not at investigation completion.
 
 **Operational rule:** If the scope of a breach is unclear at declaration time, assume the most restrictive applicable deadline and confirm scope within the first response window. Document the assumption and its resolution in the incident record.

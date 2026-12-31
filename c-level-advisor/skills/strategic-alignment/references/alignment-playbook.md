@@ -1,5 +1,13 @@
 # Strategic Alignment Playbook
 
+## Contents
+
+- [1. Strategy Cascade Techniques](#1-strategy-cascade-techniques)
+- [2. The Telephone Game Problem and How to Beat It](#2-the-telephone-game-problem-and-how-to-beat-it)
+- [3. Cross-Functional OKR Design](#3-cross-functional-okr-design)
+- [4. Alignment Check Cadence](#4-alignment-check-cadence)
+- [5. Common Misalignment Patterns by Company Stage](#5-common-misalignment-patterns-by-company-stage)
+
 Techniques for cascading strategy, detecting drift, and maintaining alignment at scale.
 
 ---

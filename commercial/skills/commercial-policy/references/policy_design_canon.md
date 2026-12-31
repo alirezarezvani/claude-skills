@@ -1,5 +1,16 @@
 # Policy Design Canon
 
+## Contents
+
+- [1. SaaStr (Jason Lemkin) — Deal Policy Structure](#1-saastr-jason-lemkin--deal-policy-structure)
+- [2. Winning by Design (Jacco van der Kooij) — Commercial Discipline](#2-winning-by-design-jacco-van-der-kooij--commercial-discipline)
+- [3. Forrester — Deal Desk Maturity Research](#3-forrester--deal-desk-maturity-research)
+- [4. MIT Sloan — Incentive-System Gaming Research](#4-mit-sloan--incentive-system-gaming-research)
+- [5. McKinsey — Commercial Policy Effectiveness Studies](#5-mckinsey--commercial-policy-effectiveness-studies)
+- [6. Bain — Discount Discipline & Pricing Power](#6-bain--discount-discipline--pricing-power)
+- [7. Salesforce CPQ — Commercial Policy Implementation Best Practices](#7-salesforce-cpq--commercial-policy-implementation-best-practices)
+- [Synthesis: design principles the skill enforces](#synthesis-design-principles-the-skill-enforces)
+
 Authoritative sources on **how to design a commercial policy as an artifact** — not how to discount, but how to write the document that governs discounting. The seven sources below ground the *structure* the skill emits (matrix + exception flow + lint).
 
 The shared insight: a policy is only as good as the gaming surface it removes. Cliffs, ambiguous strategic-value definitions, and missing approver tiers are not stylistic flaws — they are gaming surfaces that AEs and customers will discover within one quarter.

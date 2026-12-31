@@ -1,5 +1,11 @@
 # Reverse Engineering Viral Content
 
+## Contents
+
+- [The 6-Step Framework](#the-6-step-framework)
+- [The Formula](#the-formula)
+- [Reverse Engineering Checklist](#reverse-engineering-checklist)
+
 Instead of guessing what works, systematically analyze top-performing content in your niche and extract proven patterns.
 
 ## The 6-Step Framework

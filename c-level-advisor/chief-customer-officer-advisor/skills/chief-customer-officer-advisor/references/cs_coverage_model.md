@@ -1,5 +1,16 @@
 # CS Coverage Model — The Decision: "How do we cover our customer base — and when do we add CSMs?"
 
+## Contents
+
+- [The Four Coverage Models](#the-four-coverage-models)
+- [Choosing the Model per Segment](#choosing-the-model-per-segment)
+- [The Ratio Math](#the-ratio-math)
+- [When to Add a CSM](#when-to-add-a-csm)
+- [When to Add a Manager](#when-to-add-a-manager)
+- [Ramp Curve](#ramp-curve)
+- [CS Comp Design](#cs-comp-design)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what coverage model do we use, what's the ratio, and when do we add headcount?**
 
 Pair with `scripts/cs_coverage_calculator.py` for automation.

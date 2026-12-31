@@ -1,5 +1,18 @@
 # API Design Patterns
 
+## Contents
+
+- [Patterns Index](#patterns-index)
+- [1. REST vs GraphQL Decision](#1-rest-vs-graphql-decision)
+- [2. Resource Naming Conventions](#2-resource-naming-conventions)
+- [3. API Versioning Strategies](#3-api-versioning-strategies)
+- [4. Error Handling Patterns](#4-error-handling-patterns)
+- [5. Pagination Patterns](#5-pagination-patterns)
+- [6. Authentication Patterns](#6-authentication-patterns)
+- [7. Rate Limiting Design](#7-rate-limiting-design)
+- [8. Idempotency Patterns](#8-idempotency-patterns)
+- [Quick Reference: HTTP Methods](#quick-reference-http-methods)
+
 Concrete patterns for REST and GraphQL API design with examples.
 
 ## Patterns Index

@@ -1,5 +1,12 @@
 # program.md Templates
 
+## Contents
+
+- [ML Training (Karpathy-style)](#ml-training-karpathy-style)
+- [Prompt Engineering](#prompt-engineering)
+- [Code Performance](#code-performance)
+- [Agent Skill Optimization](#agent-skill-optimization)
+
 Copy the template for your domain and paste into your project root as `program.md`.
 
 ---

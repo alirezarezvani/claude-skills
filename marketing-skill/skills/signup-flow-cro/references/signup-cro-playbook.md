@@ -1,5 +1,15 @@
 # signup-flow-cro reference
 
+## Contents
+
+- [Core Principles](#core-principles)
+- [Field-by-Field Optimization](#field-by-field-optimization)
+- [Single-Step vs. Multi-Step](#single-step-vs-multi-step)
+- [Trust and Friction Reduction](#trust-and-friction-reduction)
+- [Mobile Signup Optimization](#mobile-signup-optimization)
+- [Post-Submit Experience](#post-submit-experience)
+- [Measurement](#measurement)
+
 ## Core Principles
 
 ### 1. Minimize Required Fields

@@ -1,5 +1,15 @@
 # E-E-A-T Methodology for Answer Engine Optimization
 
+## Contents
+
+- [Origin: Google → LLMs](#origin-google--llms)
+- [The Four Dimensions](#the-four-dimensions)
+- [How LLM Citation Differs From Google Ranking](#how-llm-citation-differs-from-google-ranking)
+- [Industry-Specific E-E-A-T Thresholds](#industry-specific-e-e-a-t-thresholds)
+- [Operational Discipline](#operational-discipline)
+- [Anti-Patterns](#anti-patterns)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers one decision: **what signals do LLMs use to decide whether a piece of content is citable as an authoritative source?** The answer is the **E-E-A-T framework** — Experience, Expertise, Authoritativeness, Trustworthiness — adapted for AI-citation contexts.
 
 ## Origin: Google → LLMs

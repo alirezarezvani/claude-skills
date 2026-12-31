@@ -1,5 +1,17 @@
 # Sub-Use-Case Routing — The 5 Patent Search Strategies
 
+## Contents
+
+- [Why Sub-Use-Case Commitment Matters](#why-sub-use-case-commitment-matters)
+- [Strategy 1: Novelty Search](#strategy-1-novelty-search)
+- [Strategy 2: Freedom-to-Operate](#strategy-2-freedom-to-operate)
+- [Strategy 3: Competitive Landscape](#strategy-3-competitive-landscape)
+- [Strategy 4: Acquisition Diligence](#strategy-4-acquisition-diligence)
+- [Strategy 5: Litigation Prior-Art](#strategy-5-litigation-prior-art)
+- [Out-of-Scope Topics (Flagged at Intake)](#out-of-scope-topics-flagged-at-intake)
+- [Operational Checklist](#operational-checklist)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **given the user's Q2 commitment, which search strategy / ranking heuristic / DOCX emphasis applies?**
 
 The patent skill refuses to be a generic "patent search". Q2 is mandatory. The 5 sub-use-cases use **fundamentally different** strategies — running a novelty search and calling it FTO produces wrong answers in dangerous ways.

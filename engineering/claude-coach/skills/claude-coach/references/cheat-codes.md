@@ -1,5 +1,14 @@
 # Claude Cheat Codes — The Power-User Glossary
 
+## Contents
+
+- [Tier 1 — Highest impact (start here)](#tier-1--highest-impact-start-here)
+- [Tier 2 — Workflow accelerators](#tier-2--workflow-accelerators)
+- [Tier 3 — Memory and context](#tier-3--memory-and-context)
+- [Tier 4 — Output control](#tier-4--output-control)
+- [Tier 5 — Advanced](#tier-5--advanced)
+- [Anti-patterns (the slow ways)](#anti-patterns-the-slow-ways)
+
 Techniques ranked by impact. Beginner techniques deliver immediate value with zero learning curve. Intermediate techniques compound over time. Advanced techniques are for users building serious workflows.
 
 ---

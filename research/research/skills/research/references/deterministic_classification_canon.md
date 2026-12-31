@@ -1,5 +1,19 @@
 # Deterministic Classification — Why Keyword Beats LLM-Reasoned For Routing
 
+## Contents
+
+- [The Trade-Off Spectrum](#the-trade-off-spectrum)
+- [For Query Routing, Determinism Wins](#for-query-routing-determinism-wins)
+- [The Bracketed-Placeholder Anti-Pattern](#the-bracketed-placeholder-anti-pattern)
+- [What Counts As A "Signal"](#what-counts-as-a-signal)
+- [Confidence Thresholds](#confidence-thresholds)
+- [What Goes Wrong With LLM-Reasoned Classification](#what-goes-wrong-with-llm-reasoned-classification)
+- [What Goes Wrong With Pure Keyword Classification](#what-goes-wrong-with-pure-keyword-classification)
+- [The Right Hybrid: Deterministic First, Clarify When Stuck](#the-right-hybrid-deterministic-first-clarify-when-stuck)
+- [Operational Discipline](#operational-discipline)
+- [Tooling](#tooling)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers one decision: **should the routing classifier use deterministic keyword matching or LLM reasoning over the query?** The answer is **deterministic keyword matching** for query-routing purposes, with LLM reasoning reserved for cases where keyword matching has genuinely exhausted the signal space.
 
 ## The Trade-Off Spectrum

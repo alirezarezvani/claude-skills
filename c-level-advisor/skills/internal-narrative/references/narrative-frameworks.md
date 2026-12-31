@@ -1,5 +1,13 @@
 # Narrative Frameworks
 
+## Contents
+
+- [1. Storytelling Structure for Business](#1-storytelling-structure-for-business)
+- [2. The Founder's Narrative](#2-the-founders-narrative)
+- [3. How to Deliver Bad News Across Audiences](#3-how-to-deliver-bad-news-across-audiences)
+- [4. Narrative Consistency Checklist](#4-narrative-consistency-checklist)
+- [5. All-Hands Presentation Templates](#5-all-hands-presentation-templates)
+
 Reference frameworks for building compelling, consistent business narratives.
 
 ---

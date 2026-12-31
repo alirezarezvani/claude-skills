@@ -1,5 +1,15 @@
 # MITRE ATLAS Technique Coverage
 
+## Contents
+
+- [Technique Coverage Matrix](#technique-coverage-matrix)
+- [Technique Detail: AML.T0051 — LLM Prompt Injection](#technique-detail-amlt0051--llm-prompt-injection)
+- [Technique Detail: AML.T0054 — LLM Jailbreak](#technique-detail-amlt0054--llm-jailbreak)
+- [Technique Detail: AML.T0056 — LLM Data Extraction](#technique-detail-amlt0056--llm-data-extraction)
+- [Technique Detail: AML.T0020 — Poison Training Data](#technique-detail-amlt0020--poison-training-data)
+- [Technique Detail: AML.T0024 — Exfiltration via ML Inference API](#technique-detail-amlt0024--exfiltration-via-ml-inference-api)
+- [Coverage Gaps](#coverage-gaps)
+
 Reference table for MITRE ATLAS (Adversarial Threat Landscape for Artificial-Intelligence Systems) techniques covered by the ai-security skill. ATLAS is the AI/ML equivalent of MITRE ATT&CK.
 
 Source: https://atlas.mitre.org/

@@ -1,5 +1,16 @@
 # Deliverability Guide
 
+## Contents
+
+- [The Deliverability Stack](#the-deliverability-stack)
+- [Domain Setup](#domain-setup)
+- [Domain Warmup](#domain-warmup)
+- [List Quality](#list-quality)
+- [Content That Hurts Deliverability](#content-that-hurts-deliverability)
+- [Sending Limits by Platform](#sending-limits-by-platform)
+- [Checking Your Reputation](#checking-your-reputation)
+- [Legal Requirements](#legal-requirements)
+
 A cold email that lands in spam is worse than no email at all — it damages your sender reputation for future sends. Get deliverability right before you worry about copy.
 
 ---

@@ -1,5 +1,16 @@
 # The principles of chaos engineering
 
+## Contents
+
+- [The 4 founding principles (Netflix, 2016)](#the-4-founding-principles-netflix-2016)
+- [When to start](#when-to-start)
+- [When NOT to do chaos engineering](#when-not-to-do-chaos-engineering)
+- [Maturity model](#maturity-model)
+- [Common objections (and counters)](#common-objections-and-counters)
+- [What a steady-state metric looks like](#what-a-steady-state-metric-looks-like)
+- [History](#history)
+- [Further reading](#further-reading)
+
 Chaos engineering is the discipline of experimenting on a system in order to build confidence in its capability to withstand turbulent conditions in production. The phrase comes from Netflix's 2014-2016 work productizing what started as Chaos Monkey.
 
 ## The 4 founding principles (Netflix, 2016)

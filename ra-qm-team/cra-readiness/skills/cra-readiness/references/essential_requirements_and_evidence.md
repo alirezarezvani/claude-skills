@@ -1,5 +1,15 @@
 # Essential requirements and the evidence an assessor asks for
 
+## Contents
+
+- [Annex I Part I — properties of the product](#annex-i-part-i--properties-of-the-product)
+- [Annex I Part II — vulnerability handling](#annex-i-part-ii--vulnerability-handling)
+- [Annex VII — technical documentation (keep 10 years, Art 13(13))](#annex-vii--technical-documentation-keep-10-years-art-1313)
+- [Annex II — user information (keep 10 years or the support period, Art 13(18))](#annex-ii--user-information-keep-10-years-or-the-support-period-art-1318)
+- [Retention periods 🟢](#retention-periods-)
+- [Standards](#standards)
+- [Sources](#sources)
+
 Maps every id in `annex_i_gap_check.py` to its source and to the evidence that
 usually closes it. The evidence column is practice, not law 🔴; the requirement
 column is 🟢 Regulation (EU) 2024/2847.

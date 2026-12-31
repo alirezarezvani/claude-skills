@@ -1,5 +1,14 @@
 # Dockerfile Best Practices Reference
 
+## Contents
+
+- [Layer Optimization](#layer-optimization)
+- [Base Image Selection](#base-image-selection)
+- [Multi-Stage Builds](#multi-stage-builds)
+- [Security Hardening](#security-hardening)
+- [Build Performance](#build-performance)
+- [Health Checks](#health-checks)
+
 ## Layer Optimization
 
 ### The Golden Rule

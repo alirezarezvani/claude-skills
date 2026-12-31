@@ -1,5 +1,14 @@
 # Pricing Page Playbook
 
+## Contents
+
+- [What a Pricing Page Actually Has to Do](#what-a-pricing-page-actually-has-to-do)
+- [Page Structure (Scroll Order)](#page-structure-scroll-order)
+- [Copy Frameworks](#copy-frameworks)
+- [Conversion Tactics](#conversion-tactics)
+- [Pricing Page Audit Checklist](#pricing-page-audit-checklist)
+- [Pricing Page A/B Test Ideas](#pricing-page-ab-test-ideas)
+
 Design specs, copy frameworks, and conversion tactics for SaaS pricing pages.
 
 ---

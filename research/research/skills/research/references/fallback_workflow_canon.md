@@ -1,5 +1,19 @@
 # Fallback Workflow Canon — Plan / Decompose / Search / Synthesize / Cite
 
+## Contents
+
+- [The Eight Steps](#the-eight-steps)
+- [The Three-Count Convention](#the-three-count-convention)
+- [Source Discipline](#source-discipline)
+- [Retry + Failure Policy](#retry--failure-policy)
+- [Reliability Tier Classification](#reliability-tier-classification)
+- [Disagreement Surfacing](#disagreement-surfacing)
+- [When To Stop Searching (Fallback Mode)](#when-to-stop-searching-fallback-mode)
+- [What Goes Wrong With Fallback](#what-goes-wrong-with-fallback)
+- [When To Choose Fallback Over Specialist](#when-to-choose-fallback-over-specialist)
+- [Operational Checklist (Per Fallback Run)](#operational-checklist-per-fallback-run)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers one decision: **when no specialist matches, what workflow does the orchestrator run instead?** The answer is an **8-step plan-decompose-multi-source-search-synthesize-cite** workflow grounded in the canonical research-pack conventions.
 
 ## The Eight Steps

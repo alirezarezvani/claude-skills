@@ -29,6 +29,7 @@ Before auditing, understand:
    - Any known issues or concerns?
    - Current organic traffic level?
    - Recent changes or migrations?
+   - If traffic dropped: when did it start? Compare that date with the ranking updates on the [Google Search Status Dashboard](https://status.search.google.com/summary). Overlapping dates are a lead to check, not proof of the cause.
 
 3. **Scope**
    - Full site audit or specific pages?
@@ -88,6 +89,17 @@ Same format as above
 4. Long-term recommendations
 
 ---
+
+## Run the tools
+
+```bash
+python3 scripts/seo_checker.py --file page.html        # on-page checks for one page
+python3 scripts/seo_health_scorer.py --checks checks.json --json   # weighted site score from your check results
+python3 scripts/seo_health_scorer.py --demo            # sample report
+```
+
+`--demo` scores 63.4/100 (grade C, 12 pass, 7 warn, 5 fail) and shows the weakest
+categories first (AI readiness 25/100, on-page 40/100). Lead the audit report with those.
 
 ## References
 

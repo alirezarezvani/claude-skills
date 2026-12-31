@@ -1,5 +1,15 @@
 # Measurement Framework — Referral Program Metrics, Benchmarks, and Optimization Playbook
 
+## Contents
+
+- [The Core Metric Stack](#the-core-metric-stack)
+- [Benchmarks by Stage and Model](#benchmarks-by-stage-and-model)
+- [Diagnosing the Broken Stage](#diagnosing-the-broken-stage)
+- [The Optimization Playbook](#the-optimization-playbook)
+- [CAC via Referral — Full Calculation](#cac-via-referral--full-calculation)
+- [Affiliate-Specific Metrics](#affiliate-specific-metrics)
+- [Reporting Template](#reporting-template)
+
 The metrics that tell you if your referral program is working, what's broken, and what to fix first.
 
 ---

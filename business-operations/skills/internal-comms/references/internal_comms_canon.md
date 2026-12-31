@@ -1,5 +1,16 @@
 # Internal Communications Canon
 
+## Contents
+
+- [1. Edelman Trust Barometer (annual, since 2001)](#1-edelman-trust-barometer-annual-since-2001)
+- [2. Gallup — *State of the American Workplace* (2017, periodic updates)](#2-gallup--state-of-the-american-workplace-2017-periodic-updates)
+- [3. Liz Wiseman — *Multipliers: How the Best Leaders Make Everyone Smarter* (HarperBusiness, 2010; rev. 2017)](#3-liz-wiseman--multipliers-how-the-best-leaders-make-everyone-smarter-harperbusiness-2010-rev-2017)
+- [4. Stew Friedman — *Total Leadership: Be a Better Leader, Have a Richer Life* (Harvard Business Review Press, 2008)](#4-stew-friedman--total-leadership-be-a-better-leader-have-a-richer-life-harvard-business-review-press-2008)
+- [5. Bersin (Josh Bersin / Deloitte) — Employee Communications Research (2015–2023)](#5-bersin-josh-bersin--deloitte--employee-communications-research-20152023)
+- [6. Mary Welch & Paul R. Jackson — "Rethinking internal communication: a stakeholder approach" (*Corporate Communications*, 2007)](#6-mary-welch--paul-r-jackson--rethinking-internal-communication-a-stakeholder-approach-corporate-communications-2007)
+- [7. International Association of Business Communicators (IABC) — *Code of Ethics* + *Global Standard* (1995, updated 2015, 2023)](#7-international-association-of-business-communicators-iabc--code-of-ethics--global-standard-1995-updated-2015-2023)
+- [Sources at a glance](#sources-at-a-glance)
+
 Seven sources that anchor the *internal communications* discipline distinct from external/marketing comms. The audience is employees; the goal is trust, comprehension, and behavioral change — not awareness or conversion.
 
 ---

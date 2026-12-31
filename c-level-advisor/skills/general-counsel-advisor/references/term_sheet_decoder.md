@@ -1,5 +1,13 @@
 # Term Sheet Decoder
 
+## Contents
+
+- [The Three Clauses That Matter Most](#the-three-clauses-that-matter-most)
+- [The Full Glossary](#the-full-glossary)
+- [Founder-Friendly Defaults (Cheat Sheet)](#founder-friendly-defaults-cheat-sheet)
+- [Negotiation Strategy](#negotiation-strategy)
+- [After Signing](#after-signing)
+
 Glossary + founder-friendly defaults + pushback strategies for every clause in a standard venture term sheet. **Not legal advice.** Always engage venture / securities counsel before responding.
 
 ## The Three Clauses That Matter Most

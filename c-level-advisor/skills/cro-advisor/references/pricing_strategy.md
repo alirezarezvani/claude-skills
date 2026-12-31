@@ -1,5 +1,14 @@
 # Pricing Strategy
 
+## Contents
+
+- [Pricing Models](#pricing-models)
+- [Value-Based Pricing Methodology](#value-based-pricing-methodology)
+- [Packaging (Good / Better / Best)](#packaging-good--better--best)
+- [Pricing Experiments and Rollout](#pricing-experiments-and-rollout)
+- [Competitive Pricing Analysis](#competitive-pricing-analysis)
+- [When to Raise Prices](#when-to-raise-prices)
+
 Pricing is not a one-time decision. It's an ongoing hypothesis about value and willingness to pay. Most SaaS companies are underpriced by 20-40%.
 
 ---

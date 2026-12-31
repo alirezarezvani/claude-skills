@@ -1,5 +1,16 @@
 # Module Specifications
 
+## Contents
+
+- [Module 1 — Hidden-skills audit](#module-1--hidden-skills-audit)
+- [Module 2 — Opportunity scan](#module-2--opportunity-scan)
+- [Module 3 — Productization](#module-3--productization)
+- [Module 4 — Leverage point](#module-4--leverage-point)
+- [Module 5 — Salary ceiling](#module-5--salary-ceiling)
+- [Module 6 — AI side-hustle starter pack](#module-6--ai-side-hustle-starter-pack)
+- [Report template](#report-template)
+- [Edge cases](#edge-cases)
+
 Detailed rules for the six modules. `SKILL.md` carries the workflow; this file carries the edge cases.
 
 ## Module 1 — Hidden-skills audit

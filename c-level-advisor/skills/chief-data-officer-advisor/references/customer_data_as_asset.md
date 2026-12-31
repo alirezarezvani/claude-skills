@@ -1,5 +1,17 @@
 # Customer Data as Asset — The Decision: "What is our customer data worth, and can we productize it?"
 
+## Contents
+
+- [The Shift: Operational → Strategic Asset](#the-shift-operational--strategic-asset)
+- [The Valuation Framework — Five Components](#the-valuation-framework--five-components)
+- [Moat Strength](#moat-strength)
+- [M&A Multiplier](#ma-multiplier)
+- [The Three Productization Paths](#the-three-productization-paths)
+- [M&A Diligence Prep Checklist](#ma-diligence-prep-checklist)
+- [Contractual Constraint Audit (run quarterly)](#contractual-constraint-audit-run-quarterly)
+- [Customer Trust Considerations](#customer-trust-considerations)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **at Series B+, when customer data is no longer operational but strategic, how do we value it, monetize it, and survive M&A diligence?**
 
 Pair with `scripts/data_asset_valuator.py` for automation.

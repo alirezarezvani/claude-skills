@@ -85,6 +85,18 @@ Launch plans should be concrete, time-bound, and channel-specific — no vague "
 
 ---
 
+## Run the tool
+
+```bash
+python3 scripts/launch_readiness_scorer.py --checklist checklist.json
+python3 scripts/launch_readiness_scorer.py --checklist checklist.json --json
+python3 scripts/launch_readiness_scorer.py                     # demo checklist
+```
+
+A blocker overrides the score: the demo reaches 65/100 (Fair) and still returns
+`NOT READY` because "Rollback plan documented and rehearsed" is open. Report the blockers
+before the number.
+
 ## Related Skills
 
 - **email-sequence** — USE for building the launch announcement and post-launch onboarding email sequences; NOT as a substitute for the full channel strategy.

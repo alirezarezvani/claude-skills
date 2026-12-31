@@ -1,5 +1,16 @@
 # Cadence and Consistency — the variable that actually compounds
 
+## Contents
+
+- [What one post actually costs](#what-one-post-actually-costs)
+- [Why the allocation shifts with stage](#why-the-allocation-shifts-with-stage)
+- [The floor](#the-floor)
+- [The minimum viable week](#the-minimum-viable-week)
+- [Same day, same time](#same-day-same-time)
+- [Batching, and its one real risk](#batching-and-its-one-real-risk)
+- [Streaks are a trap, consistency is not](#streaks-are-a-trap-consistency-is-not)
+- [Sources](#sources)
+
 Every LinkedIn strategy that fails, fails the same way: it was designed for a
 week the person happened to have free. Week five arrives, the plan needs six
 hours, ninety minutes exist, and the plan is abandoned rather than reduced.

@@ -1,5 +1,21 @@
 # JQL Query Examples
 
+## Contents
+
+- [Sprint Queries](#sprint-queries)
+- [User & Team Queries](#user--team-queries)
+- [Date Range Queries](#date-range-queries)
+- [Status & Workflow Queries](#status--workflow-queries)
+- [Priority & Type Queries](#priority--type-queries)
+- [Complex Multi-Condition Queries](#complex-multi-condition-queries)
+- [Component & Version Queries](#component--version-queries)
+- [Label & Text Search Queries](#label--text-search-queries)
+- [Performance-Optimized Queries](#performance-optimized-queries)
+- [Reporting Queries](#reporting-queries)
+- [Notification & Watching Queries](#notification--watching-queries)
+- [Advanced Functions](#advanced-functions)
+- [Saved Filter Examples](#saved-filter-examples)
+
 ## Sprint Queries
 
 **Current sprint issues:**

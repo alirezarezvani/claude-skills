@@ -1,5 +1,18 @@
 # Browser Automation Canon — Screenshot-First + find()-Before-Click
 
+## Contents
+
+- [The Core Frame](#the-core-frame)
+- [The Two Disciplines](#the-two-disciplines)
+- [The Tool-Agnostic Vocabulary](#the-tool-agnostic-vocabulary)
+- [Critical Discipline: Never Click Native File Pickers](#critical-discipline-never-click-native-file-pickers)
+- [Login Wall Discipline](#login-wall-discipline)
+- [Async Wait Discipline (See Also: async_action_discipline.md)](#async-wait-discipline-see-also-async_action_disciplinemd)
+- [Screenshot Audit Pattern](#screenshot-audit-pattern)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist (Per UI Action)](#operational-checklist-per-ui-action)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **what discipline does the notebooklm skill follow when controlling NotebookLM's UI, and why?**
 
 ## The Core Frame

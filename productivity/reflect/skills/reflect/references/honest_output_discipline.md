@@ -1,5 +1,18 @@
 # Honest Output Discipline — Why Manufactured Problems Are Worse Than Validation
 
+## Contents
+
+- [The Core Rule](#the-core-rule)
+- [The Two Failure Modes](#the-two-failure-modes)
+- [Honest Validation (When Path Is Solid)](#honest-validation-when-path-is-solid)
+- [Honest Critique (When Path Has Drifted)](#honest-critique-when-path-has-drifted)
+- [When Path Is Mixed](#when-path-is-mixed)
+- [Why This Discipline Matters](#why-this-discipline-matters)
+- [The Specific-Evidence Requirement](#the-specific-evidence-requirement)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist (Per Reflection)](#operational-checklist-per-reflection)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **why does the reflect skill explicitly refuse to manufacture problems when the conversation is genuinely on track, and how does it deliver validation honestly?**
 
 ## The Core Rule

@@ -1,5 +1,18 @@
 # Quality Gates for Skill Libraries
 
+## Contents
+
+- [The Six Mandatory Gates (per Matt Pocock's checklist)](#the-six-mandatory-gates-per-matt-pococks-checklist)
+- [Why Programmatic, Not Manual](#why-programmatic-not-manual)
+- [Beyond Matt's Six: Additional Quality Dimensions](#beyond-matts-six-additional-quality-dimensions)
+- [Quality Gate Sequencing](#quality-gate-sequencing)
+- [CI Integration Pattern](#ci-integration-pattern)
+- [Common Failure Modes (and Fixes)](#common-failure-modes-and-fixes)
+- [Quality Gate Anti-Patterns](#quality-gate-anti-patterns)
+- [Binding vs Advisory for Legacy Skills](#binding-vs-advisory-for-legacy-skills)
+- [Common Cohort-Specific Issues](#common-cohort-specific-issues)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what checks must pass before a new skill enters the library, and why?**
 
 Pair with `scripts/skill_review_checklist_runner.py` for the automated gate.

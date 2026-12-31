@@ -1,5 +1,14 @@
 # Data Product Strategy — The Decision: "Warehouse, lakehouse, or mesh — and what do we build vs buy?"
 
+## Contents
+
+- [The Three Architectures](#the-three-architectures)
+- [The Build-vs-Buy Decision Tree](#the-build-vs-buy-decision-tree)
+- [Operational Maturity Layers (independent of architecture)](#operational-maturity-layers-independent-of-architecture)
+- [Sequencing Pattern (12-month plan)](#sequencing-pattern-12-month-plan)
+- [Anti-Patterns](#anti-patterns)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what is the right data platform for our stage, and which components do we build ourselves?** It is stage-driven, not technology-trend-driven.
 
 Pair with `scripts/data_product_strategy_picker.py` for automation.

@@ -185,6 +185,17 @@ When recommending experiments, consider tests for:
 
 ---
 
+## Run the tool
+
+```bash
+python3 scripts/conversion_audit.py --file landing.html   # CTA, social proof, trust, forms, mobile viewport
+python3 scripts/conversion_audit.py --file landing.html --json
+```
+
+Each category gets a 0-100 score with its weight (CTAs 30%, social proof 25%, trust 20%,
+forms 15%, mobile 10%). The scan finds missing elements; whether the headline and offer
+match the traffic source still needs the review in this skill.
+
 ## Related Skills
 
 - **signup-flow-cro** — WHEN: the page itself converts well but users drop off during the signup or registration process that follows it. WHEN NOT: don't switch to signup-flow-cro if the page itself is the bottleneck; fix the page first.

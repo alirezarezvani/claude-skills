@@ -1,5 +1,15 @@
 # Rollout strategies
 
+## Contents
+
+- [The 4 strategies](#the-4-strategies)
+- [Geo-staged variant](#geo-staged-variant)
+- [Abort criteria](#abort-criteria)
+- [Verification per phase](#verification-per-phase)
+- [Hold-time rules](#hold-time-rules)
+- [Common mistakes](#common-mistakes)
+- [Tools](#tools)
+
 Pick a strategy by risk, not by preference. Higher-risk launches get slower, more granular ramps.
 
 ## The 4 strategies

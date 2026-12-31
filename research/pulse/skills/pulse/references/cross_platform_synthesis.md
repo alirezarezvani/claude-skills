@@ -1,5 +1,15 @@
 # Cross-Platform Synthesis — Detecting Patterns Across Reddit / HN / Web / X
 
+## Contents
+
+- [The Six Pattern Types](#the-six-pattern-types)
+- [How Each Platform Voices Differently](#how-each-platform-voices-differently)
+- [Detection Heuristics](#detection-heuristics)
+- [Anti-Patterns](#anti-patterns)
+- [Output Format for Patterns](#output-format-for-patterns)
+- [Operational Checklist (Per Synthesis)](#operational-checklist-per-synthesis)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **after Phases 1–4 fire and return source data, how does the skill detect consensus, controversy, pain points, excitement, and emerging trends without fabricating signals?**
 
 ## The Six Pattern Types

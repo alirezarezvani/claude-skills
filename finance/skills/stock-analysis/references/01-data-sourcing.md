@@ -6,7 +6,7 @@ Every downstream judgment — margin quality, leverage, valuation, sector positi
 
 ## Contents
 
-- [1. Primary vs secondary sources](#1-primary-vs-secondary-sources)
+- [1. Source hierarchy — documents are the only source of record](#1-source-hierarchy--documents-are-the-only-source-of-record)
 - [2. India: where the data lives](#2-india-where-the-data-lives)
 - [3. Global / US: where the data lives](#3-global--us-where-the-data-lives)
 - [4. The verification protocol](#4-the-verification-protocol)

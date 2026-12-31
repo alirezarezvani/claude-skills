@@ -1,5 +1,12 @@
 # Spec Parsing Guide
 
+## Contents
+
+- [Parsing Strategy](#parsing-strategy)
+- [Ambiguity Resolution](#ambiguity-resolution)
+- [Common Spec Shapes](#common-spec-shapes)
+- [What to Ask vs. What to Infer](#what-to-ask-vs-what-to-infer)
+
 How to extract structured requirements from ambiguous, incomplete, or conversational natural-language specifications.
 
 ---

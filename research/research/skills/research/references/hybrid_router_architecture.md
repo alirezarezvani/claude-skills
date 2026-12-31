@@ -1,5 +1,18 @@
 # Hybrid Router + Fallback Architecture — When To Delegate, When To Run
 
+## Contents
+
+- [The Core Trade-Off](#the-core-trade-off)
+- [Why Routing Transparency Is Mandatory](#why-routing-transparency-is-mandatory)
+- [The Three Outcomes (Forcing Frame)](#the-three-outcomes-forcing-frame)
+- [What Makes A Good Routing Decision](#what-makes-a-good-routing-decision)
+- [Forcing-Function Trade-Offs](#forcing-function-trade-offs)
+- [Sequencing: What Runs When](#sequencing-what-runs-when)
+- [What Goes Wrong With Each Component](#what-goes-wrong-with-each-component)
+- [When Hybrid Is The Right Architecture](#when-hybrid-is-the-right-architecture)
+- [Operational Checklist](#operational-checklist)
+- [Citations (8 sources)](#citations-8-sources)
+
 This reference answers one decision: **should a research request be delegated to a specialist OR run directly by the orchestrator?** The answer is "either — depending on classification confidence," and the trustability property is **routing transparency**.
 
 ## The Core Trade-Off

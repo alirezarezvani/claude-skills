@@ -1,5 +1,11 @@
 # Profile Architecture — what each section is actually for
 
+## Contents
+
+- [Section by section](#section-by-section)
+- [The ordering rule](#the-ordering-rule)
+- [Sources](#sources)
+
 A LinkedIn profile is not a CV. A CV is read by someone who has already decided
 to consider you; a profile is read by someone deciding whether to. The sections
 are therefore ordered by a different logic, and most people fill them in as if

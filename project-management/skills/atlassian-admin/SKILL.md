@@ -229,6 +229,27 @@ description: "Use for Atlassian org administration: Jira or Confluence users and
 - Ensure Senior PM has visibility into org health (exports from admin.atlassian.com)
 - Enable Scrum Master with team provisioning (admin console)
 
+## Run the tool
+
+Export the permission grants as `{"schemes": [{"name": ..., "grants": [{"permission": ..., "group" | "user": ...}]}]}`
+and audit them (`assets/permission_scheme_template.json` documents the target design; it is not tool input):
+
+```bash
+cat > perms.json <<'JSON'
+{"schemes": [{"name": "Engineering", "grants": [
+  {"permission": "administer_project", "group": "jira-users"},
+  {"permission": "delete_issues", "user": "alex"},
+  {"permission": "browse_projects", "group": "dept-engineering"}]}]}
+JSON
+python3 scripts/permission_audit_tool.py perms.json
+python3 scripts/permission_audit_tool.py perms.json --format json
+```
+
+This returns Health 69/100 (Fair) with two HIGH findings: `administer_project` granted to
+`jira-users`, which holds every user (`sensitive_permission_to_broad_group`), and a direct
+user grant to `alex`. Any sensitive permission given to `anyone` is CRITICAL, and
+`browse_projects` for `anyone` is flagged as public issue access.
+
 ## More in this skill
 
 Load these only when the task needs them.

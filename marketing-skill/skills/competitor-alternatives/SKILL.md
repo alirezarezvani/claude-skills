@@ -70,6 +70,9 @@ Before creating competitor pages, understand:
 
 ## Page Formats
 
+### Testimonials and switcher stories
+Testimonials, switcher stories, customer counts and ratings come only from the user. If they gave none, keep the section as a clearly marked placeholder (`[switcher quote from a real customer]`) and say what to collect. Never write a quote or a name yourself.
+
 ### Format 1: [Competitor] Alternative (Singular)
 
 **Search intent**: User is actively looking to switch from a specific competitor
@@ -166,7 +169,7 @@ Include tier-by-tier comparison, what's included, hidden costs, and total cost c
 Be explicit about ideal customer for each option. Honest recommendations build trust.
 
 ### Migration Section
-Cover what transfers, what needs reconfiguration, support offered, and quotes from customers who switched.
+Cover what transfers, what needs reconfiguration, support offered, and quotes from customers who switched. Import tools, migration help and time estimates come from the user's product facts. If they gave none, describe generic export-and-recreate steps or leave a `[migration support we offer]` slot, and don't state the competitor's export or import features unless the user supplied them.
 
 **For detailed templates**: See [references/templates.md](references/templates.md)
 
@@ -290,6 +293,18 @@ Feed it the Competitor Intelligence File data (features + pricing per competitor
 All competitor page outputs should be factually accurate, legally safe (no false claims), and fair to competitors. Acknowledge genuine competitor strengths — pages that only disparage competitors lose credibility with evaluators. Reference `marketing-context` for ICP and positioning before writing any comparison copy. Quality bar: every claim must be verifiable from public sources or customer quotes.
 
 ---
+
+## Run the tool
+
+```bash
+python3 scripts/comparison_matrix_builder.py --input matrix.json            # win/tie/loss per competitor
+python3 scripts/comparison_matrix_builder.py --input matrix.json --markdown # table for the page
+python3 scripts/comparison_matrix_builder.py                                # demo matrix
+```
+
+The demo compares 13 features across two competitors for a 38% overall win rate
+("Competitive parity"). Build the page around the features you win, and say plainly
+where a competitor is the better fit.
 
 ## Related Skills
 

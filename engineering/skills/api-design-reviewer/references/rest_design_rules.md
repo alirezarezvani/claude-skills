@@ -1,5 +1,23 @@
 # REST API Design Rules Reference
 
+## Contents
+
+- [Core Principles](#core-principles)
+- [Resource Naming Conventions](#resource-naming-conventions)
+- [HTTP Methods Usage](#http-methods-usage)
+- [Status Codes](#status-codes)
+- [URL Design Patterns](#url-design-patterns)
+- [Response Format Standards](#response-format-standards)
+- [Field Naming Conventions](#field-naming-conventions)
+- [Content Negotiation](#content-negotiation)
+- [Caching Guidelines](#caching-guidelines)
+- [Security Headers](#security-headers)
+- [Rate Limiting](#rate-limiting)
+- [Hypermedia (HATEOAS)](#hypermedia-hateoas)
+- [Common Anti-Patterns to Avoid](#common-anti-patterns-to-avoid)
+- [Best Practices Summary](#best-practices-summary)
+- [Further Reading](#further-reading)
+
 ## Core Principles
 
 ### 1. Resources, Not Actions

@@ -1,5 +1,12 @@
 # People Strategy Reference
 
+## Contents
+
+- [Hiring Strategy by Growth Stage](#hiring-strategy-by-growth-stage)
+- [Retention Programs That Actually Work](#retention-programs-that-actually-work)
+- [Performance Management](#performance-management)
+- [Remote / Hybrid Strategy](#remote--hybrid-strategy)
+
 Hiring, retention, performance, and remote/hybrid frameworks for each growth stage.
 
 ---

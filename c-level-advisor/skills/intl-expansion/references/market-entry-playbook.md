@@ -1,5 +1,14 @@
 # Market Entry Playbook
 
+## Contents
+
+- [Phase 0: Validation (4-8 weeks)](#phase-0-validation-4-8-weeks)
+- [Phase 1: Planning (4-6 weeks)](#phase-1-planning-4-6-weeks)
+- [Phase 2: Entry (8-12 weeks)](#phase-2-entry-8-12-weeks)
+- [Phase 3: Scale (6-12 months)](#phase-3-scale-6-12-months)
+- [Market Type Playbooks](#market-type-playbooks)
+- [Measuring Success](#measuring-success)
+
 Step-by-step framework for entering a new international market.
 
 ## Phase 0: Validation (4-8 weeks)

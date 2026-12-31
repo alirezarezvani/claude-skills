@@ -1,5 +1,17 @@
 # Template Design Patterns
 
+## Contents
+
+- [Overview](#overview)
+- [Variable Placeholders](#variable-placeholders)
+- [Conditional Sections](#conditional-sections)
+- [Reusable Components](#reusable-components)
+- [Macro Integration](#macro-integration)
+- [Responsive Layouts](#responsive-layouts)
+- [Brand Consistency](#brand-consistency)
+- [Versioning Strategy](#versioning-strategy)
+- [Template Catalog Organization](#template-catalog-organization)
+
 ## Overview
 
 Well-designed Confluence and Jira templates accelerate team productivity by providing consistent starting points for common documents and workflows. This guide covers design patterns, variable handling, and best practices for creating reusable templates.

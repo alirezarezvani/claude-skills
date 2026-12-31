@@ -1,5 +1,19 @@
 # AI Cost Economics — The Decision: "When does self-hosted beat API, and at what hidden cost?"
 
+## Contents
+
+- [The Mental Model](#the-mental-model)
+- [2026 API Pricing (illustrative; verify quarterly)](#2026-api-pricing-illustrative-verify-quarterly)
+- [Self-Hosted Inference Economics](#self-hosted-inference-economics)
+- [Utilization Reality Check](#utilization-reality-check)
+- [Hidden Costs of Self-Hosted](#hidden-costs-of-self-hosted)
+- [Hidden Costs of API](#hidden-costs-of-api)
+- [Migration Cost: API → Self-Hosted](#migration-cost-api--self-hosted)
+- [Decision Heuristics](#decision-heuristics)
+- [Prompt Caching: The Underrated Lever](#prompt-caching-the-underrated-lever)
+- [Failure Modes](#failure-modes)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **at what monthly token volume does self-hosting beat API, and what hidden costs determine whether the migration is worth it?**
 
 Pair with `scripts/ai_cost_economics.py` for automation.
@@ -14,12 +28,12 @@ The crossover happens where API variable cost exceeds the self-hosted fixed floo
 
 ## 2026 API Pricing (illustrative; verify quarterly)
 
-Per million tokens, USD:
+Per million tokens, USD (Claude list prices checked 2026-12-27):
 
 | Tier | Example models | Input | Output |
 |---|---|---|---|
-| Frontier-premium | Claude Sonnet 5, frontier-mid tier | $3.00 | $15.00 |
-| Frontier-economy | Claude Haiku 4.5, small-model tier | $1.25 | $5.00 |
+| Frontier-premium | Claude Sonnet 5, frontier-mid tier | $2.00 | $10.00 |
+| Frontier-economy | Claude Haiku 4.5, small-model tier | $1.00 | $5.00 |
 | Open-hosted | Llama 3.1 70B / Qwen 2.5 72B via Together, Fireworks, OpenRouter | $0.50 | $1.50 |
 | Open-economy | 8B-13B-class hosted | $0.10 | $0.30 |
 
@@ -66,7 +80,7 @@ Per model size, minimum to serve at frontier-equivalent quality:
 
 70B-class on rented H100s at $5/hr × 2 GPUs at 70% utilization = $10/hr for 2 × 600 × 0.7 × 3600 tokens/hr = ~3M tokens/hr → **$3.30/M tokens.**
 
-Compare to API frontier-economy at $1.25/$5 input/output → blended ~$2.50/M tokens for typical 4:1 input:output ratio.
+Compare to API frontier-economy at $1/$5 input/output → blended ~$1.80/M tokens for typical 4:1 input:output ratio.
 
 **Bottom line:** self-hosted 70B-class is roughly equivalent to or slightly more expensive than frontier-economy API at the per-token level. The "savings" only appear when self-hosted is highly utilized AND the alternative is frontier-premium API.
 

@@ -1,5 +1,12 @@
 # Threat Hunt Playbooks
 
+## Contents
+
+- [Playbook 1: WMI-Based Lateral Movement](#playbook-1-wmi-based-lateral-movement)
+- [Playbook 2: Living-off-the-Land Binary (LOLBin) Execution](#playbook-2-living-off-the-land-binary-lolbin-execution)
+- [Playbook 3: C2 Beaconing Detection](#playbook-3-c2-beaconing-detection)
+- [Playbook 4: Pass-the-Hash Lateral Movement](#playbook-4-pass-the-hash-lateral-movement)
+
 > **Defensive documentation — not malware.** This file lists detection queries
 > and indicators-of-attack for blue-team threat hunting. It cites legitimate
 > Windows binaries (`certutil.exe`, `regsvr32.exe`, `mshta.exe`, `msiexec.exe`,

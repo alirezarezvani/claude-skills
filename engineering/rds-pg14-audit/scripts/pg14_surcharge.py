@@ -109,13 +109,13 @@ def audit(rows, region=None):
             report["older_majors"].append({"id": name, "version": version})
         if int(major) != 14:
             continue
+        # On RDS, a postgres row with a cluster id is a Multi-AZ DB cluster member (Aurora is aurora-postgresql).
+        cluster = row.get("DBClusterIdentifier")
+        if cluster and row.get("Engine") == "postgres":
+            cluster_rows.setdefault(cluster, set()).add(name)
         if row.get("EngineLifecycleSupport") == DISABLED:
             report["forced_upgrade"].append({"id": name, "version": version})
             continue
-
-        cluster = row.get("DBClusterIdentifier")
-        if cluster and row.get("Engine") == "postgres":
-            cluster_rows.setdefault(cluster, []).append(name)
 
         where = region_of(row, region)
         rates = RATES.get(where)

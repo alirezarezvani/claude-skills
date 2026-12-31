@@ -1,11 +1,11 @@
 # Deal Analysis — Sun Belt value-add multifamily syndication
 *Produced by the passive-deal-screener skill from the deal in `input.md`. Illustrative example; figures route to the `references/` files, not memory.*
 
-**Verdict: Pursue with conditions.** As underwritten, this is a financing story: the 16% / 2.0x rests on 50bps of exit-cap compression (5.5% in, 5.0% out) and on floating-rate bridge debt that has to be refinanced well before the 5-year exit. It is worth more diligence only if the GP can show the IRR at a flat 5.5% exit cap, the full debt and rate-cap terms, and a realized, net-to-LP restatement of the "30% IRR" track record. **Biggest swing factor: the exit cap.**
+**Verdict: Pursue with conditions.** This is a financing story (`EQUITY-06` + `GEN-08` + `GEN-07`). About three-quarters of the projected profit arrives at sale, priced at a 5.0% exit cap that sits 50bps below the 5.5% going-in cap, and the deal carries floating-rate bridge debt with no disclosed leverage, maturity or rate cap. It is worth more diligence only if the return survives a flat exit cap and the debt terms hold up.
 
 *Screening output only, not investment advice.*
 
-Confidence tags: 🟢 stated in the deal or taken from a reference · 🟡 inferred · 🔴 assumed or unverifiable.
+Confidence tags: 🟢 stated, or from a reference · 🟡 inferred · 🔴 assumed or unverifiable.
 
 ---
 
@@ -13,186 +13,232 @@ Confidence tags: 🟢 stated in the deal or taken from a reference · 🟡 infer
 
 | Field | Value |
 |---|---|
-| Asset class | Multifamily, value-add (280 units) 🟢 |
-| Deal type | Equity syndication (single asset) 🟢 |
-| Sponsor | **Not stated** |
-| Geography | "Sun Belt". **Metro and submarket not stated** |
-| Minimum investment | **Not stated** |
-| Hold | 5 years 🟢 (bottom of the 5–7 yr category norm, `01`) |
-| Raise | $50M equity 🟢 |
-| Purchase price / total capitalization / LTV | **Not stated** |
-| Debt | Bridge, floating rate 🟢. **Amount, LTV, spread, maturity, extensions, and rate cap not stated** |
-| Claimed return | 16% IRR / 2.0x equity multiple 🟢. **Gross vs net-to-LP not stated** |
-| Waterfall | 8% pref, 20% promote, American (deal-by-deal) 🟢. **Catch-up, cumulative/compounding, and clawback not stated** |
-| Cap rates | Going-in 5.5%, exit 5.0% 🟢 |
-| Fees | 2% acquisition, 1.5% annual asset management, 1% disposition 🟢. **Fee bases and all other fees not stated** |
-| Track record | "30% IRR across prior deals" (unverified; see §7) 🔴 |
+| Asset class | Multifamily, value-add 🟢 |
+| Deal type | Equity syndication (single asset, 280 units) 🟢 |
+| Sponsor | Not stated |
+| Geography | "Sun Belt". Metro and submarket not stated |
+| Minimum investment | Not stated |
+| Hold | 5 years 🟢, at the short end of the 5–7 yr category norm (`01`) |
+| Raise | $50M equity 🟢, about $178.6k of equity per unit 🟡 (arithmetic). Purchase price, total capitalization and leverage are not stated |
+| Claimed return | 16% IRR / 2.0x equity multiple 🟢. **Not stated whether this is gross (deal level) or net to LP** |
+| Business plan | Interior renovations plus rent increases 🟢. Renovation budget and assumed rent premium not stated |
+| Waterfall | 8% pref, 20% promote, American (deal-by-deal) 🟢. Catch-up, clawback, and whether the pref is cumulative or compounding are not stated |
+| Cap rates | 5.5% going-in, 5.0% exit 🟢 |
+| Debt | Bridge, floating rate 🟢. LTV/LTC, spread, maturity, extensions and rate cap are not stated |
+| Fees | 2% acquisition, 1.5% annual asset management, 1% disposition 🟢. The basis for each (equity vs. price) is not stated |
+| Sponsor track record | "30% IRR across prior deals" 🔴 (unverified, basis not stated) |
+| Distribution schedule | Not stated |
+| GP co-invest | Not stated |
+
+---
 
 ## 2. Return Stress-Test
 
-**Gross or net.** The 16% is not labeled. Retail syndication pitch decks often quote a projected LP figure, but the skill does not compare gross to gross, so both readings are run below. The GP must state which one it is (§8).
+**Swing assumptions, in order of impact:** (1) **exit cap rate**, (2) **floating-rate path plus rate cap and maturity**, meaning whether the bridge loan can be held or refinanced to a year-5 sale, and (3) **whether the renovation rent premium is achieved** in an unnamed Sun Belt submarket.
 
-**Fee-drag estimate (`fee_drag_calculator.py`)**, 5-yr hold, 8% pref, 20% promote, disclosed fees, undisclosed fees passed as 0:
+**Gross vs. net is the first unknown.** The 16% IRR has no stated basis. Comparing it to anything requires a net-to-LP figure (contract rule 2):
 
-| Reading of the 16% | Catch-up | Est. net-to-LP IRR | Total drag |
-|---|---|---|---|
-| Gross deal IRR | 0% (none) | 12.3% | 369 bps/yr |
-| Gross deal IRR | 100% | 11.4% | 464 bps/yr |
-| Gross deal IRR, fees on a price basis 🔴 (acq ≈6%, disp ≈4% of equity) | 100% | 10.0% | 604 bps/yr |
-| Already net-to-LP | — | 16.0% | — |
+- **If 16% is already net to LP:** it sits inside the value-add *target* band (14–18%) and above the *realized* band (12–15% blended) in `01` 🟢. The realized median in the Preqin dispersion data is 12.4% net, with a 12.2-point interquartile range 🟢 (`05`). 16% is a top-quartile-shaped claim, and top quartile is a narrow door.
+- **If 16% is gross:** `fee_drag_calculator.py` gives **≈11.4% net to LP**, assuming a 100% catch-up. It gives ≈12.3% with no catch-up. See §4.
 
-**Scenarios (net-to-LP, compared with VNQ 4.92% 10yr trailing plus a ~300–400bps hurdle for a 5-yr lock-up, from `05`):**
+**Scenarios (5-yr lock-up, VNQ comparator, `benchmark_comparator.py`):**
 
-| Case | Swing assumptions | Est. net-to-LP | vs VNQ | Clears hurdle? |
+| Case | What has to happen | Net to LP | vs. VNQ (4.92% 10yr) | Illiquidity hurdle (5 yr: ~300–400bps) |
 |---|---|---|---|---|
-| **Bull** (the 16% is already net) | Pro forma rent growth hits; 5.0% exit cap; bridge refinances on assumed terms | 16.0% 🟡 | +1,108 bps | Clears comfortably |
-| **Base** (the 16% is gross) | Same pro forma, with the fee stack and promote applied | ≈11.4% 🟡 | +644 bps | Clears comfortably |
-| **Bear** (exit at the going-in cap) | Exit cap flat at 5.5%; gross falls to ≈10.7% (illustrative 🔴, see §3) | ≈6.8% 🔴 | +158 bps | **Thin / fails** |
+| **Bull** | Rent premiums beat plan, the 5.0% exit cap is achieved, and floating rates fall | Above sponsor case; not quantifiable from disclosure | — | The pro forma has already spent the main bull lever (cap compression). Remaining upside depends on operations and rates |
+| **Base (sponsor)**, read as net | Pro forma delivered exactly | 16.0% 🟢 | +1,108bps | **Clears comfortably** |
+| **Base (sponsor)**, read as gross | Pro forma delivered; fees and promote come out | ≈11.4% 🟡 (≈12.3% with no catch-up) | +644bps (+739) | **Clears comfortably**, and ≈618bps over the 10yr Treasury (5.18%) |
+| **Bear (illustrative)** | Exit at or above the 5.5% going-in cap, rates stay elevated, extension costs bite. Property-level gross IRR assumed to fall to ~10% 🔴 | ≈6.2% 🔴 | +126bps | **THIN / FAILS.** Only ≈100bps over the 10yr Treasury |
+| **Deep bear (illustrative)** | Same, with gross falling to ~7% 🔴 | ≈4.9% 🔴 | −6bps | **FAILS.** Trails the liquid REIT index and the risk-free 10yr |
 
-The three swing assumptions are: (1) the **exit cap**, (2) **rent growth** from the renovation premium, and (3) the **refinance** out of bridge debt.
+The bear-case gross inputs are 🔴 illustrations. The deal does not disclose leverage, so the real IRR at a flat exit cap cannot be computed here. That figure is the single most important number to get from the GP (`Q-DS-01`, `Q-EXIT-01`). The asset-level arithmetic that *is* computable from the stated caps, holding NOI constant 🟡:
 
-Two findings from `05`:
-- The **10yr Treasury is 5.18%** (2026-09-24). The bear case is only about 160bps above a risk-free bond. That does not pay for a 5-year illiquid, single-asset, levered position.
-- **Beats its own pro forma but trails the comparator plus the premium.** A deal that simply holds cap rates flat and hits its rent plan could still leave the lock-up uncompensated. Dispersion widens the gap further: the median value-add deal realizes 12–15% net (`01`), not the 14–18% marketing range.
+- Exit at **5.5%** (flat to going-in): sale value **≈9.1% lower** than at the underwritten 5.0%.
+- Exit at **6.0%**: sale value **≈16.7% lower**.
+- Leverage multiplies those losses in equity terms. With bridge debt typically making up most of the capital stack, a single-digit fall in property value becomes a multiple of that hit to LP equity. The exact factor depends on the undisclosed LTV.
+
+**Two reference-grounded reads on the exit cap:**
+- The underwritten **5.0% exit cap is below today's 10yr Treasury (5.18%)** 🟢 (`05` / FRED snapshot). The pro forma assumes a year-5 buyer will accept an unlevered yield below the current risk-free rate.
+- At this snapshot the 10yr Treasury out-yields VNQ's trailing 10yr return (5.18% vs. 4.92%) 🟢. For this deal the Treasury, not the REIT index, is the tighter floor.
+
+**Benchmark conclusion.** On the sponsor's numbers (net or gross) the deal clears the VNQ hurdle plus a 5-yr illiquidity premium by a wide margin. The clearance depends on the exit cap. In the illustrative flat-cap bear case the LP is barely paid above a liquid Treasury for a 5-year lock-up. Clearing the hurdle is necessary, not sufficient.
+
+---
 
 ## 3. Where LP Returns Come From
 
-**Exit share 🟡.** 2.0x over 5 years at a 16% IRR implies about 5.4% a year in interim distributions and about a 1.73x terminal distribution, assuming level distributions. A value-add ramp would back-load it further. On those numbers, **about 73% of the LP's profit arrives at exit**. That is above the 60% line, so rule 3 applies (`GEN-08`). The in-place yield is consistent with the 5–8% stabilized cash-on-cash norm (`01`). It is not what drives the IRR.
+**Flag: the return is >60% exit-driven and partly leverage- and cap-compression-driven (contract rules 3–4).**
 
-**Cap compression 🟢.** Exiting at 5.0% instead of 5.5% on the same NOI lifts sale value by 10%. Every other assumption held constant, that is the difference between these two paths:
-- With the compression: the pro forma.
-- Without it (illustrative 🔴, assuming about 70% leverage and about 30% NOI growth over the hold): sale value roughly 9% lower → about 0.4x of the 1.0x profit disappears → about a 1.6x / 10.7% gross outcome → about 6.8% net.
+- **Exit dependence 🟡.** A 2.0x multiple paid entirely at exit, with *zero* interim cash, produces a **14.9% IRR** over 5 years (arithmetic). **14.9 of the 16 headline points need no operating cash flow at all.** If distributions are level, a 16% / 2.0x / 5-yr profile implies about 5.3% average annual cash yield and a ≈1.73x terminal payment. That puts **≈27% of profit in interim cash flow and ≈73% at exit**, above the 60% line in `GEN-08`. The distribution schedule is undisclosed (`GEN-11`), so the split is inferred. Any value-add ramp, with lower early distributions, keeps the exit share high.
+- **Cap compression 🟡.** Moving from a 5.5% to a 5.0% cap lifts sale value by 10% with no NOI change. Unlevered, that is ≈1.9%/yr of return over 5 years that comes from the market's pricing rather than from operations. Leverage amplifies it.
+- **Unlevered overlay 🟢/🟡.** Institutional private RE (NCREIF NPI) returned **5.00%** over the trailing four quarters, almost all income (Q2 2026: 1.17% income, 0.12% appreciation). Residential returned 5.3% in 2025 (`05`). The deal's 5.5% going-in cap is its in-place unlevered yield, which is consistent with that baseline. If 16% is the LP figure, **roughly 10.5–11 points must come from leverage, renovation-driven NOI growth and cap compression together**. The operating piece, the renovation premium, is the only part of that stack the sponsor controls, and it is undisclosed.
+- **Leverage may cost more than the asset yields at entry 🟡.** The 3-month T-bill alone is 4.24% (`05`). Any bridge spread above ≈126bps puts the all-in floating rate above the 5.5% going-in cap. That is negative leverage at entry: debt reduces cash yield until renovations lift NOI. It also explains why the return has to come from the exit.
 
-The leverage and NOI inputs are assumed, so the magnitude is not a basis for a decision. The direction is not in doubt: the cap-rate assumption carries a large part of the headline.
+**Read:** the business plan is operational (renovate and raise rents), but the *headline return* is a sale-price bet levered on floating debt. Cited: `GEN-08`, `EQUITY-06`, `GEN-07`, `GEN-11`.
 
-**Leverage 🟢/🟡.** The NCREIF NPI unlevered, in-place baseline is 5.00% (residential 5.3% in 2025), almost all of it income (`05`). A 16% levered IRR leaves about 11 points coming from leverage and assumed appreciation, not operations. The leverage is short-term floating bridge debt.
-
-**Read.** This is an exit- and leverage-driven return: `GEN-07` + `GEN-08` + `EQUITY-06`, the financing-story cluster. The renovation thesis (an asset story) is real but is not what produces the 16%.
+---
 
 ## 4. Fee Stack Summary
 
-| Fee | Stated | `02` norm | Read |
+| Fee | Stated | `02` norm (equity syndication) | Read |
 |---|---|---|---|
-| Acquisition | 2%, basis not stated | 1–2% of equity, or 0.5–1.5% of purchase price. Aggressive above 2% of price | Top of the range on equity. **At the aggressive threshold if charged on purchase price** (≈3x equity → ≈6% of equity 🔴) |
-| Asset management | 1.5% annual, basis not stated | 1–2% of equity raised | In range. Confirm equity raised vs invested capital vs revenue |
-| Disposition | 1% (of sale price, per `02` norm) | 0.5–1% of sale price | Top of the range. On a levered sale price it is ≈3–4% of equity 🔴. Check for stacking with the broker commission |
-| Promote | 20% over 8% pref | 15–30% over 6–10% | In range. Catch-up not stated |
-| Loan placement / refinance | **Not stated** | 0.5–1.5% of loan per event | **Likely present.** The bridge plan implies at least one refinance event |
-| Construction management | **Not stated** | 3–5% of hard costs | Common on interior-renovation value-add. Absence is a question, not a pass |
-| Admin / IR / K-1 | **Not stated** | 0.1–0.5% of equity or $1–3k per LP | Passed as 0. Real drag is likely higher |
-| Property management | **Not stated** | — | Affiliate check (`GEN-06`) |
+| Acquisition | 2% 🟢 | 1–2% of equity, or 0.5–1.5% of price; aggressive >2.5% of equity or >2% of price | Top of the range on equity. **At the aggressive line if charged on purchase price.** Basis not stated |
+| Asset management | 1.5% annual 🟢 | 1–2% of equity, annual; aggressive >2.5% | In range. Basis (equity raised vs. invested) not stated |
+| Disposition | 1% 🟢 | 0.5–1% of sale price; aggressive >1.5% | Top of the range. Check it does not stack with brokerage |
+| Promote | 20% over 8% pref 🟢 | 15–30% over 6–10% pref | In range. Not "high" under `02` |
+| Catch-up | Not stated | 50 / 80 / 100% common | Undisclosed lever |
+| Loan placement | Not stated | 0.5–1.5% of loan per event | Bridge debt usually carries one. **Absent ≠ not charged** |
+| Refinance | Not stated | 0.5–1% of new loan | Relevant if bridge is refinanced before sale |
+| Construction management | Not stated | 3–5% of hard costs | Common on renovation plans. Absent from disclosure |
+| Admin / IR | Not stated | 0.1–0.5% of equity, or $1–3k/LP | Absent from disclosure |
 
-**Gross-to-net drag: ≈370–460 bps/yr** on the disclosed fees (0% vs 100% catch-up). It rises to **≈600 bps/yr** if the acquisition and disposition fees are charged on price. That is **before** the undisclosed loan-placement, refinance, construction-management, and admin fees, which were passed as 0 and are §6 gaps. The drag cannot be computed completely from this disclosure, and that is itself a finding.
+**Gross-to-net drag: ≈464 bps/yr** (`fee_drag_calculator.py`: 16% gross → 11.36% net, 5-yr hold). Of that, 150bps is recurring fees, 60bps is one-time fees and 254bps is promote.
+- **ASSUMED input:** catch-up at 100% (the script default). With no catch-up the drag is ≈369bps (net ≈12.3%). The undisclosed catch-up alone moves the LP's net by ≈95bps/yr. That is a §6 gap.
+- Undisclosed fees (loan placement, refinance, construction management, admin) were passed as **0**. **The 464bps is a floor, not an estimate.** Each missing line adds drag.
+- The script models one-time fees on an equity basis. A 1% fee on *sale price* is several times larger in equity terms on a levered asset, and so is a 2% acquisition fee charged on *purchase price*. The 60bps one-time line likely **understates** 🟡.
+- In dollars, on the equity basis 🟡: acquisition ≈$1.0M at close, plus asset management ≈$750k/yr (≈$3.75M over 5 years). That is ≈$4.75M paid to the GP regardless of LP outcome, before disposition and promote.
+- Promote at a weak outcome: with a **simple** pref, the script shows the GP still earning some promote at a 7% gross IRR, which is below the 8% pref rate. Whether the pref is cumulative and compounding is a real-money term, not boilerplate (`EQUITY-05`, `Q-FEE-04`).
+
+---
 
 ## 5. Red Flags
 
 **RED**
-- **`EQUITY-06` Exit cap below going-in (5.0% vs 5.5%)** 🟢. The headline IRR assumes 50bps of unproven cap compression. LP exposure: a flat exit cap alone moves net IRR from the pro forma toward the ~7% range (illustrative 🔴, §3).
-- **`GEN-07` Financing story** 🟢/🟡. Leverage plus cap compression, not operations, carries the return. About 11 of the 16 points sit above the 5.00% unlevered NPI baseline. LP exposure: the return depends on the rate path and on credit availability.
-- **`GEN-08` Exit-dependent IRR (≈73% of profit at exit)** 🟡. The IRR is a bet on the future sale. The GP must decompose it (Q-DS-01).
-- *Cluster:* `GEN-07` + `GEN-08` + `EQUITY-06` all fire, so the deal is a **financing story**.
-- **`GEN-09` Debt maturity inside the hold** 🟡. Bridge loans run 6–18 months per `01`, far shorter than the 5-year plan. LP exposure: a forced refinance or sale into whatever market exists at maturity.
-- **`GEN-05` / `GEN-14` Unverified track record** 🔴. "30% IRR across prior deals" does not say whether it is project-level, GP-level, or net-to-LP, or realized or marked. A 30% figure is about double the 12–15% realized value-add norm (`01`). Treated as **no track record** until restated.
+- **`EQUITY-06` (exit cap below going-in) 🟢.** The 5.0% exit sits 50bps under the 5.5% entry and below today's 5.18% 10yr Treasury. Unproven cap compression is built into the headline IRR. LP exposure: ≈9.1% of sale value disappears at a flat cap, magnified by leverage in equity terms. → `Q-EXIT-01`, `Q-DS-01`
+- **`GEN-08` (exit-dependent IRR) 🟡.** ≈73% of profit lands at exit, and 14.9 of 16 IRR points come from the 2.0x at sale alone. The return is a sale-price bet, not income. → `Q-DS-01`
+- **`GEN-07` (financing story) 🟡.** The ≈5% unlevered NPI baseline vs. a 16% headline puts ≈11 points on leverage plus appreciation, layered on floating bridge debt that may be negative leverage at entry. The return breaks if rates stay high or the exit market reprices. → `Q-DS-02`
 
-**YELLOW–RED**
-- **`EQUITY-07` Refi-dependent plan** 🟡. Bridge-to-permanent is the implied capital path. LP exposure: the 2022–24 frozen-refi pattern, which can mean suspended distributions or a capital call.
-- **`GEN-10` Rate-cap expiry risk: not confirmed.** Floating debt is stated but the cap is not. This is a must-ask, not a fired flag. If the cap expires before maturity or before the refinance, debt service spikes and erases the ~5% cash yield.
-- **`GEN-15` Missing financials** 🟢. No rent roll, T-12, or debt terms.
-- **`GEN-16` Partial fee and waterfall disclosure** 🟢. Headline fees only. Catch-up, clawback, and the loan, construction-management, and admin fees are missing.
-- **`GEN-06` Affiliate fees: unknown.** Property management and construction management on a 280-unit renovation are common affiliate lines. Probe; not fired.
+**Cluster:** `GEN-07` + `GEN-08` + `EQUITY-06` is the financing-story cluster named in `03`. The debt-side failure chain (`GEN-10` → `GEN-09` → `EQUITY-07`: cap expires, refi frozen, forced sale) cannot yet be tested, because no debt terms are disclosed. That chain is the 2022–24 pattern behind multifamily-syndication capital calls.
+
+**YELLOW–RED (treat as RED until answered)**
+- **`GEN-15` (missing financials) 🟢.** No rent roll, T-12 or debt terms were provided. The renovation-premium assumption cannot be checked against in-place rents. → `Q-RISK-03`
 
 **YELLOW**
-- **`GEN-11` No distribution schedule** 🟢. An IRR with no J-curve disclosure.
-- **`GEN-13` No sensitivity or downside case** 🟢. A single-point pro forma.
-- **`GEN-17` Category-essential disclosures absent** 🟢. No exit-cap sensitivity and no record of prior multifamily *exits* (`01`).
-- **`GEN-18` Rent-growth assumption** 🟡. The plan is "raise rents", but no submarket supply or absorption data is given. Probe.
-- **`EQUITY-01` / `EQUITY-02` Deal-by-deal waterfall, clawback not stated.** A 20% promote is mid-range and this is a single asset, so the cross-deal leakage risk is limited. Stays YELLOW unless the promote tiers escalate or a clawback is expressly absent.
-- **`EQUITY-03` / `EQUITY-05` Catch-up rate and cumulative status not stated.** The 100% catch-up case costs about 95 bps/yr more than no catch-up (§4).
+- **`GEN-11` (no distribution schedule) 🟢.** An IRR is quoted with no timing, and §3 infers a back-loaded profile. → `Q-DIST-01`
+- **`GEN-13` (no sensitivity or downside case) 🟢.** A single-point 16% / 2.0x, with no exit-cap or rent sensitivity in what was shared. → `Q-DS-03`
+- **`GEN-17` (essential category disclosure absent) 🟢.** Exit-cap sensitivity, refi assumptions and prior multifamily *exits* are all essential for this class per `01`, and all are absent. → `Q-DS-03`, `Q-EXIT-02`, `Q-GP-02`
 
-Not fired: `GEN-01` (co-invest not stated → must-ask), `GEN-02` (background check), `GEN-12` (no T-3/T-6 was offered either; covered by `GEN-15`).
+**Probed, not fired.** These rest on undisclosed facts, so they are must-ask items, not flags:
+- **`GEN-10` (rate cap expiry).** Floating bridge debt with no disclosed cap, strike or expiry. → `Q-RISK-02`
+- **`GEN-09` / `EQUITY-07` (maturity inside hold / refi dependence).** The hold is stated (5 yr) but the loan maturity is not. A typical bridge term is not this loan's maturity. → `Q-RISK-01`, `Q-EXIT-02`
+- **`EQUITY-01` / `EQUITY-02` (American waterfall / no clawback).** A 20% promote is within the `02` norm (not "high"), and with a single asset the cross-deal risk is limited. A clawback still matters if promote is paid on interim cash flow or a refi before final sale, and clawback terms are not stated. → `Q-FEE-03`
+- **`EQUITY-03` (100% catch-up).** Catch-up is not stated. It moves LP net by ≈95bps/yr (§4). → `Q-FEE-03`
+- **`EQUITY-05` (non-cumulative or simple pref).** Not stated. `EQUITY-04` does not fire, because an 8% pref meets the norm. → `Q-FEE-04`
+- **`GEN-05` / `GEN-14` (GP-level or unrealized track record).** The "30% IRR" has no stated basis. Not fired on the facts, but under rule 5 it carries no evidentiary weight until restated as realized, net to LP (§7). → `Q-GP-02`
+- **`GEN-01` (zero co-invest).** Not stated. → `Q-GP-01`
+- **`GEN-02` (regulatory or litigation history).** Sponsor not named. → `Q-GP-03`
+- **`GEN-06` (affiliate fee stacking).** Property management and construction management providers are not disclosed. → `Q-FEE-02`
+- **`GEN-16` (no fee or waterfall disclosure).** Not fired, because headline fees and the waterfall type are disclosed. Fee bases, catch-up and missing fee lines remain open. → `Q-FEE-01`
+- **`GEN-12` (T-3/T-6 only).** No financials shared yet. → `Q-RISK-03`
+- **`GEN-18` (rent growth in a slowing or oversupplied submarket).** The rent-raise plan has no named submarket or supply data. → `Q-MKT-01`
+
+---
 
 ## 6. Missing Disclosures
 
-Measured against `01` (multifamily value-add essentials) and `02` (equity fee inventory):
-- Rent roll and **T-12 actuals** (`GEN-15`)
-- **Exit-cap sensitivity** and the IRR at a flat or higher exit cap (`GEN-13`, `GEN-17`)
-- **Full debt terms:** loan amount/LTV, index and spread, maturity, extension tests, **rate cap strike, term and expiry**, and prepayment (`GEN-09`, `GEN-10`)
-- **Refinance assumptions:** rate, proceeds, DSCR, timing (`EQUITY-07`)
-- **GP track record on prior multifamily exits**: realized and net-to-LP (`GEN-05`, `GEN-14`)
-- Whether the 16% IRR is gross or net-to-LP
-- Distribution schedule and J-curve (`GEN-11`)
-- Waterfall detail: catch-up, cumulative or compounding pref, clawback, promote tiers (`GEN-16`)
-- Fee bases (equity vs price) and the missing fee lines: loan placement, refinance, construction management, admin/IR, property management (`GEN-16`, `GEN-06`)
-- Sponsor identity, submarket, purchase price, capex budget per unit, minimum investment, GP co-invest (`GEN-01`)
-- Renovation capex budget and funding source. This is flagged only for whether it is funded or needs a capital call; scope and bids are the operator's diligence.
+**Essential for multifamily value-add (`01`), absent:**
+- Rent roll and **T-12 actuals**
+- **Pro forma exit cap with sensitivity**
+- **Debt structure and maturity:** LTV/LTC, index and spread, term, extension options and their tests, **rate cap strike, term and replacement cost**
+- **Refi assumptions**, if any refinance precedes the sale
+- **GP track record on prior multifamily exits**, realized and net to LP
 
-These gaps are material but **do not make the deal un-underwritable**. The core return story (IRR, multiple, caps, waterfall, fees) is disclosed, so this is a merits verdict with conditions, not "Pass as presented".
+**Fee and waterfall terms (`02`), absent:**
+- Basis of the acquisition fee (equity vs. purchase price) and the asset management fee (equity raised vs. invested)
+- **GP catch-up rate.** Run as ASSUMED 100% in §4; worth ≈95bps/yr to the LP
+- **Clawback**, and whether interim or refi distributions can pay promote
+- **Pref terms:** cumulative or non-cumulative, simple or compounding
+- Split tiers above the 80/20, if any
+- Loan placement, refinance, construction management and admin/IR fees. Passed as 0 in §4, so the drag figure is a floor
+- Affiliated service providers and their rates
+
+**Deal facts, absent:**
+- Sponsor identity, metro and submarket, minimum investment
+- Purchase price and price per unit, total capitalization
+- Renovation budget and assumed rent premium, as return inputs
+- Whether the 16% / 2.0x is **gross or net to LP**
+- Projected distribution schedule; capital-call provisions
+- GP co-investment amount and terms
+- LP liquidity provisions before year 5
+
+---
 
 ## 7. GP Alignment
 
-- **Co-invest:** not stated. Cash amount and pari-passu terms are unknown (`GEN-01` → Q-GP-01). 🔴
-- **Track record:** "30% IRR across prior deals" is **unverified**. It does not say whether the figure is project-level, GP-level, or net-to-LP, or whether the deals are realized or marked. A 30% net-to-LP realized record in value-add multifamily would sit roughly twice the category's realized norm, so the burden of proof is on the GP. Until it is restated as **realized, net-to-LP**, treat it as no track record (`GEN-05`, `GEN-14`). 🔴
-- **Waterfall alignment:** an 8% pref and 20% promote are market-standard 🟢. Deal-by-deal on a single asset is a modest concern. Catch-up and clawback are unknown.
-- **Fee alignment:** about 60 bps/yr of one-time fees (acquisition plus disposition, higher if charged on price) plus 150 bps/yr of asset management are **paid whether or not the LP earns the pref**. The GP earns about 2.1%/yr regardless of outcome before any promote. The acquisition fee in particular rewards closing, not performance.
-- **Affiliates:** unknown (`GEN-06`).
+- **Co-invest:** not stated. Whether there is cash at risk, on pari-passu terms, is unknown 🔴. → `Q-GP-01`
+- **Track record: unverified 🔴.** "30% IRR across prior deals" does not say whether the figure is project-level, GP-level or net to LP. It does not say whether it is realized or marked, or which deals are included. For comparison, `01` puts realized value-add multifamily at 12–15% net, and the Preqin data shows a 12.4% median with a ~12-point interquartile spread 🟢. A 30% claim is roughly double the realized norm. That is consistent with project-level IRR, unrealized marks or selective presentation 🟡. **For screening purposes this is no track record** until it is restated as realized, net to LP, deal by deal, losers included (`GEN-05`, `GEN-14`).
+- **Waterfall alignment:** an 8% pref and 20% promote sit within the `02` norm 🟢. American structure on a single asset is standard. The open alignment terms are the catch-up, clawback on interim promote, and pref compounding.
+- **Fee-income alignment 🟡:** ≈$4.75M in acquisition and asset-management fees (equity basis) is earned regardless of outcome, and the acquisition fee is paid at close. Combined with an exit-dependent return, the GP is paid early and with certainty, while the LP is paid late and only if the exit lands.
+- **Affiliate fees:** unknown. → `Q-FEE-02`
+
+---
 
 ## 8. Questions for the GP
 
 **Must-ask**
 
-| # | Question (ID) | Flag | Bad-answer signal |
+| ID | Question | Bad-answer signal (the dodge) | Flag |
 |---|---|---|---|
-| 1 | **Q-EXIT-01** "Why is the exit cap below the going-in cap, and what's the IRR at an exit cap equal to or above going-in?" | `EQUITY-06` | "Cap rates will compress". The IRR breaks at a flat exit cap. No sensitivity offered. |
-| 2 | **Q-DS-01** "What share of projected LP IRR comes from in-place cash flow versus the exit, and what's the IRR at a flat exit cap?" | `GEN-08` | Can't or won't decompose the IRR. "Real estate always appreciates". Falls below the pref at a flat cap. |
-| 3 | **Q-DS-02** "Strip out leverage and cap-rate compression — what is the unlevered, in-place return?" | `GEN-07` | Levered IRR is the only figure. "Leverage is just how the deal works." |
-| 4 | **Q-RISK-01** "When does the debt mature relative to the projected hold, and what's the refinance or extension plan?" | `GEN-09` | Maturity inside the hold. "We'll refinance" with no terms. |
-| 5 | **Q-RISK-02** "When does the rate cap expire relative to debt maturity, and what's the cost to extend it at current pricing?" | `GEN-10` | Cap expires before maturity. Extension cost not modeled. "Rates should be lower by then." |
-| 6 | **Q-EXIT-02** "Does the business plan depend on a refinance, and what happens to distributions if the refi isn't available on the assumed terms?" | `EQUITY-07` | Capital return requires a refi at lower rates. No fallback. "The refi market will reopen." |
-| 7 | **Q-GP-02** "Can you restate your track record as net-to-LP IRR on fully-realized, exited deals only?" | `GEN-05`, `GEN-14` | Only project-level or GP-level IRR. "Most deals are still performing". Can't separate realized from unrealized. |
-| 8 | **Q-DS-03** "What is the return under a bear case — flat rents, higher exit cap, no refinance?" | `GEN-13` | No downside case. "We underwrite conservatively" with nothing to show. |
-| 9 | **Q-RISK-03** "Can you provide trailing-twelve-month actuals, the rent roll, and complete debt terms?" | `GEN-15` | T-3/T-6 only. "Confidential until you commit." |
-| 10 | **Q-FEE-01** "Can you provide the complete fee schedule and the full distribution waterfall?" Also ask: is the 16% gross or net-to-LP, and what are the fee bases? | `GEN-16` | "Standard market fees". "The PPM has it" without producing it. |
-| 11 | **Q-FEE-03** "Is the waterfall deal-by-deal or whole-of-fund, and is there a clawback?" | `EQUITY-01`, `EQUITY-02` | Can't explain the catch-up. "You get paid when we get paid." |
-| 12 | **Q-FEE-04** "What preferred return do LPs receive before the GP earns promote, and is it cumulative and compounding?" | `EQUITY-05` (and `EQUITY-03` catch-up) | Non-cumulative pref. A 100% catch-up that is not disclosed until asked. |
-| 13 | **Q-FEE-02** "Which service providers are GP-affiliated, what do they charge, and are those rates third-party-benchmarked?" | `GEN-06` | "All arm's-length" without naming providers. |
-| 14 | **Q-GP-01** "How much of your own capital is in this deal, on the same terms as LPs?" | `GEN-01` | "Our sweat equity is our investment". Co-invest is a fee waiver. |
-| 15 | **Q-GP-03** "Have you or your principals faced any regulatory action, enforcement, or investor litigation?" | `GEN-02` | "Nothing material"; a search surfaces something undisclosed. |
-| 16 | **Q-MKT-01** "What submarket supply pipeline and absorption data support the rent-growth assumption?" | `GEN-18` | Sun Belt metro optimism standing in for submarket data. No supply pipeline acknowledged. |
-| 17 | **Q-DIST-01** "What is the projected distribution schedule, and at what milestones does LP capital start returning?" | `GEN-11` | "We'll distribute when the deal supports it". No milestones. |
-| 18 | **Q-LIQ-01** "What are my options if I need to exit before the hold period ends?" | — | "A secondary market may develop". |
+| `Q-DS-01` | What share of projected LP IRR comes from in-place cash flow vs. the exit, and what's the IRR at a flat exit cap? | Won't decompose the IRR; "real estate always appreciates"; the IRR falls below the 8% pref at a 5.5% exit | `GEN-08`, `EQUITY-06` |
+| `Q-EXIT-01` | Why is the exit cap below the going-in cap, and what's the IRR at an exit cap equal to or above going-in? | "Cap rates will compress" with no thesis; no sensitivity offered | `EQUITY-06` |
+| `Q-DS-02` | Strip out leverage and cap-rate compression: what is the unlevered, in-place return? | Treats the levered IRR as the only figure; "leverage is just how the deal works" | `GEN-07` |
+| `Q-DS-03` | What is the return under a bear case: flat rents, higher exit cap, no refinance? | Single-point pro forma; "we underwrite conservatively" with nothing to show; a bear case that is still a gain | `GEN-13`, `GEN-17` |
+| `Q-RISK-02` | When does the rate cap expire relative to debt maturity, and what's the cost to extend it at current pricing? | Cap expires before maturity; extension cost not modeled; "rates should be lower by then" | `GEN-10` |
+| `Q-RISK-01` | When does the debt mature relative to the 5-yr hold, and what's the refinance or extension plan? | Maturity falls inside the hold; "we'll refinance" with no terms; no plan if the refi market shuts | `GEN-09` |
+| `Q-EXIT-02` | Does the business plan depend on a refinance, and what happens to distributions if the refi isn't available on the assumed terms? | Capital return requires a refi at lower rates; "the refi market will reopen" | `EQUITY-07` |
+| `Q-RISK-03` | Can you provide T-12 actuals, the rent roll, and complete debt terms? | T-3/T-6 only; rent roll withheld; "confidential until you commit" | `GEN-12`, `GEN-15` |
+| `Q-GP-02` | Can you restate the "30% IRR" as net-to-LP IRR on fully realized, exited deals only? | Offers only project-level or GP-level IRR; "most deals are still performing"; can't separate realized from marked | `GEN-05`, `GEN-14` |
+| `Q-GP-01` | How much of your own capital is in this deal, on the same terms as LPs? | "Sweat equity is our investment"; co-invest is a fee waiver, not cash; a token amount on better terms | `GEN-01` |
+| `Q-GP-03` | Have you or your principals faced any regulatory action, enforcement, or investor litigation? | "Nothing material"; blames the LP or regulator; a search surfaces something undisclosed | `GEN-02` |
+| `Q-FEE-03` | Is the waterfall deal-by-deal or whole-of-fund, is there a clawback, and what is the catch-up? | Can't explain the catch-up; "you get paid when we get paid"; promote on interim or refi cash with no clawback | `EQUITY-01`, `EQUITY-02`, `EQUITY-03` |
+| `Q-FEE-04` | Is the 8% pref cumulative, and does unpaid pref carry forward and compound? | Non-cumulative; simple-only; vague on carry-forward | `EQUITY-04`, `EQUITY-05` |
+| `Q-FEE-01` | Can you provide the complete fee schedule, including each fee's basis, loan placement, refinance, construction management and admin, and the full waterfall? | "Standard market fees"; partial list; "the PPM has it" without producing it | `GEN-16` |
+| `Q-FEE-02` | Which service providers are GP-affiliated, what do they charge, and are those rates third-party-benchmarked? | "All arm's-length" without naming providers; no benchmark | `GEN-06` |
+| `Q-MKT-01` | What submarket supply pipeline and absorption data support the rent-increase assumption? | Metro or "Sun Belt" optimism standing in for submarket data; no supply pipeline acknowledged | `GEN-18` |
+| `Q-DIST-01` | What is the projected distribution schedule, and at what milestones does LP capital start returning? | "We'll distribute when the deal supports it"; no milestones | `GEN-11` |
+| `Q-LIQ-01` | What are my options if I need to exit before year 5? | "A secondary market may develop"; "we'll try to accommodate" | — |
 
 **Nice-to-ask**
-- **Q-DIST-02** "When are capital calls expected, and what's the consequence of a missed or late call?" Bad answer: "calls as needed", punitive dilution. *(Escalate to must-ask if the rate-cap or refi answers expose a funding gap.)*
-- **Q-GP-04** Team and monitoring capacity vs AUM (`GEN-04`, not fired). Bad answer: "we're lean and efficient" as the whole answer.
-- **Q-LIQ-02** K-1 delivery timing. Bad answer: a history of extensions.
+
+| ID | Question | Bad-answer signal | Flag |
+|---|---|---|---|
+| `Q-GP-04` | How have headcount and deal-monitoring capacity grown alongside AUM? | AUM multiplied with a flat team; no named asset manager | `GEN-04` |
+| `Q-DIST-02` | When are capital calls expected, and what's the consequence of a missed call? | "Calls as needed"; punitive dilution buried in the docs | — |
+| `Q-LIQ-02` | When will K-1s be delivered, and have they historically arrived before the filing deadline? | "As soon as we can"; a history of extensions | — |
+
+---
 
 ## 9. Diligence Checklist
 
-- [ ] **PPM and operating agreement:** confirm the waterfall (catch-up, clawback, cumulative pref), every fee and its basis, and capital-call and dilution terms.
-- [ ] **Loan documents / term sheet:** maturity, extension tests, rate cap strike, expiry, and replacement-cost escrow. Confirm independently rather than from the deck.
-- [ ] **Sponsor background:** SEC / FINRA / state regulator searches and litigation search on the principals (`GEN-02`).
-- [ ] **Track-record verification:** a realized-deal list with LP-level distribution statements or K-1s, or references from prior LPs on exited deals.
-- [ ] **Rent roll and T-12:** reconcile against the pro forma's in-place NOI and the 5.5% going-in cap.
-- [ ] **Third-party sale and rent comps:** independent support for the 5.0% exit cap and the post-renovation rent premium in the specific submarket.
-- [ ] **Appraisal and lender sizing:** confirm the purchase price, the LTV, and the lender's own underwritten exit and refinance assumptions.
+- **PPM and operating agreement:** confirm the waterfall, catch-up, clawback, pref terms (cumulative, compounding), every fee and its basis, and affiliate arrangements.
+- **Loan term sheet or loan documents:** LTV/LTC, index and spread, maturity, extension options and their tests, required reserves, **rate cap strike, term and replacement-cost escrow**.
+- **Rate-cap confirmation** from the cap provider, with expiry date vs. loan maturity.
+- **Appraisal or broker opinion of value** supporting both the 5.5% entry and the 5.0% exit cap, plus sale comps.
+- **Rent comps for renovated units** in the actual submarket, plus submarket supply-pipeline and absorption data.
+- **T-12 and rent roll**, reconciled to bank statements or operating statements.
+- **Sponsor background:** regulatory history (SEC, FINRA, state), litigation search on the sponsor and principals, and Form D filings for prior raises.
+- **Track-record verification:** prior LP references and actual distribution statements for exited deals, to test the "30% IRR" against realized, net-to-LP cash.
+- **Sensitivity model:** the sponsor's own model run at 5.5% and 6.0% exit caps and a higher-for-longer rate path.
+
+---
 
 ## 10. Verdict
 
 **Pursue with conditions.**
 
-**Why not Pass.** The core return story is disclosed: IRR, multiple, both cap rates, waterfall headline, and fees. The fee stack and the 8%/20% structure sit within `02` norms. The benchmark math clears VNQ plus the illiquidity hurdle if the pro forma holds, whether the 16% is gross (≈11.4% net) or net.
+*Screening output only, not investment advice.*
 
-**Why not a clean Pursue.** The headline depends on three things the LP cannot yet verify:
-1. **The exit cap (biggest swing).** 50bps of assumed compression. At a flat cap, the illustrative net return falls to around 7%. That is thin against VNQ, and only about 160bps over a 5.18% Treasury.
-2. **The bridge debt.** It matures inside the hold by construction, so the plan needs a refinance, and a floating rate with an undisclosed cap is the 2022–24 failure pattern.
-3. **A track record that cannot be used.** "30% IRR" is unlabeled and about twice the realized category norm.
+**Reasoning.** The headline terms are within market norms: an 8% pref, a 20% promote, in-range fees and a 5-yr hold. On the sponsor's own numbers the return clears VNQ plus the 5-yr illiquidity hurdle comfortably, whether 16% is net or gross (≈11.4% net). Enough is disclosed to underwrite the core return story, and that story is the problem. ≈73% of profit lands at exit 🟡. The exit is priced at a cap 50bps below entry and below today's 10yr Treasury 🟢. The structure is levered with floating-rate bridge debt whose leverage, maturity and rate cap are all undisclosed. That is the financing-story cluster (`GEN-07` + `GEN-08` + `EQUITY-06`). It is resolvable with numbers the GP should already have, which is why this is a conditional pursue rather than a Pass. The residual absences (`GEN-15`, `GEN-11`, `GEN-13`, `GEN-17`) are conditions, not the verdict.
 
-**Conditions to proceed:**
-1. IRR at a flat 5.5% exit cap still clears the 8% pref and roughly 9% net (VNQ plus the hurdle).
-2. Debt terms show a rate cap covering at least the loan term through the planned refinance, with extension cost budgeted, and a no-refi fallback that does not require a capital call.
-3. The track record is restated as realized, net-to-LP, multifamily exits, with a clear answer on whether the 16% is gross or net.
-4. The full fee schedule, including bases and any loan, construction, admin, or affiliate fees, keeps total drag at or under about 500 bps/yr.
+**Biggest swing factor:** the **exit cap**, together with the **bridge-debt terms**. Each 50bps of exit-cap expansion removes roughly 8–9% of sale value before leverage. If the rate cap expires or the loan matures before the planned sale, the LP faces a forced sale or refi in whatever market exists at that point.
 
-**Walk away if** the GP cannot produce the IRR at a flat exit cap, if the rate cap expires before the refinance window with no budgeted extension, or if the track record can only be given as project-level or unrealized.
+**What would have to be true to commit:**
+1. At a **flat 5.5% exit cap**, the GP's model still produces a **net-to-LP IRR of at least ~8–9%**. That means it clears the 8% pref and VNQ's 4.92% plus the 300–400bps 5-yr illiquidity hurdle (≈7.9–8.9%).
+2. **Loan maturity plus extensions extends beyond the 5-yr hold**, the **rate cap covers through maturity** or its extension cost is budgeted, and the plan does not require a refinance to return capital.
+3. The "30% IRR" is restated as **realized, net-to-LP, deal-by-deal** figures with losers included, and the prior *multifamily exits* support it.
+4. The 16% / 2.0x is confirmed as **net to LP**, or a net figure is provided. Catch-up, clawback on any interim promote, cumulative pref and the full fee list (including loan placement and construction management) are disclosed and in range.
+5. The GP has **meaningful cash co-investment on LP terms**, and there is a clean regulatory and litigation record.
 
-**Who it suits.** An LP who explicitly wants a leveraged cap-rate and rate-path bet on Sun Belt multifamily, can hold 5+ years with no liquidity, can meet a possible capital call, and sizes this as a satellite position. It does not suit an LP looking for income or downside protection: the in-place yield (about 5%) is roughly the unlevered NPI baseline, and everything above it is financing and exit.
+If item 1 or item 2 fails, the verdict becomes **Pass**.
+
+**Who it suits:** an LP who can lock up capital for 5 years with no secondary liquidity, who accepts that most of the return arrives at one sale event, and who sizes this as one position within diversified real-estate exposure rather than an income holding. It does not suit an LP who needs steady distributions, or one who would be forced to sell or meet a capital call if the 2022–24 rate-cap pattern repeats.

@@ -9,6 +9,48 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - **metric-contracts** (new plugin, engineering; also in engineering-advanced-skills): one owned, versioned definition per business metric, and a cause when two dashboards disagree. Reads dbt's `semantic_manifest.json` from `dbt parse` (legacy and 1.12 spec, verified against dbt-core 1.12.7 artifacts) or a plain contract JSON. `metric_contract_lint.py` checks 13 rules (no owner, unresolved inputs, average of ratios, count vs count_distinct, balances summed over time, duplicate and conflicting definitions, cycles); `metric_diff.py` classifies each change as breaking, renamed, removed, affected downstream or cosmetic, fails a breaking change without a version bump and names the dbt exposures to warn; `metric_reconcile.py` names the pattern of a gap between two sources (time zone bucketing, unit or VAT scale, constant offset, step change, late data, excluded subset, join fan-out). Ships cs-metric-steward, /cs-metric-check, /cs-metric-reconcile, a skill-router hook and 3 cited references.
+### Fixed
+- **api-design-reviewer** (engineering-advanced-skills): `breaking_change_detector.py` now reports a required response header that is removed or made optional (for example `Location` after a 202), following local `$ref`s, with a regression test in `scripts/test_api_response_headers.py` (#1238, thanks @h-gunasekara).
+- **agenthub** (agenthub, engineering-advanced-skills): merge cleanup removes loser worktrees before deleting their branches, and checks that each archive tag points at its branch tip, so a stale tag no longer lets a loser commit lose its last ref (#1227, fixes #1225, thanks @CJstate).
+- **i18n-localization**: the 51–70 character row of the text-expansion table now reads 131–140%, citing IBM's own guidance (i18n-localization, engineering-advanced-skills; #1241, fixes #1239, thanks @hamitarsln).
+- **chief-ai-officer-advisor** (chief-ai-officer-advisor, c-level-skills): `ai_cost_economics.py` bills self-hosted GPU time in GPU-hours, so multi-GPU 70B-class options are no longer undercounted, and breakeven above warm capacity is computed per token or reported as none (#1224, fixes #1218, thanks @lumpenop). Claude Sonnet 5 and Haiku 4.5 list prices updated to $2/$10 and $1/$5 per million tokens, checked against the Claude pricing page on 2026-12-31 (#1235, part of #1219, thanks @ENEFB).
+- **cfo-advisor** (c-level-skills, c-level-agents): `burn_rate_calculator.py` labels model months by calendar month, so month 20 from January 2025 is August 2026 instead of skipping a month (#1228, thanks @Bortlesboat).
+- **revenue-operations** (business-growth-skills): ratios without a meaningful value (burn multiple with shrinking ARR, CAC payback with negative margin, MAPE with zero actuals, coverage without quota) are `n/a` with a reason or rated Red, instead of being rated good; closed deals are no longer counted as pipeline (#1220, thanks @davidcelekli).
+- **stock-analysis** (finance-skills): an explicit `0` in a scenario's DCF overrides (`terminal_growth`, `stage1_years`, `fade_years`, `wacc`) is kept instead of falling back to the base case (#1232, thanks @thejesh23).
+- **paid-ads** (marketing-skills): `roas_calculator.py` and the weekly review ask to confirm a pause or budget increase against the trailing 6+ weeks instead of acting on one period (#1216, thanks @mharnett).
+- **seo-audit** (marketing-skills): the initial assessment asks when a traffic drop started and compares it with Google's Search Status Dashboard (#1236, refs #1229, thanks @ENEFB).
+- **sales-engineer** (business-growth-skills), **competitor-alternatives** (marketing-skills), **landing-page-generator** (product-skills): competitor facts, migration help, testimonials, customer counts and trial terms come only from the user; otherwise the output marks a placeholder (#1212, #1210 fixes #1208, #1209 fixes #1207, thanks @vigneshm1995personal).
+- **personas:** seven persona agents use kebab-case `name` values matching their file names (#1240, thanks @xiaoyuzhou21).
+
+## [2.14.20] - 2026-12-03 — figure-view, agent-harness bundles and Prisma 7 fixes
+
+### Added
+- **figure-view** (engineering-advanced-skills): renders HTML, SVG and image figures to a PNG the agent can look at (`render_figure.py`, local Chrome, Chromium or Edge, argv-only), and views them enlarged with zoom, pan and fit in Kitty-graphics terminals (`view_figure.py`). Standard library only, works in any harness (#1192 via #1194, thanks @whatthetaff).
+- **agent-harness:** a `claude-code` harness manifest bundling the 27 skills that configure or inspect Claude Code itself (coding-agent-rollout, security-guidance, workflow-builder, self-improving-agent, agent-memory, agenthub, write-a-skill, book-to-skill, skill-tester, skill-security-auditor, skill-retro, skillopt-sleep, agent-run-forensics, collab-proof), so `/cs-harness claude-code <goal>` works across domains. (#1186 via #1193, thanks @whatthetaff)
+- **agent-harness:** a `spreadsheet` harness manifest bundling the 13 skills whose tools read or write tabular data (google-workspace-cli, universal-scraping-architect, month-end-close, data-quality-auditor, senior-data-engineer, cloud-finops, product-analytics, product-manager-toolkit, product-discovery, linkedin-analytics, support-ops, cfo-advisor, cro-advisor), so `/cs-harness spreadsheet <goal>` works across domains. No skill reads `.xlsx` directly: export the sheet to CSV first. (#1186 via #1193, thanks @whatthetaff)
+
+### Fixed
+- **database-schema-designer, sql-database-assistant** (engineering-advanced-skills): the Prisma examples now work on Prisma ORM 7: the connection URL moves to `prisma.config.ts`, the `prisma-client` generator needs an `output`, `prisma generate` runs after `migrate dev`, and pool settings go on the driver adapter (#1195 via #1198, thanks @ankur-arch).
+
+## [2.14.19] - 2026-11-30 — agent-harness chrome bundle and passive-deal-screener fixes
+
+Two community contributions: a cross-domain `chrome` harness manifest for agent-harness, and a clearer, steadier verdict test in passive-deal-screener. No renames; `claude plugin update` picks up the changed plugins.
+
+### Added
+- **agent-harness:** a `chrome` harness manifest bundling every skill that drives a browser (browser-automation, full-page-screenshot, playwright-pro, design-qa, demo-video, notebooklm), so `/cs-harness chrome <goal>` works across domains. `harness_manifest_builder.py` gains `--bundle NAME --include PATH` to build such cross-domain manifests. (#1185 via #1189, thanks @whatthetaff)
+
+### Changed
+- **passive-deal-screener:** the verdict test now runs in a written order (uncurable GP-behavior or structural RED → Pass; essential disclosures mostly missing → Pass as presented; else a merits verdict with conditions), an unstated loan maturity is probed rather than assumed (`GEN-09`, `EQUITY-07` only on a stated refi plan), the not-investment-advice notice is its own paragraph under every verdict and a `notice` field in JSON, and private-credit funds route to the `HML-` flags too. Two new eval fixtures and a refreshed equity example (#1188 via #1189, thanks @dhoovDB).
+
+## [2.14.18] - 2026-11-27 — EU regulatory refresh and database-schema-designer fixes
+
+The regulatory skills are checked again against the Official Journal as of 26 November 2026: the EU AI Act
+amendments in Regulation (EU) 2026/1744 (including the new Art 5 prohibitions that apply from 2 December 2026),
+the OJ status of EN 62304, and the latest CRA, NIS2 and DORA acts. database-schema-designer's seed example runs
+again. No renames; `claude plugin update` picks up the changed plugins.
+
+### Fixed
+- **database-schema-designer** (engineering-advanced-skills): the seed-data example had a mangled string (`"fakercompanycatchphrase"`) where it should call `faker.company.catchPhrase()`, and the ERD block had no `mermaid` language tag, so it rendered as plain text (#1176 via #1177, thanks @milddrunker).
 
 ### Changed
 - **Regulatory accuracy refresh** (ra-qm-skills, medical-device-software, cra-readiness, nis2-readiness, dora-readiness, compliance-team-eu-ai-act, chief-ai-officer-advisor), checked 26 Nov 2026; every change names its clause or source and its confidence level:

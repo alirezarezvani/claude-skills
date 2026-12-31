@@ -153,11 +153,11 @@ def _recommendations(metrics: dict, spend: float, margin_pct: float) -> list:
     if roas and be_roas:
         if roas < be_roas:
             shortfall = round((be_roas - roas) * spend, 2)
-            recs.append(f"⚠️  Losing ${shortfall:,.2f}/period — pause or restructure campaign immediately")
+            recs.append(f"⚠️  Losing ${shortfall:,.2f}/period — below break-even; confirm against the trailing 6+ weeks before pausing or restructuring")
         elif roas < be_roas * 1.5:
             recs.append("⚠️  Marginally profitable — optimize creatives and targeting before scaling")
         else:
-            recs.append("✅  Profitable — consider increasing budget or duplicating campaign")
+            recs.append("✅  Profitable this period — confirm it holds over the trailing 6+ weeks (and that it is not brand or retargeting capture) before increasing budget")
 
     cpa = metrics.get("cpa", {}).get("value")
     cpl = metrics.get("cpl", {}).get("value")

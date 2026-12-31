@@ -59,8 +59,10 @@ Level 5: Strategic Metrics (Board-Level)
 - 2-3x: At risk, accelerate pipeline generation
 - <2x: Critical, immediate pipeline intervention needed
 
+**When it has no value:** without a quota there is nothing to cover. No open pipeline against a real quota is different: that is 0x, and critical.
+
 **Common Mistakes:**
-- Including closed-won deals in the pipeline total
+- Including closed-won or closed-lost deals in the pipeline total
 - Not weighting by stage probability
 - Using annual quota against quarterly pipeline
 - Ignoring deal quality in favor of quantity
@@ -132,6 +134,8 @@ Level 5: Strategic Metrics (Board-Level)
 | 15-25% | Fair | Methodology review needed |
 | >25% | Poor | Fundamental process overhaul |
 
+**When it has no value:** a period with an actual of zero cannot be divided by its actual. Leave it out of MAPE, say how many were left out, and judge it on weighted error (total absolute error / total actual), which does count it.
+
 **Common Mistakes:**
 - Using forecast vs. target instead of forecast vs. actual
 - Not distinguishing between bias (systematic) and variance (random)
@@ -165,6 +169,9 @@ Level 5: Strategic Metrics (Board-Level)
 - 0.75-1.0: Healthy efficiency, optimize and scale
 - 0.50-0.75: Acceptable, focus on channel/spend optimization
 - <0.50: Inefficient, audit spend allocation and productivity
+- Below 0: ARR shrank despite the spend
+
+**When it has no value:** no S&M spend in the prior period. Growth without spend is not infinite efficiency, it is growth this metric does not describe.
 
 **Common Mistakes:**
 - Using total revenue instead of net new ARR
@@ -184,6 +191,8 @@ Level 5: Strategic Metrics (Board-Level)
 - CAC = Total S&M Spend / New Customers Acquired
 
 **Target:** >3:1 is healthy; >5:1 may indicate under-investment in growth
+
+**When it has no value:** with zero or negative churn the LTV formula has no limit, usually because the history is too short. Use CAC payback, or LTV over a fixed 12 or 24 months. With a CAC of zero there is nothing to compare LTV with.
 
 **Common Mistakes:**
 - Using revenue instead of gross-margin-weighted revenue in LTV
@@ -205,6 +214,8 @@ Level 5: Strategic Metrics (Board-Level)
 - 18-24 months: Acceptable for enterprise, concerning for SMB
 - >24 months: Capital-intensive, needs optimization
 
+**When it has no value:** if gross margin or ARPA is zero or worse, an account never earns back its CAC. That is the worst outcome, not a short payback. A CAC of zero leaves nothing to pay back, and usually means the cost is missing.
+
 **Common Mistakes:**
 - Using revenue instead of gross-margin contribution
 - Ignoring expansion revenue in payback calculation (conservative approach)
@@ -224,6 +235,12 @@ Level 5: Strategic Metrics (Board-Level)
 - 1.5-2.0x: Good -- healthy burn rate
 - 2.0-3.0x: Suspect -- needs attention
 - >3.0x: Bad -- unsustainable without course correction
+- Below 0x: The company generated cash and grew. This is a good result, but a larger negative number is not better: the same cash with less growth also moves it further below zero
+
+**When it has no value:** the multiple is the price of growth, so it needs net new ARR above zero.
+- Burning cash with shrinking ARR: no multiple, and worse than any multiple
+- Burning cash with flat ARR: expected before revenue, a stall after it; report the burn in dollars
+- Generating cash with flat or shrinking ARR: growth efficiency does not apply; read NDR and Rule of 40 instead
 
 **Common Mistakes:**
 - Using gross burn instead of net burn
@@ -244,6 +261,8 @@ Level 5: Strategic Metrics (Board-Level)
 - 20-40%: Acceptable, optimize one dimension
 - <20%: Needs significant improvement
 
+A sum has no denominator, so negative growth or margin is a valid input. The score only needs a growth rate, which does not exist without prior-period revenue.
+
 **Common Mistakes:**
 - Using EBITDA margin instead of FCF margin
 - Comparing early-stage (growth-heavy) with late-stage (margin-heavy)
@@ -263,6 +282,8 @@ Level 5: Strategic Metrics (Board-Level)
 - 110-120%: Strong retention with moderate expansion
 - 100-110%: Stable base, limited expansion
 - <100%: Net revenue contraction -- critical concern
+
+**When it has no value:** no beginning ARR means no existing customers to retain. Enter contraction and churn as positive amounts, because a negative loss is added back as growth.
 
 **Common Mistakes:**
 - Including new logos in the calculation

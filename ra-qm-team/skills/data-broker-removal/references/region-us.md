@@ -22,14 +22,14 @@ Reviewed: 2026-11-30. General information, not legal advice. Each link was opene
 | Right | Rule | Section |
 |---|---|---|
 | "Don't sell or share my data" | No verified identity needed. The site may ask only for what it needs to find the data, and must not make it a burden, such as a photo of you with your license. | 7026(d), 7060(b) |
-| Time to stop selling or sharing | As soon as feasible, at most 15 business days | 7026(f) |
-| Proof | The site must let you confirm that the opt-out was processed | 7026(g) |
+| Time to stop selling or sharing | As soon as feasible, at most 15 business days | 7026(f)(1) |
+| Proof | The site may offer a way to confirm that the opt-out was processed (optional, not a duty) | 7026(g) |
 | Browser signal | A business that sells or shares data must treat it as an opt-out and show whether it processed it | 7025 |
 | Delete (data the business collected from you) | Confirm within 10 business days, answer within 45 calendar days, up to 90 in total with notice. A refusal needs a detailed explanation. | 7021, 7022(f); Civil Code 1798.105 |
 | Verifying a delete request | The site must try what it already holds first. Verification must be free. No notarized papers unless the site pays for them. | 7060(c) to (e) |
 | A helper acting for you | The site may ask for your signed permission, and may ask you to confirm it or verify who you are | 7063(a) |
 
-Source: CCPA regulations, official text in force from 1 January 2026, https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf. The sections cited here and in `scripts/request_letter.py` (7021, 7022(f)(1), 7026(d), (f) and (g), 7060(b) to (e)) were last checked against it on 2026-12-04.
+Source: CCPA regulations, current official text (effective 29 October 2026), https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf. The sections cited here and in `scripts/request_letter.py` (7021, 7022(f)(1), 7026(d), (f) and (g), 7060(b) to (e)) were last checked against it on 2026-12-04.
 
 **Limits.** Only California residents have these rights, and only larger or data-selling businesses are covered. Publicly available information, such as property records, is outside the law, and the delete right covers only data collected from the user. So a site can refuse to delete a listing built on other sources. DROP and the opt-out work better for people-search sites. Law: CCPA statute, https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf (last checked 2026-11-30).
 

@@ -8,7 +8,7 @@ the log; it never contacts a site.
 
 Deadlines used:
   eu, se, uk  erasure   one calendar month from sending; three months if the site extended
-  us-ca       opt-out   15 business days (11 CCR 7026(f))
+  us-ca       opt-out   15 business days (11 CCR 7026(f)(1))
   us-ca       delete    confirm in 10 business days; answer in 45 days, 90 if extended (11 CCR 7021)
   other       any       45-day check-in (not a legal deadline)
 
@@ -86,7 +86,7 @@ def deadline(region, request, sent, extended):
         return add_months(sent, months), f"{law}: {'one month + two-month extension' if extended else 'one month'}", {}
     if region == "us-ca":
         if request == "opt-out":
-            return add_business_days(sent, 15), "11 CCR 7026(f): 15 business days", {}
+            return add_business_days(sent, 15), "11 CCR 7026(f)(1): 15 business days", {}
         if request == "delete":
             days = 90 if extended else 45
             return (sent + dt.timedelta(days=days), f"11 CCR 7021: {days} calendar days",

@@ -32,7 +32,7 @@ DEADLINE = {
     ("uk", "erasure"): "One month from receipt (UK GDPR Art. 12(3), 12A); up to two more months with notice. The clock starts once the site has any ID information it was entitled to ask for.",
     ("gdpr", "id-pushback"): "The original erasure deadline still runs: one month from the first request (Art. 12(3)).",
     ("uk", "id-pushback"): "The original erasure deadline: one month, counted from when the site has the ID information it was entitled to ask for.",
-    ("us-ca", "opt-out"): "As soon as feasible, at most 15 business days (11 CCR 7026(f)).",
+    ("us-ca", "opt-out"): "As soon as feasible, at most 15 business days (11 CCR 7026(f)(1)).",
     ("us-ca", "delete"): "Confirm receipt within 10 business days; answer within 45 calendar days, up to 90 with notice (11 CCR 7021).",
 }
 
@@ -45,7 +45,7 @@ SOURCES = {
     ],
     "us-ca": [
         "CCPA statute: https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf",
-        "CCPA regulations (11 CCR 7021, 7022, 7026, 7060): https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf",
+        "CCPA regulations (11 CCR 7021, 7022, 7026, 7060): https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf",
     ],
 }
 
@@ -183,7 +183,7 @@ def ccpa_opt_out(name, link, date):
         f"- Name as shown: {name}",
         f"- Page: {link}", "",
         "This request does not need a verifiable consumer request (11 CCR 7026(d)), and you may not require me to verify my identity (11 CCR 7060(b)). If you can act without more information, the rules say you must.", "",
-        "Please stop as soon as feasibly possible, and within 15 business days at the latest (11 CCR 7026(f)). Please also tell me how I can confirm that you have processed this request (11 CCR 7026(g)).", "",
+        "Please stop as soon as feasibly possible, and within 15 business days at the latest (11 CCR 7026(f)(1)). If you offer a way to confirm that the request has been processed (11 CCR 7026(g)), please tell me how to use it.", "",
         "Regards,", name, date,
     ]
     return "Request to opt out of sale and sharing", lines

@@ -1,0 +1,14 @@
+{
+  "attribution": {
+    "upstream": "mh-mansouri/data-broker-removal-skill",
+    "upstream_url": "https://github.com/mh-mansouri/data-broker-removal-skill",
+    "upstream_license": "MIT",
+    "upstream_version": "0.1.0",
+    "relationship": "ported by the upstream author",
+    "derivation_note": "Ported from the upstream data-broker-removal skill (v0.1.0) by its author, following issue #1197. Kept: the workflow, safety stops, region files (US with California, UK, EU, Sweden), parent-company table and the wording of the five letters. Changed for this repo: the skill is draft-only (the browser form filling and sending steps were removed; the user fills in every form and sends every request); the letter templates became scripts/request_letter.py; the request log became scripts/followup_log.py with the statutory deadlines; the new-source issue template was dropped; Anti-Patterns, Proactive Triggers, Output Artifacts, Cross-References, Related Skills and evals/evals.json were added."
+  },
+  "source": {
+    "build_pattern": "Two deterministic stdlib scripts (letter generator for GDPR Art. 17/21 and 12(6), UK GDPR and CCPA 1798.105/1798.120; follow-up log with GDPR one-month, CCPA 15-business-day and 45-day clocks) plus cited region references",
+    "distinct_from": "gdpr-dsgvo-expert (the controller side: a company's compliance and its handling of incoming requests); gdpr-audit-prep (audit evidence)"
+  }
+}

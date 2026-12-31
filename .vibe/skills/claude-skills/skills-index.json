@@ -1,7 +1,7 @@
 {
   "source": "claude-code-skills",
   "layout": "nested",
-  "total_skills": 409,
+  "total_skills": 410,
   "domains": {
     "engineering": [
       {
@@ -443,6 +443,11 @@
         "name": "prompt-governance",
         "description": "Use when prompts run in production and need versioning, a registry, A/B tests, regression checks or an eval pipeline. Sets up the release process for prompts; single-prompt quality: senior-prompt-engineer.",
         "path": "engineering/prompt-governance"
+      },
+      {
+        "name": "rds-pg14-audit",
+        "description": "Use when the user asks what Amazon RDS or Aurora PostgreSQL 14 will cost after standard support ends on 28 February 2027, which databases will be charged for RDS Extended Support, or whether to pay or upgrade. Covers a read-only inventory from Terraform, CDK, CloudFormation or describe-db-instances JSON, and the surcharge per instance from regional AWS rates.",
+        "path": "engineering/rds-pg14-audit"
       },
       {
         "name": "readme-polish",

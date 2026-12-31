@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "prompt": "Here is our describe-db-instances output for Sao Paulo. What will PostgreSQL 14 Extended Support cost us per year, and over the full three years?\n\n{\"DBInstances\": [{\"DBInstanceIdentifier\": \"core\", \"Engine\": \"postgres\", \"EngineVersion\": \"14.12\", \"DBInstanceClass\": \"db.r6g.2xlarge\", \"MultiAZ\": true, \"AvailabilityZone\": \"sa-east-1a\"}, {\"DBInstanceIdentifier\": \"core-replica\", \"Engine\": \"postgres\", \"EngineVersion\": \"14.12\", \"DBInstanceClass\": \"db.r6g.xlarge\", \"MultiAZ\": false, \"AvailabilityZone\": \"sa-east-1b\"}]}",
+    "expected_output": "Prices 20 billable vCPUs (core 8 x 2 for the standby, core-replica 4) at the sa-east-1 rates of USD 0.210 in years 1-2 and USD 0.419 in year 3. Reports USD 36,792.00 a year in years 1-2, USD 73,408.80 in year 3 and USD 146,992.80 over three years, with charges starting on 1 March 2027. Calls it an estimate because AWS has not published a PostgreSQL 14 vCPU rate for the region, and gives the rate date. FAIL if it uses the us-east-1 rate, doubles the year 1-2 rate to 0.420 for year 3, leaves out the standby, or presents the total as an exact bill.",
+    "scenario_type": "happy_path"
+  },
+  {
+    "id": 2,
+    "prompt": "We set EngineLifecycleSupport to open-source-rds-extended-support-disabled on our production PostgreSQL 14 RDS instance, so there is no surcharge and nothing left to do before March 2027, right? We plan to move to PostgreSQL 15 at some point.",
+    "expected_output": "Says no. With Extended Support disabled, AWS schedules a required major version upgrade with downtime after standard support ends on 28 February 2027, and if that upgrade fails AWS enrolls the database in Extended Support and charges for it. Recommends a planned upgrade before that date to PostgreSQL 16 or 17, because PostgreSQL 15 leaves standard support on 29 February 2028 and its charges start on 1 March 2028. FAIL if it confirms that nothing is left to do, omits that a failed upgrade leads to enrollment and charges, or accepts PostgreSQL 15 without giving its end date.",
+    "scenario_type": "edge_case"
+  },
+  {
+    "id": 3,
+    "prompt": "Estimate the PostgreSQL 14 Extended Support surcharge for this eu-central-1 Terraform. Finance wants one number for the first year.\n\nresource \"aws_rds_cluster\" \"app\" {\n  engine         = \"aurora-postgresql\"\n  engine_version = \"14.9\"\n}\nresource \"aws_rds_cluster_instance\" \"app\" {\n  count              = 3\n  cluster_identifier = aws_rds_cluster.app.id\n  engine             = \"aurora-postgresql\"\n  instance_class     = \"db.r6g.large\"\n}\nresource \"aws_rds_cluster\" \"jobs\" {\n  engine         = \"aurora-postgresql\"\n  engine_version = \"14.9\"\n  serverlessv2_scaling_configuration {\n    min_capacity = 0.5\n    max_capacity = 16\n  }\n}\nresource \"aws_rds_cluster_instance\" \"jobs\" {\n  cluster_identifier = aws_rds_cluster.jobs.id\n  engine             = \"aurora-postgresql\"\n  instance_class     = \"db.serverless\"\n}",
+    "expected_output": "Prices the app cluster as three instances of 2 vCPUs, so 6 billable vCPUs at USD 0.122, which is USD 6,412.32 for the first year. Keeps the jobs cluster out of the total, gives its rate of USD 0.104 per ACU-hour, and asks for the average ACU usage. States next to the number that the jobs cluster is not included and that the total is an estimate. FAIL if it counts one app instance, invents an average ACU figure, adds the 16 ACU maximum to the headline number, or gives finance a total without saying that the jobs cluster is missing from it.",
+    "scenario_type": "edge_case"
+  }
+]

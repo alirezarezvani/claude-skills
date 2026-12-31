@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "name": "gemini-cli-skills",
-  "total_skills": 476,
+  "total_skills": 477,
   "skills": [
     {
       "name": "content-strategist",
@@ -1479,6 +1479,11 @@
       "description": "Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics. Use whenever the user builds search over their docs, picks a vector store or finds answers miss the right context."
     },
     {
+      "name": "rds-pg14-audit",
+      "category": "engineering-advanced",
+      "description": "Use when the user asks what Amazon RDS or Aurora PostgreSQL 14 will cost after standard support ends on 28 February 2027, which databases will be charged for RDS Extended Support, or whether to pay or upgrade. Covers a read-only inventory from Terraform, CDK, CloudFormation or describe-db-instances JSON, and the surcharge per instance from regional AWS rates."
+    },
+    {
       "name": "readme-polish",
       "category": "engineering-advanced",
       "description": "Use when an existing README must be upgraded, audited, or made scannable: polish/\u7f8e\u5316/\u5347\u7ea7/\u4f18\u5316/\u6253\u78e8 README, add badges, mermaid, callouts, or collapsible sections, compare against top repos in the same ecosystem, or fix a plain/ugly first screen. Calibrates to the repo's own category, rewrites the hero and information hierarchy, and enforces a deterministic lint gate. Not for brand-new READMEs from scratch or hero-image design."
@@ -2426,7 +2431,7 @@
       "description": "Engineering resources"
     },
     "engineering-advanced": {
-      "count": 100,
+      "count": 101,
       "description": "Engineering-advanced resources"
     },
     "finance": {

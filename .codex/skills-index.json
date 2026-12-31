@@ -3,7 +3,7 @@
   "name": "claude-code-skills",
   "description": "Production-ready skill packages for AI agents - Marketing, Engineering, Product, C-Level, PM, and RA/QM",
   "repository": "https://github.com/alirezarezvani/claude-skills",
-  "total_skills": 439,
+  "total_skills": 440,
   "skills": [
     {
       "name": "agent-launcher-orchestrator",
@@ -1524,6 +1524,12 @@
       "description": "Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics. Use whenever the user builds search over their docs, picks a vector store or finds answers miss the right context."
     },
     {
+      "name": "rds-pg14-audit",
+      "source": "../../engineering/rds-pg14-audit",
+      "category": "engineering-advanced",
+      "description": "Use when the user asks what Amazon RDS or Aurora PostgreSQL 14 will cost after standard support ends on 28 February 2027, which databases will be charged for RDS Extended Support, or whether to pay or upgrade. Covers a read-only inventory from Terraform, CDK, CloudFormation or describe-db-instances JSON, and the surcharge per instance from regional AWS rates."
+    },
+    {
       "name": "readme-polish",
       "source": "../../engineering/readme-polish",
       "category": "engineering-advanced",
@@ -2682,7 +2688,7 @@
       "description": "Software engineering and technical skills"
     },
     "engineering-advanced": {
-      "count": 113,
+      "count": 114,
       "source": "../../engineering",
       "description": "Advanced engineering skills - agents, RAG, MCP, CI/CD, databases, observability"
     },

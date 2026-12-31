@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Usage:
 #   ./scripts/install.sh --tool <name> [--target <dir>] [--force] [--help]
+#   ./scripts/install.sh --tool rovo --skill <name> [--target <home>]
 #
-# Installs converted skills into the appropriate location.
+# Installs converted integrations or one native Rovo CLI skill.
 # --target overrides the default install path.
 
 set -euo pipefail
@@ -11,6 +12,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 
 TOOL=""
+SKILL=""
 TARGET=""
 FORCE=false
 
@@ -35,20 +37,24 @@ usage() {
   cat <<'USAGE'
 Usage:
   ./scripts/install.sh --tool <name> [--target <dir>] [--force] [--help]
+  ./scripts/install.sh --tool rovo --skill <name> [--target <home>]
 
 Tools:
   antigravity, cursor, aider, kilocode, windsurf, opencode, augment
+  rovo --skill <name>  Copy one personal skill under ~/.rovo/skills.
+                       --target overrides the home directory. No overwrites.
 
 Examples:
   ./scripts/install.sh --tool cursor --target /path/to/project
   ./scripts/install.sh --tool antigravity
   ./scripts/install.sh --tool aider --force
+  ./scripts/install.sh --tool rovo --skill api-design-reviewer
 USAGE
 }
 
 is_valid_tool() {
   case "$1" in
-    antigravity|cursor|aider|kilocode|windsurf|opencode|augment) return 0 ;;
+    antigravity|cursor|aider|kilocode|windsurf|opencode|augment|rovo) return 0 ;;
     *) return 1 ;;
   esac
 }
@@ -206,10 +212,39 @@ install_skill_bundle_tool() {
   ok "Installed ${count} skill directories to ${dst_dir}"
 }
 
+install_rovo_skill() {
+  if [[ ! "$SKILL" =~ ^[a-zA-Z0-9][a-zA-Z0-9_-]*$ ]] || $FORCE; then
+    err "Use --tool rovo --skill <name> without --force"
+    exit 1
+  fi
+
+  # The flat Codex index links to the original SKILL.md bundles.
+  local src="${REPO_ROOT}/.codex/skills/${SKILL}"
+  local root="${TARGET:-${HOME:?}}/.rovo/skills"
+  local dest="${root}/${SKILL}"
+  if [[ ! -f "$src/SKILL.md" ]]; then
+    err "Unknown skill: $SKILL"
+    exit 1
+  fi
+
+  mkdir -p -- "$root"
+  # Reserve only the new directory. Never merge into a user's skill or link.
+  if ! mkdir -- "$dest"; then
+    err "Cannot create $dest; existing skills are not replaced"
+    exit 1
+  fi
+  cp -R -- "$src/." "$dest/"
+  ok "Installed $SKILL to $dest"
+}
+
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --tool)
       TOOL="${2:-}"
+      shift 2
+      ;;
+    --skill)
+      SKILL="${2:?--skill requires a name}"
       shift 2
       ;;
     --target)
@@ -244,7 +279,15 @@ if ! is_valid_tool "$TOOL"; then
   exit 1
 fi
 
+if [[ -n "$SKILL" && "$TOOL" != "rovo" ]]; then
+  err "--skill is only supported for rovo"
+  exit 1
+fi
+
 case "$TOOL" in
+  rovo)
+    install_rovo_skill
+    ;;
   antigravity)
     install_antigravity
     ;;

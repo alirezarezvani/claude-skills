@@ -70,6 +70,16 @@ cd claude-skills
 
 Skills install flat into `~/.vibe/skills/<skill-name>/` (symlinked), the only layout Vibe scans, and are discovered automatically via the standard `SKILL.md` + YAML frontmatter contract. See [Mistral Vibe Installation](#mistral-vibe-installation) for details.
 
+### For Rovo CLI Users
+
+From the repository root, install one personal skill by name:
+
+```bash
+./scripts/install.sh --tool rovo --skill api-design-reviewer
+```
+
+This copies the skill and its supporting files to [Rovo CLI’s personal skills directory](https://community.atlassian.com/forums/discussion/3315222/introducing-rovo-cli-beta) at `~/.rovo/skills/api-design-reviewer/`. No conversion step is needed. The installer refuses to overwrite an existing skill and leaves the older `~/.rovodev/` directory alone.
+
 ### For OpenClaw Users
 
 ```bash

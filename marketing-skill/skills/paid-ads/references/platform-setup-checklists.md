@@ -44,7 +44,7 @@ Complete setup checklists for major ad platforms.
   - Key page visitors (pricing, demo, features)
   - Converters (for exclusion)
 - [ ] Customer match lists uploaded
-- [ ] Similar audiences enabled
+- [ ] Optimized targeting checked in Display, Demand Gen, and Video ad groups (on by default; it replaced similar audiences, which ended in 2023)
 
 ### Campaign Readiness
 
@@ -53,7 +53,8 @@ Complete setup checklists for major ad platforms.
   - Competitor negatives (if needed)
   - Irrelevant industry terms
 - [ ] Location targeting set (include/exclude)
-- [ ] Language targeting set
+- [ ] Ads and landing pages written in the language you want to reach (Google has been removing the language setting from Search campaigns since late September 2026)
+- [ ] Language targeting set for Display, Video, Demand Gen, and Performance Max
 - [ ] Ad schedule configured (if B2B, business hours)
 - [ ] Device bid adjustments considered
 

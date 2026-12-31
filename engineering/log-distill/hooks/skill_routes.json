@@ -1,0 +1,20 @@
+{
+  "plugin": "log-distill",
+  "note": "Patterns for hooks/skill_router.py. High precision first: a missed prompt costs nothing, a wrong hint costs attention.",
+  "routes": [
+    {
+      "skill": "log-distill",
+      "why": "a test run, build or CI job failed and the log is too long to read or paste",
+      "any": [
+        "\\b(ci|build|test|pipeline|workflow|job|github actions?)\\b.{0,40}\\b(log|output)\\b.{0,60}\\b(failed|failing|long|huge|massive|too big|thousands of lines|paste)\\b",
+        "\\b(failed|failing)\\b.{0,30}\\b(ci|github actions?|pipeline|workflow run|job)\\b.{0,60}\\b(log|why|what broke)\\b",
+        "\\b(make sense of|summari[sz]e|distill|read through)\\b.{0,30}\\b(this|the|a|my)\\b.{0,15}\\b(ci|build|test|jest|pytest|cargo|go test)\\b.{0,10}\\b(log|output)\\b",
+        "\\b(ci|github actions?|pipeline|build|workflow|job)\\b.{0,20}\\b(failed|is failing|broke)\\b.{0,60}\\b(log|output)\\b"
+      ],
+      "not": [
+        "\\b(production|prod|server|nginx|access|application|kubernetes pod|cloudwatch|datadog|splunk|loki|elk)\\b.{0,20}\\blogs?\\b",
+        "\\b(git log|changelog|commit log)\\b"
+      ]
+    }
+  ]
+}

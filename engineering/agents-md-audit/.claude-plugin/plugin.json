@@ -1,0 +1,15 @@
+{
+  "name": "agents-md-audit",
+  "description": "Use when an agent follows a CLAUDE.md, AGENTS.md or GEMINI.md instruction that no longer works, or before trusting one in an unfamiliar repo. Checks every path, command, @import, package manager and version the files name against the repo. Stdlib, read-only.",
+  "version": "2.14.22",
+  "author": {
+    "name": "Alireza Rezvani",
+    "url": "https://alirezarezvani.com"
+  },
+  "homepage": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/agents-md-audit",
+  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "skills": [
+    "./skills/agents-md-audit"
+  ]
+}

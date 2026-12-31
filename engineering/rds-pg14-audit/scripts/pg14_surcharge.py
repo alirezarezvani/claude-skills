@@ -94,7 +94,8 @@ def region_of(row, override):
 
 def audit(rows, region=None):
     report = {"instances": [], "not_priced": [], "forced_upgrade": [], "older_majors": [],
-              "unknown_version": []}
+              "unknown_version": [], "warnings": []}
+    cluster_rows = {}
     for row in rows:
         if row.get("Engine") not in ENGINES:
             continue
@@ -108,6 +109,10 @@ def audit(rows, region=None):
             report["older_majors"].append({"id": name, "version": version})
         if int(major) != 14:
             continue
+        # On RDS, a postgres row with a cluster id is a Multi-AZ DB cluster member (Aurora is aurora-postgresql).
+        cluster = row.get("DBClusterIdentifier")
+        if cluster and row.get("Engine") == "postgres":
+            cluster_rows.setdefault(cluster, set()).add(name)
         if row.get("EngineLifecycleSupport") == DISABLED:
             report["forced_upgrade"].append({"id": name, "version": version})
             continue
@@ -129,8 +134,12 @@ def audit(rows, region=None):
             report["not_priced"].append({"id": name, "reason": reason})
             continue
 
+        multi_az = row.get("MultiAZ")
+        if multi_az is not None and str(multi_az).lower() not in ("true", "false"):
+            report["warnings"].append(f"{name}: MultiAZ value {multi_az!r} not understood, priced as "
+                                      "single-AZ; set it to true or false")
         # A cluster member never doubles: each Aurora or Multi-AZ DB cluster member has its own row.
-        standby = str(row.get("MultiAZ")).lower() == "true" and not row.get("DBClusterIdentifier")
+        standby = str(multi_az).lower() == "true" and not cluster
         billable = cpu * (2 if standby else 1)
         report["instances"].append({
             "id": name, "version": version, "class": instance_class, "region": where,
@@ -140,6 +149,11 @@ def audit(rows, region=None):
             "annual_year_3": round(billable * rates[1] * HOURS_PER_YEAR, 2),
         })
 
+    for cluster, members in sorted(cluster_rows.items()):
+        if len(members) < 3:
+            report["warnings"].append(
+                f"Multi-AZ DB cluster {cluster}: {len(members)} of 3 member rows found, so the total "
+                "may be too low; list every member (describe-db-instances does)")
     priced = report["instances"]
     priced.sort(key=lambda item: -item["annual_years_1_2"])
     totals = {key: round(sum(item[key] for item in priced), 2) for key in (
@@ -186,6 +200,8 @@ def render(report):
         lines.append(f"CHECK VERSION  {item['id']}: engine version missing, so it may be PostgreSQL 14")
     for item in report["older_majors"]:
         lines.append(f"OLDER MAJOR  {item['id']}: PostgreSQL {item['version']} is not priced here")
+    for warning in report["warnings"]:
+        lines.append(f"WARNING  {warning}")
     return "\n".join(lines)
 
 

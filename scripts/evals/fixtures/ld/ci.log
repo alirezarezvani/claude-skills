@@ -1,0 +1,668 @@
+﻿2026-12-31T07:21:04.6078441Z Current runner version: '2.338.2'
+2026-12-31T07:21:04.6094052Z ##[group]Runner Image Provisioner
+2026-12-31T07:21:04.6094673Z Hosted Compute Agent
+2026-12-31T07:21:04.6095318Z Version: 20261207.648
+2026-12-31T07:21:04.6095795Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-31T07:21:04.6096327Z Build Date: 2026-12-07T12:11:09Z
+2026-12-31T07:21:04.6096829Z Worker ID: {c642b92f-486e-4e71-a745-f8cfb376e6d2}
+2026-12-31T07:21:04.6097337Z Region: us-west-2
+2026-12-31T07:21:04.6097727Z Cloud: AWS
+2026-12-31T07:21:04.6098107Z ##[endgroup]
+2026-12-31T07:21:04.6099109Z ##[group]Operating System
+2026-12-31T07:21:04.6099540Z Ubuntu
+2026-12-31T07:21:04.6099930Z 26.04.1
+2026-12-31T07:21:04.6100297Z LTS
+2026-12-31T07:21:04.6100661Z ##[endgroup]
+2026-12-31T07:21:04.6101048Z ##[group]Runner Image
+2026-12-31T07:21:04.6101493Z Image: ubuntu-26.04
+2026-12-31T07:21:04.6101911Z Version: 20261214.36.1
+2026-12-31T07:21:04.6102781Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-31T07:21:04.6103868Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-31T07:21:04.6104554Z ##[endgroup]
+2026-12-31T07:21:04.6105581Z ##[group]GITHUB_TOKEN Permissions
+2026-12-31T07:21:04.6107145Z Contents: read
+2026-12-31T07:21:04.6107595Z Metadata: read
+2026-12-31T07:21:04.6108134Z ##[endgroup]
+2026-12-31T07:21:04.6109730Z Secret source: Actions
+2026-12-31T07:21:04.6110387Z Cache mode: write
+2026-12-31T07:21:04.6110864Z Prepare workflow directory
+2026-12-31T07:21:04.6332194Z Prepare all required actions
+2026-12-31T07:21:04.6381578Z Getting action download info
+2026-12-31T07:21:05.0696143Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-31T07:21:06.0203542Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-31T07:21:06.1580599Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-12-31T07:21:06.4319815Z Complete job name: Lint, Tests, Docs, Security
+2026-12-31T07:21:06.4909075Z ##[group]Run if [[ "$EVENT_NAME" == "workflow_dispatch" && -n "$INPUT_REF" ]]; then
+2026-12-31T07:21:06.4909790Z [36;1mif [[ "$EVENT_NAME" == "workflow_dispatch" && -n "$INPUT_REF" ]]; then[0m
+2026-12-31T07:21:06.4910344Z [36;1m  echo "target_ref=$INPUT_REF" >> "$GITHUB_OUTPUT"[0m
+2026-12-31T07:21:06.4910821Z [36;1melif [[ "$EVENT_NAME" == "repository_dispatch" && -n "$PAYLOAD_REF" ]]; then[0m
+2026-12-31T07:21:06.4911322Z [36;1m  echo "target_ref=$PAYLOAD_REF" >> "$GITHUB_OUTPUT"[0m
+2026-12-31T07:21:06.4911774Z [36;1melif [[ "$EVENT_NAME" == "pull_request" ]]; then[0m
+2026-12-31T07:21:06.4912269Z [36;1m  # Use commit SHA for PRs — branch names from forks don't exist in the base repo[0m
+2026-12-31T07:21:06.4912815Z [36;1m  echo "target_ref=$PR_HEAD_SHA" >> "$GITHUB_OUTPUT"[0m
+2026-12-31T07:21:06.4913180Z [36;1melse[0m
+2026-12-31T07:21:06.4913514Z [36;1m  echo "target_ref=$FALLBACK_REF" >> "$GITHUB_OUTPUT"[0m
+2026-12-31T07:21:06.4913926Z [36;1mfi[0m
+2026-12-31T07:21:06.9966912Z shell: /usr/bin/bash -e {0}
+2026-12-31T07:21:06.9967525Z env:
+2026-12-31T07:21:06.9967802Z   EVENT_NAME: pull_request
+2026-12-31T07:21:06.9968166Z   INPUT_REF: 
+2026-12-31T07:21:06.9968438Z   PAYLOAD_REF: 
+2026-12-31T07:21:06.9968770Z   PR_HEAD_SHA: a269764f9ca0b2db4984e5acebf743bfb9ace9cf
+2026-12-31T07:21:06.9969177Z   FALLBACK_REF: claude/project-thread-j5ould
+2026-12-31T07:21:06.9969513Z ##[endgroup]
+2026-12-31T07:21:07.0275177Z ##[group]Run actions/checkout@v4
+2026-12-31T07:21:07.0275639Z with:
+2026-12-31T07:21:07.0275933Z   fetch-depth: 0
+2026-12-31T07:21:07.0276250Z   ref: a269764f9ca0b2db4984e5acebf743bfb9ace9cf
+2026-12-31T07:21:07.0276685Z   repository: alirezarezvani/claude-skills
+2026-12-31T07:21:07.0279022Z   token: ***
+2026-12-31T07:21:07.0279312Z   ssh-strict: true
+2026-12-31T07:21:07.0279601Z   ssh-user: git
+2026-12-31T07:21:07.0279897Z   persist-credentials: true
+2026-12-31T07:21:07.0280242Z   clean: true
+2026-12-31T07:21:07.0280691Z   sparse-checkout-cone-mode: true
+2026-12-31T07:21:07.0281204Z   fetch-tags: false
+2026-12-31T07:21:07.0281497Z   show-progress: true
+2026-12-31T07:21:07.0281798Z   lfs: false
+2026-12-31T07:21:07.0282074Z   submodules: false
+2026-12-31T07:21:07.0282366Z   set-safe-directory: true
+2026-12-31T07:21:07.0282727Z   allow-unsafe-pr-checkout: false
+2026-12-31T07:21:07.0283039Z ##[endgroup]
+2026-12-31T07:21:07.0995936Z Syncing repository: alirezarezvani/claude-skills
+2026-12-31T07:21:07.0997531Z ##[group]Getting Git version info
+2026-12-31T07:21:07.0998071Z Working directory is '/home/runner/work/claude-skills/claude-skills'
+2026-12-31T07:21:07.0998797Z [command]/usr/bin/git version
+2026-12-31T07:21:07.0999123Z git version 2.56.1
+2026-12-31T07:21:07.1000183Z ##[endgroup]
+2026-12-31T07:21:07.1006010Z Temporarily overriding HOME='/home/runner/work/_temp/7606dc12-b518-405c-9c17-36724fb901c3' before making global git config changes
+2026-12-31T07:21:07.1006815Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-31T07:21:07.1008856Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/claude-skills/claude-skills
+2026-12-31T07:21:07.1511330Z Deleting the contents of '/home/runner/work/claude-skills/claude-skills'
+2026-12-31T07:21:07.1513118Z ##[group]Initializing the repository
+2026-12-31T07:21:07.1516059Z [command]/usr/bin/git init /home/runner/work/claude-skills/claude-skills
+2026-12-31T07:21:07.2015708Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-31T07:21:07.2016309Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-31T07:21:07.2016839Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-31T07:21:07.2017337Z hint: call:
+2026-12-31T07:21:07.2017596Z hint:
+2026-12-31T07:21:07.2017938Z hint: 	git config --global init.defaultBranch <name>
+2026-12-31T07:21:07.2018310Z hint:
+2026-12-31T07:21:07.2018698Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-31T07:21:07.2019254Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-31T07:21:07.2019654Z hint:
+2026-12-31T07:21:07.2019935Z hint: 	git branch -m <name>
+2026-12-31T07:21:07.2020244Z hint:
+2026-12-31T07:21:07.2020619Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-31T07:21:07.2045488Z Initialized empty Git repository in /home/runner/work/claude-skills/claude-skills/.git/
+2026-12-31T07:21:07.2050986Z [command]/usr/bin/git remote add origin https://github.com/alirezarezvani/claude-skills
+2026-12-31T07:21:07.2112633Z ##[endgroup]
+2026-12-31T07:21:07.2113319Z ##[group]Disabling automatic garbage collection
+2026-12-31T07:21:07.2114534Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-31T07:21:07.2135138Z ##[endgroup]
+2026-12-31T07:21:07.2136032Z ##[group]Setting up auth
+2026-12-31T07:21:07.2139920Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-31T07:21:07.2160581Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-31T07:21:07.3695024Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-31T07:21:07.3716794Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-31T07:21:07.3886883Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-31T07:21:07.3907933Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-31T07:21:07.4075776Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-31T07:21:07.4098624Z ##[endgroup]
+2026-12-31T07:21:07.4099368Z ##[group]Fetching the repository
+2026-12-31T07:21:07.4104775Z [command]/usr/bin/git -c protocol.version=2 fetch --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/*
+2026-12-31T07:21:09.1167853Z From https://github.com/alirezarezvani/claude-skills
+2026-12-31T07:21:09.1168797Z  * [new branch]        claude/fix-issue-546-ytKXO -> origin/claude/fix-issue-546-ytKXO
+2026-12-31T07:21:09.1169666Z  * [new branch]        claude/project-thread-467q9p -> origin/claude/project-thread-467q9p
+2026-12-31T07:21:09.1170270Z  * [new branch]        claude/project-thread-bwgiip -> origin/claude/project-thread-bwgiip
+2026-12-31T07:21:09.1170979Z  * [new branch]        claude/project-thread-j5ould -> origin/claude/project-thread-j5ould
+2026-12-31T07:21:09.1171673Z  * [new branch]        claude/project-thread-ugnfwm -> origin/claude/project-thread-ugnfwm
+2026-12-31T07:21:09.1172387Z  * [new branch]        claude/registry-repo-7lRiv -> origin/claude/registry-repo-7lRiv
+2026-12-31T07:21:09.1173085Z  * [new branch]        claude/triage-2026-12-04 -> origin/claude/triage-2026-12-04
+2026-12-31T07:21:09.1173667Z  * [new branch]        dev        -> origin/dev
+2026-12-31T07:21:09.1174369Z  * [new branch]        feature/strict-enforce-pr-target -> origin/feature/strict-enforce-pr-target
+2026-12-31T07:21:09.1175228Z  * [new branch]        gh-pages   -> origin/gh-pages
+2026-12-31T07:21:09.1175882Z  * [new branch]        main       -> origin/main
+2026-12-31T07:21:09.1176320Z  * [new tag]           v1.0.2     -> v1.0.2
+2026-12-31T07:21:09.1176711Z  * [new tag]           v2.0.0     -> v2.0.0
+2026-12-31T07:21:09.1177210Z  * [new tag]           v2.12.0    -> v2.12.0
+2026-12-31T07:21:09.1177639Z  * [new tag]           v2.13.0    -> v2.13.0
+2026-12-31T07:21:09.1178105Z  * [new tag]           v2.14.0    -> v2.14.0
+2026-12-31T07:21:09.1178506Z  * [new tag]           v2.14.1    -> v2.14.1
+2026-12-31T07:21:09.1178912Z  * [new tag]           v2.14.10   -> v2.14.10
+2026-12-31T07:21:09.1179353Z  * [new tag]           v2.14.11   -> v2.14.11
+2026-12-31T07:21:09.1179752Z  * [new tag]           v2.14.12   -> v2.14.12
+2026-12-31T07:21:09.1180572Z  * [new tag]           v2.14.13   -> v2.14.13
+2026-12-31T07:21:09.1181029Z  * [new tag]           v2.14.14   -> v2.14.14
+2026-12-31T07:21:09.1181476Z  * [new tag]           v2.14.15   -> v2.14.15
+2026-12-31T07:21:09.1181869Z  * [new tag]           v2.14.16   -> v2.14.16
+2026-12-31T07:21:09.1182323Z  * [new tag]           v2.14.17   -> v2.14.17
+2026-12-31T07:21:09.1182787Z  * [new tag]           v2.14.18   -> v2.14.18
+2026-12-31T07:21:09.1183241Z  * [new tag]           v2.14.19   -> v2.14.19
+2026-12-31T07:21:09.1183668Z  * [new tag]           v2.14.2    -> v2.14.2
+2026-12-31T07:21:09.1184174Z  * [new tag]           v2.14.20   -> v2.14.20
+2026-12-31T07:21:09.1185081Z  * [new tag]           v2.14.3    -> v2.14.3
+2026-12-31T07:21:09.1185517Z  * [new tag]           v2.14.4    -> v2.14.4
+2026-12-31T07:21:09.1185851Z  * [new tag]           v2.14.5    -> v2.14.5
+2026-12-31T07:21:09.1186261Z  * [new tag]           v2.14.6    -> v2.14.6
+2026-12-31T07:21:09.1186576Z  * [new tag]           v2.14.7    -> v2.14.7
+2026-12-31T07:21:09.1186894Z  * [new tag]           v2.14.8    -> v2.14.8
+2026-12-31T07:21:09.1187226Z  * [new tag]           v2.14.9    -> v2.14.9
+2026-12-31T07:21:09.1187546Z  * [new tag]           v2.8.0     -> v2.8.0
+2026-12-31T07:21:09.1187956Z  * [new tag]           v2.8.1     -> v2.8.1
+2026-12-31T07:21:09.1188547Z  * [new tag]           v2.8.2     -> v2.8.2
+2026-12-31T07:21:09.1188907Z  * [new tag]           v2.9.0     -> v2.9.0
+2026-12-31T07:21:09.1190273Z [command]/usr/bin/git rev-parse --verify --quiet a269764f9ca0b2db4984e5acebf743bfb9ace9cf^{object}
+2026-12-31T07:21:09.1234801Z a269764f9ca0b2db4984e5acebf743bfb9ace9cf
+2026-12-31T07:21:09.1237497Z ##[endgroup]
+2026-12-31T07:21:09.1238227Z ##[group]Determining the checkout info
+2026-12-31T07:21:09.1238988Z ##[endgroup]
+2026-12-31T07:21:09.1242448Z [command]/usr/bin/git sparse-checkout disable
+2026-12-31T07:21:09.1291959Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-31T07:21:09.1310994Z ##[group]Checking out the ref
+2026-12-31T07:21:09.1313656Z [command]/usr/bin/git checkout --progress --force a269764f9ca0b2db4984e5acebf743bfb9ace9cf
+2026-12-31T07:21:09.3793240Z Note: switching to 'a269764f9ca0b2db4984e5acebf743bfb9ace9cf'.
+2026-12-31T07:21:09.3793502Z 
+2026-12-31T07:21:09.3793787Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-31T07:21:09.3794311Z changes and commit them, and you can discard any commits you make in this
+2026-12-31T07:21:09.3794717Z state without impacting any branches by switching back to a branch.
+2026-12-31T07:21:09.3795196Z 
+2026-12-31T07:21:09.3795373Z If you want to create a new branch to retain commits you create, you may
+2026-12-31T07:21:09.3795901Z do so (now or later) by using -c with the switch command. Example:
+2026-12-31T07:21:09.3796203Z 
+2026-12-31T07:21:09.3796312Z   git switch -c <new-branch-name>
+2026-12-31T07:21:09.3796511Z 
+2026-12-31T07:21:09.3796677Z Or undo this operation with:
+2026-12-31T07:21:09.3796817Z 
+2026-12-31T07:21:09.3796931Z   git switch -
+2026-12-31T07:21:09.3797040Z 
+2026-12-31T07:21:09.3797246Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-31T07:21:09.3797533Z 
+2026-12-31T07:21:09.3797759Z HEAD is now at a269764f Merge origin/dev into metric-contracts; regenerate counters, mirrors and versions
+2026-12-31T07:21:09.3815401Z ##[endgroup]
+2026-12-31T07:21:09.3875875Z [command]/usr/bin/git log -1 --format=%H
+2026-12-31T07:21:09.3878528Z a269764f9ca0b2db4984e5acebf743bfb9ace9cf
+2026-12-31T07:21:09.4034503Z ##[group]Run actions/setup-python@v5
+2026-12-31T07:21:09.4034793Z with:
+2026-12-31T07:21:09.4035202Z   python-version: 3.11
+2026-12-31T07:21:09.4035422Z   check-latest: false
+2026-12-31T07:21:09.4037477Z   token: ***
+2026-12-31T07:21:09.4037698Z   update-environment: true
+2026-12-31T07:21:09.4037970Z   allow-prereleases: false
+2026-12-31T07:21:09.4038214Z   freethreaded: false
+2026-12-31T07:21:09.4038423Z ##[endgroup]
+2026-12-31T07:21:09.4973087Z ##[group]Installed versions
+2026-12-31T07:21:09.8313370Z (node:2314) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-31T07:21:09.8316826Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-31T07:21:09.8317296Z Successfully set up CPython (3.11.18)
+2026-12-31T07:21:09.8318051Z ##[endgroup]
+2026-12-31T07:21:09.8395938Z ##[group]Run python -m pip install --upgrade pip
+2026-12-31T07:21:09.8396307Z [36;1mpython -m pip install --upgrade pip[0m
+2026-12-31T07:21:09.8396656Z [36;1mpip install yamllint==1.35.1 check-jsonschema==0.28.4 safety==3.2.4[0m
+2026-12-31T07:21:09.8397041Z [36;1mpip install -r requirements-dev.txt[0m
+2026-12-31T07:21:09.9069952Z shell: /usr/bin/bash -e {0}
+2026-12-31T07:21:09.9070394Z env:
+2026-12-31T07:21:09.9070678Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:09.9071109Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-31T07:21:09.9071491Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:09.9071826Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:09.9072202Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:09.9072549Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-31T07:21:09.9072843Z ##[endgroup]
+2026-12-31T07:21:13.9572354Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (26.3.1)
+2026-12-31T07:21:14.9262692Z Collecting yamllint==1.35.1
+2026-12-31T07:21:14.9668110Z   Downloading yamllint-1.35.1-py3-none-any.whl.metadata (4.2 kB)
+2026-12-31T07:21:14.9891955Z Collecting check-jsonschema==0.28.4
+2026-12-31T07:21:14.9993043Z   Downloading check_jsonschema-0.28.4-py3-none-any.whl.metadata (3.0 kB)
+2026-12-31T07:21:15.0211833Z Collecting safety==3.2.4
+2026-12-31T07:21:15.0313926Z   Downloading safety-3.2.4-py3-none-any.whl.metadata (35 kB)
+2026-12-31T07:21:15.0498425Z Collecting pathspec>=0.5.3 (from yamllint==1.35.1)
+2026-12-31T07:21:15.0585384Z   Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+2026-12-31T07:21:15.1050901Z Collecting pyyaml (from yamllint==1.35.1)
+2026-12-31T07:21:15.1138259Z   Downloading pyyaml-6.0.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+2026-12-31T07:21:15.1874412Z Collecting ruamel.yaml==0.18.6 (from check-jsonschema==0.28.4)
+2026-12-31T07:21:15.1959782Z   Downloading ruamel.yaml-0.18.6-py3-none-any.whl.metadata (23 kB)
+2026-12-31T07:21:15.2152699Z Collecting jsonschema<5.0,>=4.18.0 (from check-jsonschema==0.28.4)
+2026-12-31T07:21:15.2273612Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+2026-12-31T07:21:15.2666535Z Collecting regress>=0.4.0 (from check-jsonschema==0.28.4)
+2026-12-31T07:21:15.2769553Z   Downloading regress-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.1 kB)
+2026-12-31T07:21:15.2983046Z Collecting requests<3.0 (from check-jsonschema==0.28.4)
+2026-12-31T07:21:15.3069145Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+2026-12-31T07:21:15.3225823Z Collecting click<9,>=8 (from check-jsonschema==0.28.4)
+2026-12-31T07:21:15.3311068Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+2026-12-31T07:21:15.3335436Z Requirement already satisfied: setuptools>=65.5.1 in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (from safety==3.2.4) (79.0.1)
+2026-12-31T07:21:15.3506583Z Collecting urllib3>=1.26.5 (from safety==3.2.4)
+2026-12-31T07:21:15.3592884Z   Downloading urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+2026-12-31T07:21:15.3748867Z Collecting packaging>=21.0 (from safety==3.2.4)
+2026-12-31T07:21:15.3837782Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-31T07:21:15.3980735Z Collecting dparse>=0.6.4b0 (from safety==3.2.4)
+2026-12-31T07:21:15.4065405Z   Downloading dparse-0.6.4-py3-none-any.whl.metadata (5.5 kB)
+2026-12-31T07:21:15.4216759Z Collecting jinja2>=3.1.0 (from safety==3.2.4)
+2026-12-31T07:21:15.4302033Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+2026-12-31T07:21:15.4522100Z Collecting marshmallow>=3.15.0 (from safety==3.2.4)
+2026-12-31T07:21:15.4606610Z   Downloading marshmallow-4.4.0-py3-none-any.whl.metadata (6.8 kB)
+2026-12-31T07:21:15.4770388Z Collecting Authlib>=1.2.0 (from safety==3.2.4)
+2026-12-31T07:21:15.4855176Z   Downloading authlib-1.10.0-py3-none-any.whl.metadata (11 kB)
+2026-12-31T07:21:15.5106895Z Collecting rich (from safety==3.2.4)
+2026-12-31T07:21:15.5192402Z   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+2026-12-31T07:21:15.5394236Z Collecting typer (from safety==3.2.4)
+2026-12-31T07:21:15.5479246Z   Downloading typer-0.35.0-py3-none-any.whl.metadata (16 kB)
+2026-12-31T07:21:15.6114534Z Collecting pydantic>=1.10.12 (from safety==3.2.4)
+2026-12-31T07:21:15.6201036Z   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+2026-12-31T07:21:15.6480868Z Collecting safety-schemas>=0.0.2 (from safety==3.2.4)
+2026-12-31T07:21:15.6592567Z   Downloading safety_schemas-0.0.22-py3-none-any.whl.metadata (1.1 kB)
+2026-12-31T07:21:15.6764148Z Collecting typing-extensions>=4.7.1 (from safety==3.2.4)
+2026-12-31T07:21:15.6855984Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-31T07:21:15.7178192Z Collecting filelock~=3.12.2 (from safety==3.2.4)
+2026-12-31T07:21:15.7279064Z   Downloading filelock-3.12.4-py3-none-any.whl.metadata (2.8 kB)
+2026-12-31T07:21:15.7538035Z Collecting ruamel.yaml.clib>=0.2.7 (from ruamel.yaml==0.18.6->check-jsonschema==0.28.4)
+2026-12-31T07:21:15.7621792Z   Downloading ruamel_yaml_clib-0.2.15-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (3.5 kB)
+2026-12-31T07:21:15.7792661Z Collecting attrs>=22.2.0 (from jsonschema<5.0,>=4.18.0->check-jsonschema==0.28.4)
+2026-12-31T07:21:15.7888980Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+2026-12-31T07:21:15.8031630Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema<5.0,>=4.18.0->check-jsonschema==0.28.4)
+2026-12-31T07:21:15.8120872Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+2026-12-31T07:21:15.8291762Z Collecting referencing>=0.28.4 (from jsonschema<5.0,>=4.18.0->check-jsonschema==0.28.4)
+2026-12-31T07:21:15.8376757Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+2026-12-31T07:21:15.9842327Z Collecting rpds-py>=0.25.0 (from jsonschema<5.0,>=4.18.0->check-jsonschema==0.28.4)
+2026-12-31T07:21:15.9925467Z   Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+2026-12-31T07:21:16.0827883Z Collecting charset_normalizer<4,>=2 (from requests<3.0->check-jsonschema==0.28.4)
+2026-12-31T07:21:16.0919395Z   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+2026-12-31T07:21:16.1083836Z Collecting idna<4,>=2.5 (from requests<3.0->check-jsonschema==0.28.4)
+2026-12-31T07:21:16.1165616Z   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+2026-12-31T07:21:16.1338627Z Collecting certifi>=2023.5.7 (from requests<3.0->check-jsonschema==0.28.4)
+2026-12-31T07:21:16.1425173Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-12-31T07:21:16.2485694Z Collecting cryptography>=45.0.1 (from Authlib>=1.2.0->safety==3.2.4)
+2026-12-31T07:21:16.2569715Z   Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+2026-12-31T07:21:16.2723844Z Collecting joserfc>=1.6.8 (from Authlib>=1.2.0->safety==3.2.4)
+2026-12-31T07:21:16.2807251Z   Downloading joserfc-1.8.0-py3-none-any.whl.metadata (3.1 kB)
+2026-12-31T07:21:16.3407826Z Collecting cffi>=2.0.0 (from cryptography>=45.0.1->Authlib>=1.2.0->safety==3.2.4)
+2026-12-31T07:21:16.3495117Z   Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+2026-12-31T07:21:16.3625424Z Collecting pycparser (from cffi>=2.0.0->cryptography>=45.0.1->Authlib>=1.2.0->safety==3.2.4)
+2026-12-31T07:21:16.3706682Z   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+2026-12-31T07:21:16.4069597Z Collecting MarkupSafe>=2.0 (from jinja2>=3.1.0->safety==3.2.4)
+2026-12-31T07:21:16.4155975Z   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+2026-12-31T07:21:16.4306728Z Collecting annotated-types>=0.6.0 (from pydantic>=1.10.12->safety==3.2.4)
+2026-12-31T07:21:16.4394334Z   Downloading annotated_types-0.9.0-py3-none-any.whl.metadata (15 kB)
+2026-12-31T07:21:16.8447560Z Collecting pydantic-core==2.50.5 (from pydantic>=1.10.12->safety==3.2.4)
+2026-12-31T07:21:16.8537981Z   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+2026-12-31T07:21:16.8672532Z Collecting typing-inspection>=0.4.4 (from pydantic>=1.10.12->safety==3.2.4)
+2026-12-31T07:21:16.8759693Z   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+2026-12-31T07:21:16.8984258Z Collecting markdown-it-py>=2.2.0 (from rich->safety==3.2.4)
+2026-12-31T07:21:16.9072375Z   Downloading markdown_it_py-4.4.0-py3-none-any.whl.metadata (8.1 kB)
+2026-12-31T07:21:16.9249862Z Collecting pygments<3.0.0,>=2.13.0 (from rich->safety==3.2.4)
+2026-12-31T07:21:16.9337543Z   Downloading pygments-2.21.1-py3-none-any.whl.metadata (2.5 kB)
+2026-12-31T07:21:16.9469683Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich->safety==3.2.4)
+2026-12-31T07:21:16.9558021Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+2026-12-31T07:21:16.9711200Z Collecting shellingham>=1.3.0 (from typer->safety==3.2.4)
+2026-12-31T07:21:16.9809109Z   Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+2026-12-31T07:21:16.9940360Z Collecting annotated-doc>=0.0.2 (from typer->safety==3.2.4)
+2026-12-31T07:21:17.0032749Z   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+2026-12-31T07:21:17.0245329Z Downloading yamllint-1.35.1-py3-none-any.whl (66 kB)
+2026-12-31T07:21:17.0349435Z Downloading check_jsonschema-0.28.4-py3-none-any.whl (218 kB)
+2026-12-31T07:21:17.0504493Z Downloading safety-3.2.4-py3-none-any.whl (147 kB)
+2026-12-31T07:21:17.0656425Z Downloading ruamel.yaml-0.18.6-py3-none-any.whl (117 kB)
+2026-12-31T07:21:17.0756880Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+2026-12-31T07:21:17.0867279Z Downloading filelock-3.12.4-py3-none-any.whl (11 kB)
+2026-12-31T07:21:17.0965813Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+2026-12-31T07:21:17.1067254Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+2026-12-31T07:21:17.1221229Z Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+2026-12-31T07:21:17.1342316Z Downloading idna-3.22-py3-none-any.whl (70 kB)
+2026-12-31T07:21:17.1439816Z Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+2026-12-31T07:21:17.1542706Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+2026-12-31T07:21:17.1643347Z Downloading authlib-1.10.0-py3-none-any.whl (395 kB)
+2026-12-31T07:21:17.1767126Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-12-31T07:21:17.1869586Z Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl (4.9 MB)
+2026-12-31T07:21:17.2194009Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 161.9 MB/s  0:00:00
+2026-12-31T07:21:17.2278946Z Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (217 kB)
+2026-12-31T07:21:17.2386772Z Downloading dparse-0.6.4-py3-none-any.whl (11 kB)
+2026-12-31T07:21:17.2482999Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+2026-12-31T07:21:17.2602577Z Downloading joserfc-1.8.0-py3-none-any.whl (73 kB)
+2026-12-31T07:21:17.2701877Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+2026-12-31T07:21:17.2827103Z Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+2026-12-31T07:21:17.2926817Z Downloading marshmallow-4.4.0-py3-none-any.whl (53 kB)
+2026-12-31T07:21:17.3023885Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-31T07:21:17.3123415Z Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+2026-12-31T07:21:17.3250582Z Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+2026-12-31T07:21:17.3384041Z Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+2026-12-31T07:21:17.3464819Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 303.1 MB/s  0:00:00
+2026-12-31T07:21:17.3582550Z Downloading annotated_types-0.9.0-py3-none-any.whl (13 kB)
+2026-12-31T07:21:17.3685613Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+2026-12-31T07:21:17.3796201Z Downloading regress-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (590 kB)
+2026-12-31T07:21:17.3828713Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 590.7/590.7 kB 155.6 MB/s  0:00:00
+2026-12-31T07:21:17.3918916Z Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (375 kB)
+2026-12-31T07:21:17.4023435Z Downloading ruamel_yaml_clib-0.2.15-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (777 kB)
+2026-12-31T07:21:17.4063153Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 777.6/777.6 kB 216.9 MB/s  0:00:00
+2026-12-31T07:21:17.4191788Z Downloading safety_schemas-0.0.22-py3-none-any.whl (41 kB)
+2026-12-31T07:21:17.4293152Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-31T07:21:17.4395622Z Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+2026-12-31T07:21:17.4497018Z Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+2026-12-31T07:21:17.4601640Z Downloading pyyaml-6.0.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+2026-12-31T07:21:17.4644957Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.8/828.8 kB 189.9 MB/s  0:00:00
+2026-12-31T07:21:17.4731349Z Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+2026-12-31T07:21:17.4893132Z Downloading pygments-2.21.1-py3-none-any.whl (1.3 MB)
+2026-12-31T07:21:17.4949305Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 237.6 MB/s  0:00:00
+2026-12-31T07:21:17.5040088Z Downloading markdown_it_py-4.4.0-py3-none-any.whl (100 kB)
+2026-12-31T07:21:17.5146142Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+2026-12-31T07:21:17.5241463Z Downloading typer-0.35.0-py3-none-any.whl (127 kB)
+2026-12-31T07:21:17.5340568Z Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+2026-12-31T07:21:17.5439534Z Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+2026-12-31T07:21:17.6581383Z Installing collected packages: urllib3, typing-extensions, shellingham, ruamel.yaml.clib, rpds-py, regress, pyyaml, pygments, pycparser, pathspec, packaging, mdurl, marshmallow, MarkupSafe, idna, filelock, click, charset_normalizer, certifi, attrs, annotated-types, annotated-doc, yamllint, typing-inspection, ruamel.yaml, requests, referencing, pydantic-core, markdown-it-py, jinja2, dparse, cffi, rich, pydantic, jsonschema-specifications, cryptography, typer, safety-schemas, jsonschema, joserfc, check-jsonschema, Authlib, safety
+2026-12-31T07:21:19.4832224Z 
+2026-12-31T07:21:19.4847429Z Successfully installed Authlib-1.10.0 MarkupSafe-3.0.4 annotated-doc-0.0.7 annotated-types-0.9.0 attrs-26.1.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 check-jsonschema-0.28.4 click-8.5.1 cryptography-51.0.1 dparse-0.6.4 filelock-3.12.4 idna-3.22 jinja2-3.1.6 joserfc-1.8.0 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 markdown-it-py-4.4.0 marshmallow-4.4.0 mdurl-0.1.2 packaging-26.4 pathspec-1.1.1 pycparser-3.12 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.1 pyyaml-6.0.5 referencing-0.37.0 regress-2026.9.1 requests-2.34.2 rich-15.0.0 rpds-py-2026.9.1 ruamel.yaml-0.18.6 ruamel.yaml.clib-0.2.15 safety-3.2.4 safety-schemas-0.0.22 shellingham-1.5.4 typer-0.35.0 typing-extensions-4.16.0 typing-inspection-0.4.5 urllib3-2.8.1 yamllint-1.35.1
+2026-12-31T07:21:19.8300863Z Collecting pytest<9.0,>=8.0 (from -r requirements-dev.txt (line 1))
+2026-12-31T07:21:19.8631416Z   Downloading pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
+2026-12-31T07:21:19.8771048Z Collecting iniconfig>=1 (from pytest<9.0,>=8.0->-r requirements-dev.txt (line 1))
+2026-12-31T07:21:19.8871175Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+2026-12-31T07:21:19.8889828Z Requirement already satisfied: packaging>=20 in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (from pytest<9.0,>=8.0->-r requirements-dev.txt (line 1)) (26.4)
+2026-12-31T07:21:19.9008066Z Collecting pluggy<2,>=1.5 (from pytest<9.0,>=8.0->-r requirements-dev.txt (line 1))
+2026-12-31T07:21:19.9093241Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+2026-12-31T07:21:19.9115204Z Requirement already satisfied: pygments>=2.7.2 in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (from pytest<9.0,>=8.0->-r requirements-dev.txt (line 1)) (2.21.1)
+2026-12-31T07:21:19.9219547Z Downloading pytest-8.4.2-py3-none-any.whl (365 kB)
+2026-12-31T07:21:19.9536463Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+2026-12-31T07:21:19.9631841Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+2026-12-31T07:21:20.0058225Z Installing collected packages: pluggy, iniconfig, pytest
+2026-12-31T07:21:20.1960519Z 
+2026-12-31T07:21:20.1973154Z Successfully installed iniconfig-2.3.1 pluggy-1.7.0 pytest-8.4.2
+2026-12-31T07:21:20.2536611Z ##[group]Run actions/setup-node@v4
+2026-12-31T07:21:20.2536880Z with:
+2026-12-31T07:21:20.2537098Z   node-version: 20
+2026-12-31T07:21:20.2537326Z   always-auth: false
+2026-12-31T07:21:20.2537601Z   check-latest: false
+2026-12-31T07:21:20.2539651Z   token: ***
+2026-12-31T07:21:20.2539917Z env:
+2026-12-31T07:21:20.2540180Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:20.2540573Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-31T07:21:20.2540953Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:20.2541420Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:20.2541764Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:20.2542143Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-31T07:21:20.2542453Z ##[endgroup]
+2026-12-31T07:21:20.4583056Z Attempting to download 20...
+2026-12-31T07:21:20.4663516Z (node:2403) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-31T07:21:20.4664551Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-31T07:21:21.0945408Z Acquiring 20.20.2 - x64 from https://github.com/actions/node-versions/releases/download/20.20.2-23521894959/node-20.20.2-linux-x64.tar.gz
+2026-12-31T07:21:21.4869706Z Extracting ...
+2026-12-31T07:21:21.4951420Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/a31275f5-e1ef-45cd-82a6-48f1ac3966b5 -f /home/runner/work/_temp/1d638f4b-d272-4179-b539-07898e8a756c
+2026-12-31T07:21:21.9840935Z Adding to the cache ...
+2026-12-31T07:21:22.8668830Z ##[group]Environment details
+2026-12-31T07:21:23.3593195Z node: v20.20.2
+2026-12-31T07:21:23.3593587Z npm: 10.8.2
+2026-12-31T07:21:23.3593878Z yarn: 1.22.22
+2026-12-31T07:21:23.3594487Z ##[endgroup]
+2026-12-31T07:21:23.3713034Z ##[group]Run # yamllint cannot properly parse JavaScript template literals in YAML
+2026-12-31T07:21:23.3713548Z [36;1m# yamllint cannot properly parse JavaScript template literals in YAML[0m
+2026-12-31T07:21:23.3713996Z [36;1m# Skip pr-issue-auto-close.yml which contains complex template strings[0m
+2026-12-31T07:21:23.3714655Z [36;1mfind .github/workflows -name "*.yml" ! -name "pr-issue-auto-close.yml" -exec yamllint -d '{extends: default, rules: {line-length: {max: 160}}}' {} +[0m
+2026-12-31T07:21:23.3742677Z shell: /usr/bin/bash -e {0}
+2026-12-31T07:21:23.3742966Z env:
+2026-12-31T07:21:23.3743290Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:23.3743691Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-31T07:21:23.3744062Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:23.3744414Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:23.3745008Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:23.3745413Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-31T07:21:23.3745695Z ##[endgroup]
+2026-12-31T07:21:23.6063634Z ##[group].github/workflows/ci-quality-gate.yml
+2026-12-31T07:21:23.6085353Z ##[warning]101:65 [comments] too few spaces before comment
+2026-12-31T07:21:23.6093741Z ##[warning]101:66 [comments] missing starting space in comment
+2026-12-31T07:21:23.6095955Z ##[warning]116:65 [comments] too few spaces before comment
+2026-12-31T07:21:23.6097862Z ##[warning]116:66 [comments] missing starting space in comment
+2026-12-31T07:21:23.6098973Z ##[endgroup]
+2026-12-31T07:21:23.6099284Z 
+2026-12-31T07:21:23.6099662Z ##[group].github/workflows/docs-preview.yml
+2026-12-31T07:21:23.6101021Z ##[warning]1:1 [document-start] missing document start "---"
+2026-12-31T07:21:23.6103089Z ##[warning]5:1 [truthy] truthy value should be one of [false, true]
+2026-12-31T07:21:23.6104360Z ##[endgroup]
+2026-12-31T07:21:23.6104548Z 
+2026-12-31T07:21:23.6105156Z ##[group].github/workflows/claude.yml
+2026-12-31T07:21:23.6106312Z ##[warning]1:1 [document-start] missing document start "---"
+2026-12-31T07:21:23.6108246Z ##[warning]3:1 [truthy] truthy value should be one of [false, true]
+2026-12-31T07:21:23.6110146Z ##[warning]26:21 [comments] too few spaces before comment
+2026-12-31T07:21:23.6111300Z ##[endgroup]
+2026-12-31T07:21:23.6111457Z 
+2026-12-31T07:21:23.6111912Z ##[group].github/workflows/sync-codex-skills.yml
+2026-12-31T07:21:23.6113017Z ##[warning]4:1 [truthy] truthy value should be one of [false, true]
+2026-12-31T07:21:23.6114313Z ##[endgroup]
+2026-12-31T07:21:23.6114479Z 
+2026-12-31T07:21:23.6115019Z ##[group].github/workflows/enforce-pr-target.yml
+2026-12-31T07:21:23.6116459Z ##[warning]4:1 [truthy] truthy value should be one of [false, true]
+2026-12-31T07:21:23.6117686Z ##[endgroup]
+2026-12-31T07:21:23.6117862Z 
+2026-12-31T07:21:23.6118252Z ##[group].github/workflows/traffic-snapshot.yml
+2026-12-31T07:21:23.6119344Z ##[warning]1:1 [document-start] missing document start "---"
+2026-12-31T07:21:23.6121073Z ##[warning]10:1 [truthy] truthy value should be one of [false, true]
+2026-12-31T07:21:23.6122232Z ##[endgroup]
+2026-12-31T07:21:23.6122401Z 
+2026-12-31T07:21:23.6122786Z ##[group].github/workflows/static.yml
+2026-12-31T07:21:23.6124021Z ##[warning]1:1 [document-start] missing document start "---"
+2026-12-31T07:21:23.6126003Z ##[warning]3:1 [truthy] truthy value should be one of [false, true]
+2026-12-31T07:21:23.6127185Z ##[endgroup]
+2026-12-31T07:21:23.6127398Z 
+2026-12-31T07:21:23.6127859Z ##[group].github/workflows/hero-sync.yml
+2026-12-31T07:21:23.6128985Z ##[warning]1:1 [document-start] missing document start "---"
+2026-12-31T07:21:23.6130807Z ##[warning]10:1 [truthy] truthy value should be one of [false, true]
+2026-12-31T07:21:23.6132095Z ##[endgroup]
+2026-12-31T07:21:23.6132328Z 
+2026-12-31T07:21:23.6191759Z ##[group]Run # Exclude pr-issue-auto-close.yml (complex JS template literals cause parsing errors)
+2026-12-31T07:21:23.6192347Z [36;1m# Exclude pr-issue-auto-close.yml (complex JS template literals cause parsing errors)[0m
+2026-12-31T07:21:23.6192844Z [36;1m# Exclude smart-sync.yml (uses projects_v2_item event not yet in official schema)[0m
+2026-12-31T07:21:23.6193242Z [36;1mfind .github/workflows -name "*.yml" \[0m
+2026-12-31T07:21:23.6193542Z [36;1m  ! -name "pr-issue-auto-close.yml" \[0m
+2026-12-31T07:21:23.6193811Z [36;1m  ! -name "smart-sync.yml" \[0m
+2026-12-31T07:21:23.6194183Z [36;1m  -exec check-jsonschema --builtin-schema github-workflows {} + || true[0m
+2026-12-31T07:21:23.6218308Z shell: /usr/bin/bash -e {0}
+2026-12-31T07:21:23.6218567Z env:
+2026-12-31T07:21:23.6218903Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:23.6219315Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-31T07:21:23.6219784Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:23.6220131Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:23.6220457Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:23.6220838Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-31T07:21:23.6221143Z ##[endgroup]
+2026-12-31T07:21:23.9751792Z ok -- validation done
+2026-12-31T07:21:24.0014323Z ##[group]Run # Derived from the tree, not hand-listed. The hand-written list was
+2026-12-31T07:21:24.0014774Z [36;1m# Derived from the tree, not hand-listed. The hand-written list was[0m
+2026-12-31T07:21:24.0015369Z [36;1m# incomplete twice (8 post-v2.7 domains, then agent-launcher with 20[0m
+2026-12-31T07:21:24.0015814Z [36;1m# files), and compileall exits 0 on a path it cannot list, so a stale[0m
+2026-12-31T07:21:24.0016204Z [36;1m# entry silences this gate instead of failing it. An empty list is[0m
+2026-12-31T07:21:24.0016601Z [36;1m# equally silent: compileall with no arguments compiles sys.path.[0m
+2026-12-31T07:21:24.0017012Z [36;1mset -- $(git ls-files '*.py' | cut -d/ -f1 | sort -u)[0m
+2026-12-31T07:21:24.0017319Z [36;1mif [ "$#" -eq 0 ]; then[0m
+2026-12-31T07:21:24.0017727Z [36;1m  echo "::error::no tracked Python files found — refusing to run a gate that would check nothing"[0m
+2026-12-31T07:21:24.0018106Z [36;1m  exit 1[0m
+2026-12-31T07:21:24.0018395Z [36;1mfi[0m
+2026-12-31T07:21:24.0018620Z [36;1mecho "Checking $# domain(s): $*"[0m
+2026-12-31T07:21:24.0018945Z [36;1mpython -m compileall -q "$@"[0m
+2026-12-31T07:21:24.0044337Z shell: /usr/bin/bash -e {0}
+2026-12-31T07:21:24.0044585Z env:
+2026-12-31T07:21:24.0044963Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:24.0045402Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-31T07:21:24.0045878Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:24.0046212Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:24.0046569Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:24.0046908Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-31T07:21:24.0047208Z ##[endgroup]
+2026-12-31T07:21:24.0128946Z Checking 20 domain(s): agent-launcher business-growth business-operations c-level-advisor commercial compliance-os engineering engineering-team finance markdown-html marketing marketing-skill product-team productivity project-management ra-qm-team research research-ops scripts video
+2026-12-31T07:21:25.3970583Z ##[group]Run python scripts/check_plugin_json.py --all
+2026-12-31T07:21:25.3970966Z [36;1mpython scripts/check_plugin_json.py --all[0m
+2026-12-31T07:21:25.3999586Z shell: /usr/bin/bash -e {0}
+2026-12-31T07:21:25.3999985Z env:
+2026-12-31T07:21:25.4000269Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:25.4000673Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-31T07:21:25.4001098Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:25.4001447Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:25.4001791Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:25.4002146Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-31T07:21:25.4002444Z ##[endgroup]
+2026-12-31T07:21:25.4579247Z OK   agent-launcher/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4579857Z OK   business-growth/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4580358Z OK   business-growth/support-ops/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4580770Z OK   business-operations/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4581157Z OK   c-level-advisor/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4581555Z OK   c-level-advisor/arquiteto-de-empresa/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4582057Z OK   c-level-advisor/chief-ai-officer-advisor/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4582579Z OK   c-level-advisor/chief-customer-officer-advisor/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4583098Z OK   c-level-advisor/chief-data-officer-advisor/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4583572Z OK   c-level-advisor/executive-mentor/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4584006Z OK   c-level-advisor/general-counsel-advisor/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4584450Z OK   c-level-advisor/vpe-advisor/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4585001Z OK   c-level-agents/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4585458Z OK   commercial/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4585810Z OK   compliance-os/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4586147Z OK   engineering-team/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4586546Z OK   engineering-team/a11y-audit/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4587006Z OK   engineering-team/google-workspace-cli/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4587459Z OK   engineering-team/playwright-pro/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4588004Z OK   engineering-team/self-improving-agent/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4588461Z OK   engineering-team/snowflake-development/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4588948Z OK   engineering/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4589353Z OK   engineering/agent-harness/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4589904Z OK   engineering/agent-memory/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4590323Z OK   engineering/agent-regression-evals/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4590737Z OK   engineering/agent-run-forensics/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4591152Z OK   engineering/agenthub/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4591572Z OK   engineering/autoresearch-agent/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4591962Z OK   engineering/behuman/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4592555Z OK   engineering/book-to-skill/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4592914Z OK   engineering/caveman/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4593322Z OK   engineering/chaos-engineering/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4593739Z OK   engineering/claude-coach/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4594132Z OK   engineering/cloud-finops/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4594496Z OK   engineering/code-tour/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4594994Z OK   engineering/coding-agent-rollout/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4595524Z OK   engineering/collab-proof/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4595924Z OK   engineering/commit-craft/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4596348Z OK   engineering/data-quality-auditor/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4596760Z OK   engineering/deep-learning-book/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4597136Z OK   engineering/demo-video/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4597546Z OK   engineering/docker-development/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4598020Z OK   engineering/feature-flags-architect/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4598433Z OK   engineering/figure-view/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4598792Z OK   engineering/grill-me/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4599160Z OK   engineering/grill-with-docs/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4599543Z OK   engineering/handoff/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4599929Z OK   engineering/helm-chart-builder/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4600363Z OK   engineering/hivemind/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4600726Z OK   engineering/human-gate/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4601094Z OK   engineering/i18n-localization/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4601504Z OK   engineering/karpathy-coder/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4601932Z OK   engineering/kubernetes-operator/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4602380Z OK   engineering/llm-cost-optimizer/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4602850Z OK   engineering/llm-wiki/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4603256Z OK   engineering/memory-engineering/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4603700Z OK   engineering/metric-contracts/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4604107Z OK   engineering/mobile-release/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4604505Z OK   engineering/prompt-governance/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4605026Z OK   engineering/readme-polish/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4605423Z OK   engineering/security-guidance/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4605859Z OK   engineering/skill-retro/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4606260Z OK   engineering/skillopt-sleep/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4606651Z OK   engineering/slo-architect/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4607154Z OK   engineering/spinning-up-deep-rl/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4607681Z OK   engineering/statistical-analyst/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4608228Z OK   engineering/terraform-patterns/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4608980Z OK   engineering/universal-scraping-architect/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4609561Z OK   engineering/workflow-builder/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4609975Z OK   engineering/write-a-skill/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4610403Z OK   engineering/zero-hallucination-coder/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4610841Z OK   finance/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4611279Z OK   finance/business-investment-advisor/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4611678Z OK   finance/month-end-close/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4612026Z OK   loop-library/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4612477Z OK   markdown-html/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4612836Z OK   marketing-skill/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4613245Z OK   marketing-skill/skills/aeo/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4613707Z OK   marketing-skill/skills/cinematic-shot-prompting/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4614184Z OK   marketing-skill/skills/source-audit/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4614623Z OK   marketing-skill/skills/youtube-full/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4615266Z OK   marketing-skill/video-content-strategist/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4615847Z OK   marketing/landing/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4616203Z OK   marketing/linkedin/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4616546Z OK   product-team/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4616950Z OK   product-team/agile-product-owner/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4617362Z OK   product-team/apple-hig-expert/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4617791Z OK   product-team/code-to-prd/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4618160Z OK   product-team/design-qa/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4618558Z OK   product-team/research-summarizer/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4618979Z OK   productivity/andreessen/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4619352Z OK   productivity/capture/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4619751Z OK   productivity/deep-work/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4620104Z OK   productivity/email/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4620461Z OK   productivity/fable-goal/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4620849Z OK   productivity/handoff/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4621257Z OK   productivity/meetings/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4621652Z OK   productivity/monetize/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4622003Z OK   productivity/reflect/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4622352Z OK   productivity/roast/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4622762Z OK   productivity/swedish-mentor/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4623217Z OK   productivity/weekly-review/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4623614Z OK   project-management/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4623976Z OK   ra-qm-team/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4624344Z OK   ra-qm-team/access-lifecycle/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4624744Z OK   ra-qm-team/cmmc-readiness/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4625314Z OK   ra-qm-team/compliance-team-eu-ai-act/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4625790Z OK   ra-qm-team/compliance-team-iso42001/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4626222Z OK   ra-qm-team/cra-readiness/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4626620Z OK   ra-qm-team/dora-readiness/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4627021Z OK   ra-qm-team/medical-device-software/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4627414Z OK   ra-qm-team/nis2-readiness/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4627854Z OK   research-ops/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4628236Z OK   research/deepread/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4628623Z OK   research/dossier/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4628969Z OK   research/grants/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4629301Z OK   research/litreview/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4629690Z OK   research/meta-research/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4630092Z OK   research/notebooklm/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4630457Z OK   research/patent/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4630787Z OK   research/pulse/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4631111Z OK   research/research/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4631471Z OK   research/syllabus/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4631868Z OK   video/.claude-plugin/plugin.json
+2026-12-31T07:21:25.4632385Z OK   .claude-plugin/marketplace.json (descriptions <= 1024 chars, names match plugin.json)
+2026-12-31T07:21:25.4632887Z OK   .agents/plugins/marketplace.json (mirrors Claude marketplace)
+2026-12-31T07:21:25.4674090Z ##[group]Run if [[ "pull_request" == "pull_request" ]]; then
+2026-12-31T07:21:25.4674569Z [36;1mif [[ "pull_request" == "pull_request" ]]; then[0m
+2026-12-31T07:21:25.4675277Z [36;1m  python3 scripts/check_plugin_versions.py --base "63af69c560892d2fe56950083ffaa99da6325c1d"[0m
+2026-12-31T07:21:25.4675815Z [36;1melse[0m
+2026-12-31T07:21:25.4676091Z [36;1m  python3 scripts/check_plugin_versions.py[0m
+2026-12-31T07:21:25.4676483Z [36;1mfi[0m
+2026-12-31T07:21:25.4701337Z shell: /usr/bin/bash -e {0}
+2026-12-31T07:21:25.4701684Z env:
+2026-12-31T07:21:25.4701997Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:25.4702380Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-31T07:21:25.4702793Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:25.4703177Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:25.4703618Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:25.4703965Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-31T07:21:25.4704273Z ##[endgroup]
+2026-12-31T07:21:25.7908153Z [bump] engineering-advanced-skills: 42 file(s) changed (e.g. engineering/.claude-plugin/plugin.json) but version 2.14.28 is not above 2.14.28 at the base
+2026-12-31T07:21:25.7908938Z 1 problem(s)
+2026-12-31T07:21:25.7949098Z ##[error]Process completed with exit code 1.
+2026-12-31T07:21:25.8149854Z ##[group]Run echo "Quality gate completed with status: failure"
+2026-12-31T07:21:25.8150413Z [36;1mecho "Quality gate completed with status: failure"[0m
+2026-12-31T07:21:25.8187307Z shell: /usr/bin/bash -e {0}
+2026-12-31T07:21:25.8187545Z env:
+2026-12-31T07:21:25.8187845Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:25.8188189Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-31T07:21:25.8188500Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:25.8188778Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:25.8189049Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-31T07:21:25.8189327Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-31T07:21:25.8189566Z ##[endgroup]
+2026-12-31T07:21:25.8230507Z Quality gate completed with status: failure
+2026-12-31T07:21:25.8298263Z Post job cleanup.
+2026-12-31T07:21:25.8913946Z [command]/usr/bin/git version
+2026-12-31T07:21:25.8938864Z git version 2.56.1
+2026-12-31T07:21:25.8962179Z Temporarily overriding HOME='/home/runner/work/_temp/b7d9edaf-5e2b-4e8a-91d9-4e5faafde829' before making global git config changes
+2026-12-31T07:21:25.8962846Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-31T07:21:25.8965829Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/claude-skills/claude-skills
+2026-12-31T07:21:25.8989817Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-31T07:21:25.9011153Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-31T07:21:25.9201132Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-31T07:21:25.9217520Z http.https://github.com/.extraheader
+2026-12-31T07:21:25.9223880Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-31T07:21:25.9245754Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-31T07:21:25.9424723Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-31T07:21:25.9444807Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-31T07:21:25.9704138Z Cleaning up orphan processes
+2026-12-31T07:21:25.9924221Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

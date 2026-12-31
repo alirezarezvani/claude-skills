@@ -78,8 +78,9 @@ Resolve variables and module inputs to real values. Write one row per database i
 ```
 
 Write one row for each Aurora instance, and three rows for a Multi-AZ DB cluster. Add
-`DBClusterIdentifier` to those rows so that they are not doubled. If a value cannot be resolved, leave
-the key out and the script lists the row as not priced.
+`DBClusterIdentifier` to those rows so that they are not doubled. The script warns when a Multi-AZ
+DB cluster has fewer than three rows, or when `MultiAZ` is not `true` or `false`. If a value
+cannot be resolved, leave the key out and the script lists the row as not priced.
 
 **From a live account.** Ask first, then run this once per region:
 

@@ -1,0 +1,15 @@
+{
+  "name": "test-impact",
+  "description": "Use before running tests on a change, or when the suite is too slow to run after every edit. Picks the test files that can reach the changed code through imports (Python, JS/TS, Go), shows why, and says run-all when it cannot be sure. Stdlib script.",
+  "version": "2.14.22",
+  "author": {
+    "name": "Alireza Rezvani",
+    "url": "https://alirezarezvani.com"
+  },
+  "homepage": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/test-impact",
+  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "skills": [
+    "./skills/test-impact"
+  ]
+}

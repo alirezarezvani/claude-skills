@@ -1,0 +1,20 @@
+{
+  "plugin": "test-impact",
+  "note": "Patterns for hooks/skill_router.py. High precision first: a missed prompt costs nothing, a wrong hint costs attention.",
+  "routes": [
+    {
+      "skill": "test-impact",
+      "why": "before running tests on a change, or when the suite is too slow to run after every edit",
+      "any": [
+        "\\b(which|what) tests?\\b.{0,30}\\b(should i|do i need to|to) run\\b",
+        "\\b(test suite|tests?)\\b.{0,30}\\b(too slow|takes (forever|too long|\\d+ ?min))\\b",
+        "\\b(only|just) (run|the) (the )?(affected|relevant|impacted) tests?\\b",
+        "\\btest (impact|selection)( analysis)?\\b"
+      ],
+      "not": [
+        "\\b(write|add|create|generate) (a |some |unit |more )?tests?\\b",
+        "\\b(load|perf(ormance)?|stress) tests?\\b"
+      ]
+    }
+  ]
+}

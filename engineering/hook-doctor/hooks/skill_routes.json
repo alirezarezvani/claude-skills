@@ -1,0 +1,18 @@
+{
+  "plugin": "hook-doctor",
+  "note": "Patterns for hooks/skill_router.py. High precision first: a missed prompt costs nothing, a wrong hint costs attention.",
+  "routes": [
+    {
+      "skill": "hook-doctor",
+      "why": "a Claude Code hook does not fire, fires on the wrong tool or its output is ignored",
+      "any": [
+        "\\bhooks?\\b.{0,40}\\b(not (firing|running|triggering|working)|doesn'?t (fire|run|trigger|work)|never (fires|runs|triggers)|isn'?t (firing|running|triggering|working)|ignored|silently)\\b",
+        "\\b(pretooluse|posttooluse|userpromptsubmit|sessionstart|stop|notification) hooks?\\b.{0,60}\\b(not|never|doesn'?t|isn'?t|wrong|broken|ignored)\\b",
+        "\\b(settings\\.json|hooks\\.json)\\b.{0,40}\\bhooks?\\b.{0,40}\\b(not|never|broken|wrong|invalid|debug)\\b"
+      ],
+      "not": [
+        "\\b(react|git|webhook|web hook|wordpress|usestate|useeffect|husky|pre-commit)\\b"
+      ]
+    }
+  ]
+}

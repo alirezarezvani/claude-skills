@@ -1,5 +1,16 @@
 # Incident Severity Classification Matrix
 
+## Contents
+
+- [Overview](#overview)
+- [Severity Levels](#severity-levels)
+- [Classification Guidelines](#classification-guidelines)
+- [Decision Tree](#decision-tree)
+- [Examples](#examples)
+- [Escalation Triggers](#escalation-triggers)
+- [Communication Templates](#communication-templates)
+- [Review and Updates](#review-and-updates)
+
 ## Overview
 
 This document defines the severity classification system used for incident response. The classification determines response requirements, escalation paths, and communication frequency.

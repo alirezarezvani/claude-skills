@@ -1,5 +1,17 @@
 # Applied-Domain Weaving — The Search-Quality Multiplier
 
+## Contents
+
+- [The Core Insight](#the-core-insight)
+- [Concrete Examples by Discipline](#concrete-examples-by-discipline)
+- [Why This Works](#why-this-works)
+- [How to Identify the Applied Domain](#how-to-identify-the-applied-domain)
+- [When to Skip Applied-Domain Weaving](#when-to-skip-applied-domain-weaving)
+- [Operational Pattern](#operational-pattern)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist](#operational-checklist)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **why does the syllabus skill always weave the applied domain into Consensus queries, and what makes a generic search produce thin results?**
 
 ## The Core Insight

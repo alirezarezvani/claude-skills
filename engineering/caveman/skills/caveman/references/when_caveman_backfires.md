@@ -1,5 +1,15 @@
 # When Caveman Backfires
 
+## Contents
+
+- [Matt Pocock's Auto-Clarity Exception (Verbatim)](#matt-pococks-auto-clarity-exception-verbatim)
+- [The Five Failure Modes](#the-five-failure-modes)
+- [Less-Obvious Backfire Cases](#less-obvious-backfire-cases)
+- [Detection Patterns (How `caveman_lint.py` Helps)](#detection-patterns-how-cavemanlintpy-helps)
+- [Resuming Caveman After Exception](#resuming-caveman-after-exception)
+- [Tooling Recommendation](#tooling-recommendation)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **when should caveman mode NOT be used, and what are the failure modes?**
 
 Pair with `scripts/caveman_lint.py` — the linter detects exception-zone markers and softens its verdict accordingly.

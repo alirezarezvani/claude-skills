@@ -1,5 +1,11 @@
 # Packaging Anti-Patterns
 
+## Contents
+
+- [The seven anti-patterns](#the-seven-anti-patterns)
+- [Authoritative sources](#authoritative-sources)
+- [How this skill uses the references](#how-this-skill-uses-the-references)
+
 Reference for `packaging_designer.py`. The anti-pattern detectors in the tool implement the
 flags below. This document is the source-of-truth for *why* each pattern is harmful.
 

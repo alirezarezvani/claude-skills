@@ -1,5 +1,15 @@
 # Internal Linking Playbook
 
+## Contents
+
+- [The Three Goals of Internal Linking](#the-three-goals-of-internal-linking)
+- [Linking Architecture Patterns](#linking-architecture-patterns)
+- [Anchor Text Strategy](#anchor-text-strategy)
+- [Finding Linking Opportunities](#finding-linking-opportunities)
+- [Orphan Page Recovery](#orphan-page-recovery)
+- [Internal Link Audit Checklist](#internal-link-audit-checklist)
+- [Common Patterns That Fail](#common-patterns-that-fail)
+
 Patterns for building an internal link structure that distributes equity intelligently and reinforces topical authority.
 
 ---

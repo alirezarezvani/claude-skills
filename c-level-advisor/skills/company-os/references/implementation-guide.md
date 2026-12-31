@@ -1,5 +1,15 @@
 # Company Operating System — 90-Day Implementation Guide
 
+## Contents
+
+- [Before You Start](#before-you-start)
+- [Week 1–2: Accountability Chart + Scorecard](#week-12-accountability-chart--scorecard)
+- [Week 3–4: Meeting Pulse (Start With L10)](#week-34-meeting-pulse-start-with-l10)
+- [Week 5–8: Rocks and Quarterly Planning](#week-58-rocks-and-quarterly-planning)
+- [Week 9–12: Issue Resolution Mastery + Communication Cadence](#week-912-issue-resolution-mastery--communication-cadence)
+- [Post-90 Days: Refinement and Optimization](#post-90-days-refinement-and-optimization)
+- [Implementation Anti-Patterns](#implementation-anti-patterns)
+
 Don't implement everything at once. The fastest path to failure is trying to launch the full operating system in week one. Build incrementally. Let the team experience wins before adding complexity.
 
 ---

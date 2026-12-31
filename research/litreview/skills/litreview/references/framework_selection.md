@@ -1,5 +1,18 @@
 # Framework Selection — PICO, SPIDER, Decomposition, Hybrid
 
+## Contents
+
+- [The Core Claim](#the-core-claim)
+- [PICO (default)](#pico-default)
+- [SPIDER (social / qualitative)](#spider-social--qualitative)
+- [Decomposition (technology / engineering)](#decomposition-technology--engineering)
+- [Hybrid (cross-cutting)](#hybrid-cross-cutting)
+- [The Framework Recommender Heuristic](#the-framework-recommender-heuristic)
+- [When the User Says "You Pick"](#when-the-user-says-you-pick)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist](#operational-checklist)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **which literature-review framework does litreview pick for a given research question, and how does each map sub-areas to search queries?**
 
 Pair with `scripts/framework_recommender.py` for the deterministic heuristic.

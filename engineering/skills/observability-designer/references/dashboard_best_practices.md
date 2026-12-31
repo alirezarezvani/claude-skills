@@ -1,5 +1,21 @@
 # Dashboard Best Practices: Design for Insight and Action
 
+## Contents
+
+- [Introduction](#introduction)
+- [Design Principles](#design-principles)
+- [Dashboard Archetypes](#dashboard-archetypes)
+- [Layout Patterns](#layout-patterns)
+- [Effective Panel Design](#effective-panel-design)
+- [Color and Visualization Best Practices](#color-and-visualization-best-practices)
+- [Time Range Strategy](#time-range-strategy)
+- [Interactive Features](#interactive-features)
+- [Performance Optimization](#performance-optimization)
+- [Accessibility](#accessibility)
+- [Testing and Validation](#testing-and-validation)
+- [Maintenance and Governance](#maintenance-and-governance)
+- [Advanced Patterns](#advanced-patterns)
+
 ## Introduction
 
 A well-designed dashboard is like a good story - it guides you through the data with purpose and clarity. This guide provides practical patterns for creating dashboards that inform decisions and enable quick troubleshooting.

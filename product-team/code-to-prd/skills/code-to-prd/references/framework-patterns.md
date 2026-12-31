@@ -1,5 +1,21 @@
 # Framework-Specific Patterns
 
+## Contents
+
+- [React (CRA / Vite)](#react-cra--vite)
+- [Next.js (App Router)](#nextjs-app-router)
+- [Next.js (Pages Router)](#nextjs-pages-router)
+- [Vue 3](#vue-3)
+- [Nuxt 3](#nuxt-3)
+- [Angular](#angular)
+- [Svelte / SvelteKit](#svelte--sveltekit)
+- [NestJS](#nestjs)
+- [Express / Fastify](#express--fastify)
+- [Django](#django)
+- [Django REST Framework (DRF)](#django-rest-framework-drf)
+- [FastAPI](#fastapi)
+- [Common Patterns Across Frameworks](#common-patterns-across-frameworks)
+
 Quick reference for identifying routes, components, state, and APIs across frontend and backend frameworks.
 
 ## React (CRA / Vite)

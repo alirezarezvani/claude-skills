@@ -1,5 +1,14 @@
 # Technical Debt Prioritization Framework
 
+## Contents
+
+- [Introduction](#introduction)
+- [Core Principles](#core-principles)
+- [Prioritization Frameworks](#prioritization-frameworks)
+- [Multi-Framework Approach](#multi-framework-approach)
+- [Implementation Guidelines](#implementation-guidelines)
+- [Stakeholder Communication](#stakeholder-communication)
+
 ## Introduction
 
 Technical debt prioritization is a critical capability that separates high-performing engineering teams from those struggling with maintenance burden. This framework provides multiple approaches to systematically prioritize technical debt based on business value, risk, effort, and strategic alignment.

@@ -1,5 +1,16 @@
 # Marketing Prompt Templates
 
+## Contents
+
+- [1) Ad Copy Variants — `ad_copy_shortform`](#1-ad-copy-variants--adcopyshortform)
+- [2) Email Campaign Sequence — `email_campaign_writer`](#2-email-campaign-sequence--emailcampaignwriter)
+- [3) Social Media Post Set — `social_post_repurposer`](#3-social-media-post-set--socialpostrepurposer)
+- [4) Landing Page Section Copy — `landing_section_writer`](#4-landing-page-section-copy--landingsectionwriter)
+- [5) SEO Title + Meta Description — `seo_meta_writer`](#5-seo-title--meta-description--seometawriter)
+- [6) Brand-Voice Content Rewrite — `brand_voice_rewriter`](#6-brand-voice-content-rewrite--brandvoicerewriter)
+- [7) Generic Building Blocks](#7-generic-building-blocks)
+- [Citations (6 sources)](#citations-6-sources)
+
 Production-ready prompt templates for the marketing use cases this skill promises: ad copy, email campaigns, social media, landing pages, and SEO metadata. Each template is written to be testable with `scripts/prompt_tester.py` — explicit output format, explicit constraints, explicit exclusions — and versionable with `scripts/prompt_versioner.py` under the semantic name given.
 
 Design principles behind every template (see citations): role + goal up front, output schema explicit, constraints as bullets not prose, variables in `{{double_braces}}`, and a forbidden-content clause so `must_not_contain` checks have something to enforce.

@@ -1,5 +1,14 @@
 # Google Workspace CLI Troubleshooting
 
+## Contents
+
+- [Installation Issues](#installation-issues)
+- [Authentication Errors](#authentication-errors)
+- [API Errors](#api-errors)
+- [Output Parsing Issues](#output-parsing-issues)
+- [Platform-Specific Issues](#platform-specific-issues)
+- [Getting Help](#getting-help)
+
 Common errors, fixes, and platform-specific guidance for the `gws` CLI ([github.com/googleworkspace/cli](https://github.com/googleworkspace/cli)).
 
 > **Verify against your installed version.** `gws` is pre-v1.0 and generates its command surface dynamically from Google's Discovery Service. Confirm any `gws` command below with `gws --help` / `gws auth --help` before relying on it.

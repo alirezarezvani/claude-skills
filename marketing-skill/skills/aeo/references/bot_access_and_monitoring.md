@@ -1,5 +1,11 @@
 # Bot Access + AI Citation Monitoring
 
+## Contents
+
+- [Part 1: Bot Access](#part-1-bot-access)
+- [Part 2: Monitoring](#part-2-monitoring)
+- [Citations (6 sources)](#citations-6-sources)
+
 This reference answers two operational decisions: **can AI crawlers reach your content at all**, and **how do you know when you're being cited (or losing citations)?**
 
 Bot access is the prerequisite for every other AEO investment — perfect E-E-A-T and schema mean nothing if the crawler is blocked. Monitoring closes the loop: AEO is non-deterministic, so you iterate on evidence, not assumptions.

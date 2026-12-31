@@ -1,5 +1,17 @@
 # Subject-Type Source Matrix — Person / Company / Nonprofit / Gov
 
+## Contents
+
+- [The Core Frame](#the-core-frame)
+- [Person](#person)
+- [Company](#company)
+- [Nonprofit](#nonprofit)
+- [Government Org](#government-org)
+- [BYOK MCP Enhancement](#byok-mcp-enhancement)
+- [Sequential vs Parallel Discipline](#sequential-vs-parallel-discipline)
+- [Degradation Strategy](#degradation-strategy)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **given the subject type (Q2), what sources does the dossier query in what order?**
 
 ## The Core Frame

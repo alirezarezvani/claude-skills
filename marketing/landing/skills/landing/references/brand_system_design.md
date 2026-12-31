@@ -1,5 +1,17 @@
 # Brand System Design — Color Theory, WCAG, Algorithmic Derivation
 
+## Contents
+
+- [The Default Palette (Dark Navy + Teal)](#the-default-palette-dark-navy--teal)
+- [Override Strategy](#override-strategy)
+- [Algorithmic Derivation (When Only Partial Override)](#algorithmic-derivation-when-only-partial-override)
+- [WCAG Contrast Requirements](#wcag-contrast-requirements)
+- [Component-Specific Color Rules](#component-specific-color-rules)
+- [Why These Rules](#why-these-rules)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist (Per Generation)](#operational-checklist-per-generation)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **how does the landing skill produce a coherent brand palette from minimal user input (default OR partial override) while meeting WCAG accessibility minimums?**
 
 Pair with `scripts/brand_palette_validator.py` for the deterministic implementation.

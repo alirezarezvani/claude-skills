@@ -1,5 +1,14 @@
 # Citation Formats Quick Reference
 
+## Contents
+
+- [APA 7 (American Psychological Association)](#apa-7-american-psychological-association)
+- [IEEE (Institute of Electrical and Electronics Engineers)](#ieee-institute-of-electrical-and-electronics-engineers)
+- [Chicago (Notes-Bibliography)](#chicago-notes-bibliography)
+- [Harvard](#harvard)
+- [MLA 9 (Modern Language Association)](#mla-9-modern-language-association)
+- [Quick Decision Guide](#quick-decision-guide)
+
 ## APA 7 (American Psychological Association)
 
 Default format for social sciences, business, and product research.

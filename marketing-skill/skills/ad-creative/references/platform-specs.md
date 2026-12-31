@@ -1,5 +1,15 @@
 # Platform Specs — Ad Copy Character Limits and Format Requirements
 
+## Contents
+
+- [Google Ads](#google-ads)
+- [Meta (Facebook & Instagram)](#meta-facebook--instagram)
+- [LinkedIn](#linkedin)
+- [Twitter/X](#twitterx)
+- [TikTok](#tiktok)
+- [Common Rejection Triggers (All Platforms)](#common-rejection-triggers-all-platforms)
+- [Platform Comparison — Which Platform for Which Creative?](#platform-comparison--which-platform-for-which-creative)
+
 Full specifications for each major ad platform. Use this when generating or validating ad copy.
 
 ---

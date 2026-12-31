@@ -1,5 +1,18 @@
 # Cognitive Bias Canon — 5 Biases + Recognition Cues
 
+## Contents
+
+- [The Core Frame](#the-core-frame)
+- [The 5 Biases](#the-5-biases)
+- [1. Confirmation Bias](#1-confirmation-bias)
+- [2. Sunk Cost Fallacy](#2-sunk-cost-fallacy)
+- [3. Anchoring](#3-anchoring)
+- [4. Complexity Bias](#4-complexity-bias)
+- [5. Recency Bias](#5-recency-bias)
+- [When Multiple Biases Are Detected](#when-multiple-biases-are-detected)
+- [Operational Checklist (Per Reflection)](#operational-checklist-per-reflection)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **which 5 cognitive biases does the reflect skill check for, and how does each manifest in conversation patterns?**
 
 ## The Core Frame

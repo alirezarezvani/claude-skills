@@ -1,5 +1,14 @@
 # Cash Management Reference
 
+## Contents
+
+- [1. Cash Flow Management](#1-cash-flow-management)
+- [2. Treasury and Banking Strategy](#2-treasury-and-banking-strategy)
+- [3. AR/AP Optimization](#3-arap-optimization)
+- [4. Runway Extension Tactics](#4-runway-extension-tactics)
+- [5. When to Cut vs When to Invest](#5-when-to-cut-vs-when-to-invest)
+- [Key Formulas](#key-formulas)
+
 Cash is the oxygen of a startup. You can be unprofitable for years. You cannot be out of cash for a day.
 
 ---

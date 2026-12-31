@@ -1,5 +1,18 @@
 # Evidence Artefact Reuse Index — Which Evidence Type Satisfies Most Controls Across Frameworks
 
+## Contents
+
+- [Methodology](#methodology)
+- [The Top-Tier Artefacts (Build These First)](#the-top-tier-artefacts-build-these-first)
+- [High-Leverage Artefacts (Build Next)](#high-leverage-artefacts-build-next)
+- [Mid-Leverage Artefacts](#mid-leverage-artefacts)
+- [Low-Leverage (Framework-Specific) Artefacts](#low-leverage-framework-specific-artefacts)
+- [Reuse-Leverage Operational Pattern](#reuse-leverage-operational-pattern)
+- [Common Mistakes (Anti-Patterns)](#common-mistakes-anti-patterns)
+- [Evidence Freshness Discipline](#evidence-freshness-discipline)
+- [Anti-Reuse Patterns to Avoid](#anti-reuse-patterns-to-avoid)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **which evidence artefacts have the highest reuse leverage across the 12 supported frameworks, and what's the priority order for building them in a multi-framework programme?**
 
 Pair with `scripts/evidence_pool_generator.py` for the operational catalogue. This document is the empirically-derived ranking + reasoning.

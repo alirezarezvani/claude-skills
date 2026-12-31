@@ -1,5 +1,17 @@
 # Compliance OS — The Meta-Framework Pattern
 
+## Contents
+
+- [The Problem Compliance OS Solves](#the-problem-compliance-os-solves)
+- [The Four Operations](#the-four-operations)
+- [When to Use Compliance OS](#when-to-use-compliance-os)
+- [What Compliance OS Is NOT](#what-compliance-os-is-not)
+- [Roles and Ownership](#roles-and-ownership)
+- [The Integrated Management System Pattern](#the-integrated-management-system-pattern)
+- [How Compliance OS Relates to Sectoral Programs](#how-compliance-os-relates-to-sectoral-programs)
+- [Anti-Patterns to Avoid](#anti-patterns-to-avoid)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **when do we orchestrate frameworks vs run them separately, and what does the meta-framework architecture look like?**
 
 ## The Problem Compliance OS Solves

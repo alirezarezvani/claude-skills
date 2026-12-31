@@ -1,5 +1,18 @@
 # Policy Anti-Patterns
 
+## Contents
+
+- [AP-1: Precedent sets policy — "Maria approved 28% on Acme last Q"](#ap-1-precedent-sets-policy--maria-approved-28-on-acme-last-q)
+- [AP-2: No data backing for discount bands](#ap-2-no-data-backing-for-discount-bands)
+- [AP-3: No compensating commitments required for exception discount](#ap-3-no-compensating-commitments-required-for-exception-discount)
+- [AP-4: Approver tiers misaligned with margin floor](#ap-4-approver-tiers-misaligned-with-margin-floor)
+- [AP-5: No audit trail for exceptions](#ap-5-no-audit-trail-for-exceptions)
+- [AP-6: Cliff edges at round-number ARR thresholds](#ap-6-cliff-edges-at-round-number-arr-thresholds)
+- [AP-7: "Strategic value" undefined → catch-all for any discount](#ap-7-strategic-value-undefined--catch-all-for-any-discount)
+- [AP-8: No quarterly policy review based on win-rate data](#ap-8-no-quarterly-policy-review-based-on-win-rate-data)
+- [Synthesis: the 8 anti-patterns and where they're caught](#synthesis-the-8-anti-patterns-and-where-theyre-caught)
+- [Sources (8)](#sources-8)
+
 Eight named anti-patterns that the commercial-policy skill is built to prevent. Each is observed in the wild (with sourced studies), each has a concrete countermeasure encoded in the skill's tools, and each maps to a lint rule or a forcing question.
 
 The unifying claim: **discount policy drifts by mechanism, not by malice.** The job of the skill is to make the drift mechanism visible so leadership can decide whether to accept it.

@@ -1,5 +1,17 @@
 # Helm Chart Patterns Reference
 
+## Contents
+
+- [Standard Chart Structure](#standard-chart-structure)
+- [_helpers.tpl — Standard Helpers](#helperstpl--standard-helpers)
+- [Deployment Patterns](#deployment-patterns)
+- [Conditional Resource Patterns](#conditional-resource-patterns)
+- [PodDisruptionBudget](#poddisruptionbudget)
+- [Test Connection Template](#test-connection-template)
+- [NOTES.txt Pattern](#notestxt-pattern)
+- [Dependency Management](#dependency-management)
+- [Troubleshooting Checklist](#troubleshooting-checklist)
+
 ## Standard Chart Structure
 
 ### Minimal Production Chart

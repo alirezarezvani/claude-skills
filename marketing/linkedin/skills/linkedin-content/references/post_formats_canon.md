@@ -1,5 +1,14 @@
 # Post Formats Canon — what each native format is good at
 
+## Contents
+
+- [The nine native formats](#the-nine-native-formats)
+- [Choosing](#choosing)
+- [The carousel trap](#the-carousel-trap)
+- [Video captions are not optional](#video-captions-are-not-optional)
+- [Cross-format sequencing](#cross-format-sequencing)
+- [Sources](#sources)
+
 Format is usually chosen by fashion. "Carousels are working right now" is the
 single most common reason a person makes a carousel, and it is why most carousels
 are a text post cut into slides.

@@ -1,5 +1,17 @@
 # Bounded Autonomy Rules
 
+## Contents
+
+- [The Core Principle](#the-core-principle)
+- [Decision Matrix](#decision-matrix)
+- [Ambiguity Scoring](#ambiguity-scoring)
+- [Scope Creep Detection](#scope-creep-detection)
+- [Breaking Change Identification](#breaking-change-identification)
+- [Security Implication Checklist](#security-implication-checklist)
+- [Escalation Templates](#escalation-templates)
+- [Quick Reference Card](#quick-reference-card)
+- [Anti-Patterns in Autonomy](#anti-patterns-in-autonomy)
+
 Decision framework for when an agent (human or AI) should stop and ask vs. continue working autonomously during spec-driven development.
 
 ---

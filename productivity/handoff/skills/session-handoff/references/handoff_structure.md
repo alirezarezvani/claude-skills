@@ -1,5 +1,15 @@
 # Handoff Structure — Five Sections, One Template
 
+## Contents
+
+- [1. Goal of next session](#1-goal-of-next-session)
+- [2. State of play](#2-state-of-play)
+- [3. Open decisions](#3-open-decisions)
+- [4. Skills to use](#4-skills-to-use)
+- [5. Artifacts](#5-artifacts)
+- [Worked example](#worked-example)
+- [Sources](#sources)
+
 The handoff doc has exactly five sections. Use these headers verbatim — the SessionStart hook and downstream tooling expect them.
 
 ## 1. Goal of next session

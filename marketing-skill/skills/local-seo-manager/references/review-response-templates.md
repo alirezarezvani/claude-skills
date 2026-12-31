@@ -1,5 +1,13 @@
 # Review Response Templates — Local Service Businesses
 
+## Contents
+
+- [Positive Reviews (4-5 Stars)](#positive-reviews-4-5-stars)
+- [Neutral Reviews (3 Stars)](#neutral-reviews-3-stars)
+- [Negative Reviews (1-2 Stars)](#negative-reviews-1-2-stars)
+- [Review Request Templates](#review-request-templates)
+- [Quick-Reference: Response Length by Star Rating](#quick-reference-response-length-by-star-rating)
+
 Templates for responding to Google reviews. Personalize before sending — Google's systems detect copy-paste responses and reduce their ranking value.
 
 **Rules:**

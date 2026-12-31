@@ -1,5 +1,15 @@
 # Competitive Data Collection Guide
 
+## Contents
+
+- [Overview](#overview)
+- [Public Data Sources](#public-data-sources)
+- [Data Points to Collect Per Competitor](#data-points-to-collect-per-competitor)
+- [Ethical Guidelines](#ethical-guidelines)
+- [Update Cadence Recommendations](#update-cadence-recommendations)
+- [Collection Workflow](#collection-workflow)
+- [Tools for Automation](#tools-for-automation)
+
 ## Overview
 
 This guide outlines systematic approaches for gathering competitive intelligence from publicly available sources. All methods described here are ethical and rely on information that competitors have made publicly accessible.

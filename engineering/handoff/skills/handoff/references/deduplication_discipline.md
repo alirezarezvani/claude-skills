@@ -1,5 +1,16 @@
 # Deduplication Discipline for Handoffs
 
+## Contents
+
+- [Matt Pocock's Non-Negotiable Rule](#matt-pococks-non-negotiable-rule)
+- [Why Duplication Is Bad](#why-duplication-is-bad)
+- [Five Categories of Common Duplication (How `artifact_deduplicator.py` Detects)](#five-categories-of-common-duplication-how-artifactdeduplicatorpy-detects)
+- [What's NOT Duplication](#whats-not-duplication)
+- [The "Could the Next Agent Find This Themselves?" Test](#the-could-the-next-agent-find-this-themselves-test)
+- [How `artifact_deduplicator.py` Helps](#how-artifactdeduplicatorpy-helps)
+- [Anti-Patterns](#anti-patterns)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what counts as duplication, and how do we replace it with a reference?**
 
 Pair with `scripts/artifact_deduplicator.py` for automated detection.

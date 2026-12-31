@@ -1,5 +1,16 @@
 # Engineering Hiring Funnel — The Decision: "Where is our hiring funnel leaking, and what do we fix?"
 
+## Contents
+
+- [The Trap](#the-trap)
+- [The 7-Stage Funnel](#the-7-stage-funnel)
+- [Common Leakage Points](#common-leakage-points)
+- [Pipeline Volume Math](#pipeline-volume-math)
+- [Time-to-Fill Discipline](#time-to-fill-discipline)
+- [Technical Interview Design](#technical-interview-design)
+- [Cost-per-Hire](#cost-per-hire)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **at which stage is our hiring funnel underperforming, what's the typical fix, and how much top-of-funnel volume do we need?**
 
 Pair with `scripts/eng_hiring_funnel_calculator.py` for automation.

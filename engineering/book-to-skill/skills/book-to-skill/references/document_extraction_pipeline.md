@@ -1,5 +1,16 @@
 # Document Extraction Pipeline
 
+## Contents
+
+- [1. Extractor chains](#1-extractor-chains)
+- [2. Why `pdftotext -layout` before the Python parsers](#2-why-pdftotext--layout-before-the-python-parsers)
+- [3. Chapter detection](#3-chapter-detection)
+- [4. Token estimation](#4-token-estimation)
+- [5. Security: invisible Unicode](#5-security-invisible-unicode)
+- [6. Security: XML entity expansion in DOCX](#6-security-xml-entity-expansion-in-docx)
+- [7. Failure modes that look like success](#7-failure-modes-that-look-like-success)
+- [Sources](#sources)
+
 What `extract_document.py` actually does per format, which extractor wins and why, and the
 failure modes that produce text that *looks* fine and quietly ruins the conversion.
 

@@ -1,5 +1,17 @@
 # NIH Mechanism Matching — Career Stage × Scope × Prelim
 
+## Contents
+
+- [The Core Rule](#the-core-rule)
+- [Career Stage Buckets (from Q2)](#career-stage-buckets-from-q2)
+- [Project Scope Buckets (inferred or asked)](#project-scope-buckets-inferred-or-asked)
+- [Preliminary Data Buckets (from Q3)](#preliminary-data-buckets-from-q3)
+- [Matching Matrix](#matching-matrix)
+- [Critical Anti-Patterns](#critical-anti-patterns)
+- [Mechanism Reference Table (Full)](#mechanism-reference-table-full)
+- [Program Officer Recommendation (Mandatory Per Skill)](#program-officer-recommendation-mandatory-per-skill)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **given a researcher's career stage, project scope, and preliminary data status, which NIH mechanism(s) should the skill recommend?**
 
 Pair with `scripts/mechanism_matcher.py` for the deterministic implementation.

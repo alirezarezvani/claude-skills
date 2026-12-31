@@ -3998,5 +3998,27 @@
   ],
   "neg": "Write me a YouTube content strategy for the next quarter: which video topics, posting cadence and thumbnails will grow the channel.",
   "origin": "generated"
+ },
+ "engineering/metric-contracts/skills/metric-contracts": {
+  "name": "metric-contracts",
+  "plugin": "metric-contracts",
+  "pos": [
+   "Finance says October revenue was 412k and our Looker dashboard says 431k. Why don't the two numbers match? I can export both by day as CSV.",
+   "We're changing the revenue metric in our dbt semantic layer to include partially refunded orders. What does that break downstream, and do we need to version it?",
+   "Review the MetricFlow metric definitions in target/semantic_manifest.json: every metric needs an owner, and I suspect we have duplicates.",
+   "Product and marketing count active users differently and the numbers never agree. How do we get one metric definition everyone uses?"
+  ],
+  "neg": "Profile customers.csv for missing values and outliers before we train the churn model.",
+  "origin": "metric-contracts-build"
+ },
+ "business-operations/new-hire-onboarding/skills/new-hire-onboarding": {
+  "name": "new-hire-onboarding",
+  "plugin": "new-hire-onboarding",
+  "pos": [
+   "We have a new backend engineer starting on December 7, working remotely from Texas. Can you put together a preboarding checklist so their laptop, accounts and I-9 are sorted before day one?",
+   "Write a 30-60-90 day onboarding plan for the product designer who joins my team next month, with check-ins and a buddy."
+  ],
+  "neg": "Write a README and architecture tour so new engineers can find their way around this codebase.",
+  "origin": "new-hire-onboarding-build"
  }
 }

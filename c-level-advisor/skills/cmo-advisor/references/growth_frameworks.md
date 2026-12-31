@@ -1,5 +1,14 @@
 # Growth Frameworks Reference
 
+## Contents
+
+- [1. Product-Led Growth (PLG) Playbook](#1-product-led-growth-plg-playbook)
+- [2. Sales-Led Growth (SLG) Model](#2-sales-led-growth-slg-model)
+- [3. Community-Led Growth (CLG)](#3-community-led-growth-clg)
+- [4. Hybrid Growth Models](#4-hybrid-growth-models)
+- [5. Growth Loops vs. Funnels](#5-growth-loops-vs-funnels)
+- [6. When to Switch Growth Models](#6-when-to-switch-growth-models)
+
 Playbooks for PLG, sales-led, community-led, and hybrid growth models. Includes growth loops, funnel design, and guidance on when and how to switch models.
 
 ---

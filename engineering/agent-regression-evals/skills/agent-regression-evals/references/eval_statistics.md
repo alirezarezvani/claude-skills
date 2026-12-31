@@ -1,5 +1,16 @@
 # Eval statistics for agents
 
+## Contents
+
+- [1. pass@k and pass^k answer different questions](#1-passk-and-passk-answer-different-questions)
+- [2. Average within a case, then compare cases](#2-average-within-a-case-then-compare-cases)
+- [3. Pair the comparison](#3-pair-the-comparison)
+- [4. McNemar on flipped cases](#4-mcnemar-on-flipped-cases)
+- [5. Wilson intervals for a single case](#5-wilson-intervals-for-a-single-case)
+- [6. Power: how many cases you need](#6-power-how-many-cases-you-need)
+- [7. Many cases, many metrics](#7-many-cases-many-metrics)
+- [Sources](#sources)
+
 What the numbers in `flake_detector.py` and `regression_gate.py` mean, where
 each formula comes from, and the mistakes they are built to prevent.
 

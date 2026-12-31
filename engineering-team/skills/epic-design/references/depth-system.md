@@ -1,5 +1,16 @@
 # Depth System Reference
 
+## Contents
+
+- [The 6-Level Depth Table](#the-6-level-depth-table)
+- [CSS Implementation](#css-implementation)
+- [Asset Assignment Rules](#asset-assignment-rules)
+- [Compositional Hierarchy — Size Relationships Between Assets](#compositional-hierarchy--size-relationships-between-assets)
+- [Floating Loop Animation](#floating-loop-animation)
+- [Shadow Depth Enhancement](#shadow-depth-enhancement)
+- [Glow Layer Pattern (Depth 1)](#glow-layer-pattern-depth-1)
+- [HTML Scaffold Template](#html-scaffold-template)
+
 The 2.5D illusion is built entirely on a **6-level depth model**. Every element on the page belongs to exactly one depth level. Depth controls four automatic properties: parallax speed, blur, scale, and shadow intensity. Together these four signals trick the human visual system into perceiving genuine spatial depth from flat assets.
 
 ---

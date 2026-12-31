@@ -1,5 +1,16 @@
 # Frontend Engineer — Forcing-Question Library
 
+## Contents
+
+- [Q1 — "Primary user device + network condition: desktop-fiber, mobile-4G, low-end Android, or corporate-network?"](#q1--primary-user-device--network-condition-desktop-fiber-mobile-4g-low-end-android-or-corporate-network)
+- [Q2 — "What is your LCP target on the primary device? Pick a number in milliseconds."](#q2--what-is-your-lcp-target-on-the-primary-device-pick-a-number-in-milliseconds)
+- [Q3 — "Server Components (RSC), classic SPA, server-rendered (SSR), or static (SSG)? Pick and defend."](#q3--server-components-rsc-classic-spa-server-rendered-ssr-or-static-ssg-pick-and-defend)
+- [Q4 — "What is the JS bundle budget per route in KB (gzipped)?"](#q4--what-is-the-js-bundle-budget-per-route-in-kb-gzipped)
+- [Q5 — "Is the surface SEO-dependent or auth-walled?"](#q5--is-the-surface-seo-dependent-or-auth-walled)
+- [Q6 — "Where does your design system live: Figma + tokens, ad-hoc Tailwind, or a headless UI library?"](#q6--where-does-your-design-system-live-figma--tokens-ad-hoc-tailwind-or-a-headless-ui-library)
+- [Q7 — "WCAG target — AA, AAA, or best-effort? And who is the accessibility owner?"](#q7--wcag-target--aa-aaa-or-best-effort-and-who-is-the-accessibility-owner)
+- [How to use this library in a conversation](#how-to-use-this-library-in-a-conversation)
+
 **Discipline (Matt Pocock, derived from `engineering/grill-me`, MIT):** walk these one at a time. Do not skip ahead. Do not bundle. Answers must be written down. If the user cannot answer one, **that is your next investigation** — stop and surface the gap.
 
 These seven questions gate every meaningful frontend decision: framework pick, rendering model, bundle budget, design-system investment, a11y target. Each has a recommended answer with canon citation and a **kill criterion**.

@@ -1,5 +1,12 @@
 # Content Templates — Auto-Selection Guide
 
+## Contents
+
+- [Selection matrix](#selection-matrix)
+- [Template structures](#template-structures)
+- [Auto-selection logic](#auto-selection-logic)
+- [Quality checklist (applies to all templates)](#quality-checklist-applies-to-all-templates)
+
 12 content templates with selection logic. The LLM should detect topic intent and recommend the right template before writing.
 
 ## Selection matrix

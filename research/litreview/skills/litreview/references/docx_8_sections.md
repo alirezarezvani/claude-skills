@@ -1,5 +1,21 @@
 # DOCX Research Guide — 8 Sections + Technical Requirements
 
+## Contents
+
+- [The Core Frame](#the-core-frame)
+- [Section 1: Topic Overview](#section-1-topic-overview)
+- [Section 2: Start Here — Priority Reading Order](#section-2-start-here--priority-reading-order)
+- [Section 3: How the Field Got Here](#section-3-how-the-field-got-here)
+- [Section 4: Sub-area Guides](#section-4-sub-area-guides)
+- [Section 5: Key Research Groups](#section-5-key-research-groups)
+- [Section 6: Open Questions & Gaps](#section-6-open-questions--gaps)
+- [Section 7: Bibliography](#section-7-bibliography)
+- [Section 8: Audit Log](#section-8-audit-log)
+- [DOCX Technical Requirements](#docx-technical-requirements)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist](#operational-checklist)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **what are the 8 sections of the litreview research guide, and what does each contain to function as a "launching pad" for a researcher entering an unfamiliar field?**
 
 ## The Core Frame

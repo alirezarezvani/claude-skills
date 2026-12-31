@@ -1,5 +1,16 @@
 # Jira Workflows Reference
 
+## Contents
+
+- [Default Workflows](#default-workflows)
+- [Custom Workflow Design](#custom-workflow-design)
+- [Transitions](#transitions)
+- [Conditions](#conditions)
+- [Validators](#validators)
+- [Post-Functions](#post-functions)
+- [Workflow Schemes](#workflow-schemes)
+- [Best Practices](#best-practices)
+
 Comprehensive guide to Jira workflow design, transitions, conditions, validators, and post-functions.
 
 ## Default Workflows

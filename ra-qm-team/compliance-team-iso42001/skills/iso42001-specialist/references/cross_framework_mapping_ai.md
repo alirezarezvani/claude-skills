@@ -1,5 +1,13 @@
 # ISO/IEC 42001 ↔ EU AI Act ↔ NIST AI RMF ↔ ISO 23894 ↔ ISO 38507 ↔ ISO 27001 — Cross-Framework Mapping
 
+## Contents
+
+- [High-Level Framework Comparison](#high-level-framework-comparison)
+- [Clause-to-Framework Mapping (ISO 42001 lens)](#clause-to-framework-mapping-iso-42001-lens)
+- [Annex A Control → Framework Mapping (subset of highest-value mappings)](#annex-a-control--framework-mapping-subset-of-highest-value-mappings)
+- [Practical Reuse Pattern](#practical-reuse-pattern)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **for each ISO 42001 obligation, which other frameworks already cover it, and what evidence can I reuse?**
 
 The point of cross-framework mapping is to avoid duplicate work. A control implemented for ISO 27001 frequently satisfies an Annex A control of ISO 42001 with minor AI-specific overlay. The `compliance-os` orchestrator's `cross_framework_mapper.py` consumes this mapping.

@@ -1,5 +1,14 @@
 # GTM Efficiency Benchmarks
 
+## Contents
+
+- [Benchmarks by Funding Stage](#benchmarks-by-funding-stage)
+- [Industry Vertical Benchmarks](#industry-vertical-benchmarks)
+- [Efficiency Improvement Strategies](#efficiency-improvement-strategies)
+- [Metric Relationships and Trade-offs](#metric-relationships-and-trade-offs)
+- [Benchmark Data Sources](#benchmark-data-sources)
+- [Quarterly Board Reporting Template](#quarterly-board-reporting-template)
+
 SaaS benchmarks by funding stage, industry standards, and strategies for improving go-to-market efficiency.
 
 ---

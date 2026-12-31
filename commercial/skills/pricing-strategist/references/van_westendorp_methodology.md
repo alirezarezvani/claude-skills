@@ -1,5 +1,14 @@
 # Van Westendorp Price Sensitivity Meter — Methodology
 
+## Contents
+
+- [The four questions](#the-four-questions)
+- [The four intersection points](#the-four-intersection-points)
+- [Sample size discipline](#sample-size-discipline)
+- [Common misinterpretations (the high-cost ones)](#common-misinterpretations-the-high-cost-ones)
+- [Authoritative sources](#authoritative-sources)
+- [How this skill uses the methodology](#how-this-skill-uses-the-methodology)
+
 Reference for `wtp_analyzer.py`. Covers the 4 questions, the 4 intersection points,
 sample size discipline, segmentation requirements, and the most common misinterpretations.
 

@@ -1,5 +1,11 @@
 # IP Strategy & Regulatory Landscape
 
+## Contents
+
+- [Part 1: IP Strategy](#part-1-ip-strategy)
+- [Part 2: Regulatory Landscape — When to Engage Counsel](#part-2-regulatory-landscape--when-to-engage-counsel)
+- [Closing: The General Counsel's Three Rules](#closing-the-general-counsels-three-rules)
+
 The two areas where startups most often discover legal exposure after it's too late to fix cheaply: IP ownership and regulatory triggers. **Not legal advice.**
 
 ## Part 1: IP Strategy

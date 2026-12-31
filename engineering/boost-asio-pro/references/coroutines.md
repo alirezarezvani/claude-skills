@@ -1,5 +1,24 @@
 # C++20 Coroutine Style (Boost ≥ 1.77)
 
+## Contents
+
+- [Core Architecture](#core-architecture)
+- [C++20 Coroutines (Preferred Style)](#c20-coroutines-preferred-style)
+- [Error Handling in Coroutines](#error-handling-in-coroutines)
+- [Strands (Thread Safety)](#strands-thread-safety)
+- [Full-Duplex: Strand + Write Queue](#full-duplex-strand--write-queue)
+- [Timers and Timeouts](#timers-and-timeouts)
+- [Cancellation](#cancellation)
+- [TCP Server Pattern](#tcp-server-pattern)
+- [Buffers](#buffers)
+- [Resolver (DNS)](#resolver-dns)
+- [Multi-Threaded io_context](#multi-threaded-iocontext)
+- [Composed Async Operations (Custom)](#composed-async-operations-custom)
+- [Line-Based Protocols](#line-based-protocols)
+- [Length-Prefixed Binary Framing](#length-prefixed-binary-framing)
+- [Graceful Shutdown (signal_set)](#graceful-shutdown-signalset)
+- [Quick Reference](#quick-reference)
+
 The preferred style when the toolchain allows it. Read `SKILL.md` first — the rules there (write queue, buffer lifetime, version floors) apply here and are not repeated.
 
 ## Core Architecture

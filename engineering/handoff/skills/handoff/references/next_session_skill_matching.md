@@ -1,5 +1,17 @@
 # Skill Matching for the Next Session
 
+## Contents
+
+- [Matt Pocock's Implicit Rule](#matt-pococks-implicit-rule)
+- [Signal-to-Skill Mapping](#signal-to-skill-mapping)
+- [Why Pattern-Match (Not LLM)](#why-pattern-match-not-llm)
+- [Ranking Logic](#ranking-logic)
+- [When Recommender Is Wrong](#when-recommender-is-wrong)
+- [Adding New Skills to the Recommender](#adding-new-skills-to-the-recommender)
+- [The "Skills Section" Pattern in the Handoff](#the-skills-section-pattern-in-the-handoff)
+- [Anti-Patterns](#anti-patterns)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **which skills should the handoff recommend for the next session, based on what's in the handoff content?**
 
 Pair with `scripts/skill_recommender.py` for automated pattern-match recommendations.

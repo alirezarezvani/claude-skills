@@ -1,5 +1,19 @@
 # Interview Bias Mitigation Checklist
 
+## Contents
+
+- [Pre-Interview Phase](#pre-interview-phase)
+- [Interview Panel Composition](#interview-panel-composition)
+- [Interview Process Design](#interview-process-design)
+- [During the Interview](#during-the-interview)
+- [Evaluation & Scoring](#evaluation--scoring)
+- [Debrief Process](#debrief-process)
+- [Post-Interview Monitoring](#post-interview-monitoring)
+- [Bias Types to Watch For](#bias-types-to-watch-for)
+- [Emergency Bias Response Protocol](#emergency-bias-response-protocol)
+- [Legal Compliance Reminders](#legal-compliance-reminders)
+- [Training & Certification](#training--certification)
+
 This comprehensive checklist helps identify, prevent, and mitigate various forms of bias in the interview process. Use this as a systematic guide to ensure fair and equitable hiring practices.
 
 ## Pre-Interview Phase

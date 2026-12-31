@@ -4,15 +4,16 @@ Confidence: 🟢 spec or vendor documentation, 🟡 practice.
 
 ## 1. Text grows, and short strings grow most
 
-IBM's globalization guidelines, as republished by the W3C, give the size of
-translated text relative to the English source [1]: up to 10 characters 200-300%,
-11-20 180-200%, 21-30 160-180%, 31-50 140-160%, over 70 about 130%. (The 51-70 row
-reads "151-170%" in the W3C copy, which breaks the pattern; treat it as roughly
-135%.) German and Finnish run long, CJK runs short but taller. 🟢
+IBM recommends extra room for translation in U.S. English interfaces [8].
+Expressed as total space relative to the English source [1], allow 200-300%
+for up to 10 characters, 180-200% for 11-20, 160-180% for 21-30, 140-160%
+for 31-50, 131-140% for 51-70 and 130% for over 70. 🟢
 
-`pseudo_localize.py` pads by the lower bound of that growth: +100% up to 10
-characters, +80%, +60%, +40%, +35%, +30% above 70. A "Save" button that survives
-the pseudo-locale survives German.
+`pseudo_localize.py` uses +100%, +80%, +60%, +40%, +35% and +30% padding
+in those bands. For 60 plain characters it adds 21 padding characters,
+plus a space and the brackets. Check real labels too. A single German or
+Finnish compound can leave no room for a line break, and fewer characters
+can still take more space in a different script [1].
 
 Design consequences 🟡: no fixed-width buttons or tabs around text, allow two
 lines in table headers, never truncate without a tooltip or `title`, and leave
@@ -57,10 +58,11 @@ no closing `]]` = truncation; two bracket pairs in one label = concatenation;
 
 ## Sources
 
-1. W3C Internationalization, *Text size in translation* (IBM table). https://www.w3.org/International/articles/article-text-size/
+1. W3C Internationalization, *Text size in translation* (IBM table). https://www.w3.org/International/articles/article-text-size/index.en.html
 2. Android Developers, *Test your app with pseudolocales*. https://developer.android.com/guide/topics/resources/pseudolocales
 3. Microsoft Learn, *Pseudo-localization* (globalization testing). https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization
 4. W3C Internationalization, *Structural markup and right-to-left text in HTML*. https://www.w3.org/International/questions/qa-html-dir
 5. MDN Web Docs, *CSS logical properties and values*. https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_logical_properties_and_values
 6. W3C Internationalization, *Inline markup and bidirectional text in HTML*. https://www.w3.org/International/articles/inline-bidi-markup/
 7. Material Design, *Bidirectionality*. https://m2.material.io/design/usability/bidirectionality.html
+8. IBM i, *Text translation design*, Providing expansion space. https://www.ibm.com/docs/en/i/7.6.0?topic=interfaces-text-translation-design

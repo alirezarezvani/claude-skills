@@ -1,5 +1,14 @@
 # Pipeline S0.5–S4 — in detail
 
+## Contents
+
+- [S0.5 — Several interviews: batch preparation](#s05--several-interviews-batch-preparation)
+- [S1 — Transcript QA](#s1--transcript-qa)
+- [S2 — Interpretation + grounding](#s2--interpretation--grounding)
+- [S3 — Reliability council (Layer 2)](#s3--reliability-council-layer-2)
+- [S4 — Final output format](#s4--final-output-format)
+- [Sources](#sources)
+
 ## S0.5 — Several interviews: batch preparation
 `batch_prepare.py folder/` — numbers every transcript (`.txt/.docx/.srt/.vtt`) into `*_nl.txt` and writes
 `manifest.json`: interview name, path to the numbered file, line count, `role: null` (fill the role in by

@@ -1,5 +1,17 @@
 # ISO/IEC 42001 — AIMS Implementation Guide (3-Year Maturity Model)
 
+## Contents
+
+- [The 3-Year Cycle](#the-3-year-cycle)
+- [Year 1 — Establish (focus: artifacts that auditors must see)](#year-1--establish-focus-artifacts-that-auditors-must-see)
+- [Year 2 — Certify and operate](#year-2--certify-and-operate)
+- [Year 3 — Continually improve](#year-3--continually-improve)
+- [Integration With Existing ISMS (ISO 27001) and QMS (ISO 13485 / 9001)](#integration-with-existing-isms-iso-27001-and-qms-iso-13485--9001)
+- [Sequence If Starting From Zero (No Prior Management System)](#sequence-if-starting-from-zero-no-prior-management-system)
+- [Cost & Effort Benchmarks (informal, practitioner-reported)](#cost--effort-benchmarks-informal-practitioner-reported)
+- [Common Year-1 Pitfalls](#common-year-1-pitfalls)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what's the rollout sequence — what do we build in year 1 vs year 2 vs year 3, and how do we avoid recreating ISO 27001/13485 machinery?**
 
 Pair with `scripts/aims_audit_scheduler.py` to operationalize the year-by-year audit cycle.

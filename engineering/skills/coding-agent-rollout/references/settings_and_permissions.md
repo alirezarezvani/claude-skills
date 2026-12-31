@@ -1,5 +1,15 @@
 # Settings and permissions for a team
 
+## Contents
+
+- [1. Five scopes, one effective policy](#1-five-scopes-one-effective-policy)
+- [2. Permission evaluation](#2-permission-evaluation)
+- [3. Modes and the switches that disable them](#3-modes-and-the-switches-that-disable-them)
+- [4. Managed-only keys](#4-managed-only-keys)
+- [5. Secrets and telemetry from repo files](#5-secrets-and-telemetry-from-repo-files)
+- [6. Local-file hygiene](#6-local-file-hygiene)
+- [Sources](#sources)
+
 How Claude Code combines settings files, how permission rules are evaluated,
 and which keys only mean something in managed settings. Every key name here is
 checked against the official docs; `settings_linter.py` encodes the same facts.

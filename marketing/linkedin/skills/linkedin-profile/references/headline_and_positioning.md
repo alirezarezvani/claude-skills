@@ -1,5 +1,15 @@
 # Headline and Positioning — 220 characters that follow you everywhere
 
+## Contents
+
+- [The constraint](#the-constraint)
+- [The five things a headline has to do](#the-five-things-a-headline-has-to-do)
+- [Structures that work](#structures-that-work)
+- [Positioning before wording](#positioning-before-wording)
+- [Changing the headline mid-career-transition](#changing-the-headline-mid-career-transition)
+- [Testing](#testing)
+- [Sources](#sources)
+
 The headline is the only string on LinkedIn that travels with you. It rides along
 with every comment you leave in someone else's thread, every search result you
 appear in, and every connection request you send. A person may see your headline

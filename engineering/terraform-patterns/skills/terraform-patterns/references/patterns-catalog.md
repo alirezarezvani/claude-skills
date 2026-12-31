@@ -1,5 +1,17 @@
 # Terraform patterns: modules, providers, state, CI/CD, multi-cloud, OpenTofu, Infracost, import, Terragrunt
 
+## Contents
+
+- [Module Design Patterns](#module-design-patterns)
+- [Provider Configuration Patterns](#provider-configuration-patterns)
+- [State Management Decision Tree](#state-management-decision-tree)
+- [CI/CD Integration Patterns](#cicd-integration-patterns)
+- [Multi-Cloud Provider Configuration](#multi-cloud-provider-configuration)
+- [OpenTofu Compatibility](#opentofu-compatibility)
+- [Infracost Integration](#infracost-integration)
+- [Import Existing Infrastructure](#import-existing-infrastructure)
+- [Terragrunt Patterns](#terragrunt-patterns)
+
 Moved out of SKILL.md so the skill body stays short. Load the section the task needs.
 
 ## Module Design Patterns

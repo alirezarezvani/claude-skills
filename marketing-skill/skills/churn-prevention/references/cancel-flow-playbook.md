@@ -1,5 +1,12 @@
 # Cancel Flow Playbook
 
+## Contents
+
+- [The Cancel Flow Decision Tree](#the-cancel-flow-decision-tree)
+- [Stage-by-Stage Templates](#stage-by-stage-templates)
+- [Cancel Flow Audit Scorecard](#cancel-flow-audit-scorecard)
+- [Platform Implementation Notes](#platform-implementation-notes)
+
 Complete reference for designing, building, and auditing cancel flows.
 
 ---

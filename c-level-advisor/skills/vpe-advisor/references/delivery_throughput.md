@@ -1,5 +1,14 @@
 # Delivery Throughput — The Decision: "Are we shipping at the right speed, and where does work wait?"
 
+## Contents
+
+- [The DORA 4 Metrics](#the-dora-4-metrics)
+- [Bottleneck Identification](#bottleneck-identification)
+- [The 4 Common Anti-Patterns](#the-4-common-anti-patterns)
+- [What to Fix First](#what-to-fix-first)
+- [Operating Discipline](#operating-discipline)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what are our DORA 4 metrics, where is the bottleneck, and what do we fix first?**
 
 Pair with `scripts/delivery_throughput_analyzer.py` for automation.

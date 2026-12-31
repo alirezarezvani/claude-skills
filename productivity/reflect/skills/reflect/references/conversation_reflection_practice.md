@@ -1,5 +1,18 @@
 # Conversation Reflection Practice — Schön's Discipline Applied
 
+## Contents
+
+- [The Core Frame](#the-core-frame)
+- [Why Re-Read Full Conversation (Not Just Recent)](#why-re-read-full-conversation-not-just-recent)
+- [The 5-Dimension Framework Origin](#the-5-dimension-framework-origin)
+- [Reflection-in-Action vs Reflection-on-Action](#reflection-in-action-vs-reflection-on-action)
+- [Why Closing Recommendation Is Mandatory](#why-closing-recommendation-is-mandatory)
+- [When NOT to Reflect](#when-not-to-reflect)
+- [The Honest-Output Discipline Connection](#the-honest-output-discipline-connection)
+- [Operational Patterns](#operational-patterns)
+- [Anti-Patterns from Reflective Practice Literature](#anti-patterns-from-reflective-practice-literature)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **what theoretical foundation grounds the reflect skill's discipline of re-reading the full conversation, running structured analysis, and ending with a directional recommendation?**
 
 ## The Core Frame

@@ -1,5 +1,12 @@
 # Public ETF Comparators Snapshot
 
+## Contents
+
+- [At-a-glance](#at-a-glance)
+- [Per-comparator notes](#per-comparator-notes)
+- [Volatility and worst drop](#volatility-and-worst-drop)
+- [Provenance](#provenance)
+
 Trailing total returns and expense ratios for the eight public-market
 comparators `05-benchmark-returns.md` uses to give each private deal type a
 liquid, net-of-fee hurdle. Two of the eight (SPY, VTI) are broad-equity

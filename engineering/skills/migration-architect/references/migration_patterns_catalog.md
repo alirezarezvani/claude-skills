@@ -1,5 +1,17 @@
 # Migration Patterns Catalog
 
+## Contents
+
+- [Overview](#overview)
+- [Database Migration Patterns](#database-migration-patterns)
+- [Service Migration Patterns](#service-migration-patterns)
+- [Infrastructure Migration Patterns](#infrastructure-migration-patterns)
+- [Feature Flag Patterns](#feature-flag-patterns)
+- [Migration Anti-Patterns](#migration-anti-patterns)
+- [Pattern Selection Matrix](#pattern-selection-matrix)
+- [Success Metrics](#success-metrics)
+- [Lessons Learned](#lessons-learned)
+
 ## Overview
 
 This catalog provides detailed descriptions of proven migration patterns, their use cases, implementation guidelines, and best practices. Each pattern includes code examples, diagrams, and lessons learned from real-world implementations.

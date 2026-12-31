@@ -1,5 +1,13 @@
 # Enforcement Patterns
 
+## Contents
+
+- [Level 1 — Passive (read-only)](#level-1--passive-read-only)
+- [Level 2 — Active review (on demand)](#level-2--active-review-on-demand)
+- [Level 3 — Automated gate (hook)](#level-3--automated-gate-hook)
+- [Level 4 — CI integration](#level-4--ci-integration)
+- [Team adoption](#team-adoption)
+
 How to wire the Karpathy principles into your workflow so they're enforced, not just documented.
 
 ## Level 1 — Passive (read-only)

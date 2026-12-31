@@ -1,5 +1,17 @@
 # Outreach Ethics and Benchmarks — what the numbers say, and what they cost
 
+## Contents
+
+- [The benchmarks, with a correction](#the-benchmarks-with-a-correction)
+- [The character caps](#the-character-caps)
+- [The person-specific line](#the-person-specific-line)
+- [Phrases to delete](#phrases-to-delete)
+- [Volume, and what actually triggers restrictions](#volume-and-what-actually-triggers-restrictions)
+- [Follow-up](#follow-up)
+- [The order that actually works](#the-order-that-actually-works)
+- [When outreach is the wrong channel](#when-outreach-is-the-wrong-channel)
+- [Sources](#sources)
+
 Cold outreach on LinkedIn works and is widely hated, and both facts have the same
 cause: it is cheap to send and expensive to receive. The volume that makes it
 economically attractive is the volume that makes it spam, and the platform

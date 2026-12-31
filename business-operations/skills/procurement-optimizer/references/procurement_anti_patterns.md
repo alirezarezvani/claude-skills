@@ -1,5 +1,20 @@
 # Procurement Anti-Patterns
 
+## Contents
+
+- [Sources (≥ 7)](#sources--7)
+- [Anti-pattern 1: Consolidate to single-source for a tier-1 critical category](#anti-pattern-1-consolidate-to-single-source-for-a-tier-1-critical-category)
+- [Anti-pattern 2: Categorize by vendor name, not by what's purchased](#anti-pattern-2-categorize-by-vendor-name-not-by-whats-purchased)
+- [Anti-pattern 3: Ignore renewal-date clustering](#anti-pattern-3-ignore-renewal-date-clustering)
+- [Anti-pattern 4: Approve-by-default for sub-$5k spend (death by a thousand SaaS)](#anti-pattern-4-approve-by-default-for-sub-5k-spend-death-by-a-thousand-saas)
+- [Anti-pattern 5: No quarterly renewal review (annual is too slow)](#anti-pattern-5-no-quarterly-renewal-review-annual-is-too-slow)
+- [Anti-pattern 6: Rationalize without measuring switching cost](#anti-pattern-6-rationalize-without-measuring-switching-cost)
+- [Anti-pattern 7: Consolidate based on price alone, ignoring integration debt](#anti-pattern-7-consolidate-based-on-price-alone-ignoring-integration-debt)
+- [Anti-pattern 8: Treat shadow IT spend as marketing's (or any other department's) problem](#anti-pattern-8-treat-shadow-it-spend-as-marketings-or-any-other-departments-problem)
+- [Anti-pattern 9: Negotiate without a BATNA (Best Alternative To Negotiated Agreement)](#anti-pattern-9-negotiate-without-a-batna-best-alternative-to-negotiated-agreement)
+- [Anti-pattern 10: Skip the offboarding checklist when consolidating](#anti-pattern-10-skip-the-offboarding-checklist-when-consolidating)
+- [How this skill defends against the anti-patterns](#how-this-skill-defends-against-the-anti-patterns)
+
 A field guide to the most common procurement mistakes — drawn from A.T. Kearney's maverick-spend research, IACCM/WorldCC contract studies, McKinsey's category strategy commentary, Hackett purchasing-cycle research, BCG's supplier-consolidation post-mortems, Spend Matters' analyses of failed rationalization initiatives, and ISM (Institute for Supply Management) procurement maturity studies.
 
 Use this file before running any tool. Most "spend audits" produce a beautiful slide deck that triggers a consolidation initiative that destroys 30-50% of the theoretical savings. Read these first.

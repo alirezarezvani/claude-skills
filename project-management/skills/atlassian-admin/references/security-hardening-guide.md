@@ -1,5 +1,17 @@
 # Atlassian Cloud Security Hardening Guide
 
+## Contents
+
+- [Overview](#overview)
+- [Identity & Authentication](#identity--authentication)
+- [Access Controls](#access-controls)
+- [Audit & Monitoring](#audit--monitoring)
+- [Data Protection](#data-protection)
+- [Mobile Device Management](#mobile-device-management)
+- [Third-Party App Security](#third-party-app-security)
+- [Compliance Documentation](#compliance-documentation)
+- [Hardening Schedule](#hardening-schedule)
+
 ## Overview
 
 This guide provides a comprehensive security hardening checklist for Atlassian Cloud products (Jira, Confluence, Bitbucket). It covers identity management, access controls, data protection, and monitoring practices aligned with enterprise security standards.

@@ -1,5 +1,12 @@
 # Knowledge Base File Contract (Write Perspective)
 
+## Contents
+
+- [The 7 Files at `${WORKSPACE}/Email/`](#the-7-files-at-workspaceemail)
+- [File Specs (Write Side)](#file-specs-write-side)
+- [Validation](#validation)
+- [Why This Contract Matters](#why-this-contract-matters)
+
 This reference answers exactly one decision: **what 7 files must `inbox-setup` produce, in what structure, so that `inbox-triage` can read them without ambiguity?**
 
 This is the integration boundary between the paired skills. Any drift breaks the pair. PR #657's cross-skill consistency audit verified that the 7 KB filenames align verbatim between the two megaprompts; this reference is the canonical write-side spec. A mirror lives at `inbox-triage/references/kb_file_contract.md` (read perspective).

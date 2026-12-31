@@ -1,5 +1,14 @@
 # Session Handoff Format
 
+## Contents
+
+- [Where it lives](#where-it-lives)
+- [Structure](#structure)
+- [Field-by-field rules](#field-by-field-rules)
+- [Handoff Lifecycle](#handoff-lifecycle)
+- [Quality Bar](#quality-bar)
+- [Anti-patterns](#anti-patterns)
+
 The handoff block is the most important part of a TC for AI continuity. When a session expires, the next session reads this block to resume work cleanly without re-deriving context.
 
 ## Where it lives

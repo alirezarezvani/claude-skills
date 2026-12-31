@@ -1,5 +1,18 @@
 # Attack taxonomy
 
+## Contents
+
+- [1. Latency](#1-latency)
+- [2. Error injection](#2-error-injection)
+- [3. Resource exhaustion](#3-resource-exhaustion)
+- [4. Network partition](#4-network-partition)
+- [5. Dependency failure](#5-dependency-failure)
+- [6. Time skew](#6-time-skew)
+- [7. Infrastructure (kill instance / pod / container)](#7-infrastructure-kill-instance--pod--container)
+- [Choosing an attack](#choosing-an-attack)
+- [Combining attacks](#combining-attacks)
+- [Severity ladder](#severity-ladder)
+
 7 categories of fault injection. Each tests a different system property. Pick the one whose failure mode matches your hypothesis.
 
 ## 1. Latency

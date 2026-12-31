@@ -1,5 +1,16 @@
 # Chunking Strategies Comparison
 
+## Contents
+
+- [Executive Summary](#executive-summary)
+- [Strategies Analyzed](#strategies-analyzed)
+- [Comparative Analysis](#comparative-analysis)
+- [Domain-Specific Recommendations](#domain-specific-recommendations)
+- [Implementation Guidelines](#implementation-guidelines)
+- [Evaluation Framework](#evaluation-framework)
+- [Cost-Benefit Analysis](#cost-benefit-analysis)
+- [Conclusion](#conclusion)
+
 ## Executive Summary
 
 Document chunking is the foundation of effective RAG systems. This analysis compares five primary chunking strategies across key metrics including semantic coherence, boundary quality, processing speed, and implementation complexity.

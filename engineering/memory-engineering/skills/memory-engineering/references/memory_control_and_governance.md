@@ -1,5 +1,16 @@
 # Memory Control and Governance — who controls what it keeps
 
+## Contents
+
+- [1. A wrong memory does not fail once](#1-a-wrong-memory-does-not-fail-once)
+- [2. Memory as files — the deliberately boring move](#2-memory-as-files--the-deliberately-boring-move)
+- [3. Scope, audit, rollback](#3-scope-audit-rollback)
+- [4. Reported outcomes — read the label](#4-reported-outcomes--read-the-label)
+- [5. Memory poisoning is a security boundary, not just a quality problem](#5-memory-poisoning-is-a-security-boundary-not-just-a-quality-problem)
+- [6. The governance checklist](#6-the-governance-checklist)
+- [Sources](#sources)
+- [Related tools in this skill](#related-tools-in-this-skill)
+
 > The Anthropic lens: *who controls what it keeps?*
 >
 > Every figure is attributed with a confidence level. The customer metrics in

@@ -1,5 +1,15 @@
 # LinkedIn Metrics Canon — what each number is, and what it is not
 
+## Contents
+
+- [The numbers LinkedIn shows you](#the-numbers-linkedin-shows-you)
+- [What to actually track](#what-to-actually-track)
+- [Why median, not mean](#why-median-not-mean)
+- [The floor](#the-floor)
+- [Exporting your own data](#exporting-your-own-data)
+- [Benchmarks against other people](#benchmarks-against-other-people)
+- [Sources](#sources)
+
 LinkedIn gives creators a small set of numbers and almost no definitions. The
 result is a advice ecosystem built on metrics whose meaning has changed at least
 twice, compared across periods where they meant different things.

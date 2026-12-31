@@ -1,5 +1,16 @@
 # Hook and Fold Mechanics — the first 140 characters decide everything else
 
+## Contents
+
+- [The numbers](#the-numbers)
+- [What a hook has to do](#what-a-hook-has-to-do)
+- [Hook shapes that work, and why](#hook-shapes-that-work-and-why)
+- [Openers to delete on sight](#openers-to-delete-on-sight)
+- [Formatting inside the fold and below it](#formatting-inside-the-fold-and-below-it)
+- [The close](#the-close)
+- [Editing pass](#editing-pass)
+- [Sources](#sources)
+
 LinkedIn truncates a post in the feed. On mobile that happens around 140
 characters, on desktop around 210, and the reader's decision to press "…see more"
 is made entirely on what is above that line. Everything you wrote below it is

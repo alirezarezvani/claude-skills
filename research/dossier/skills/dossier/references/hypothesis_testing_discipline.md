@@ -1,5 +1,16 @@
 # Hypothesis-Testing Discipline — Why ≥30% Disconfirming
 
+## Contents
+
+- [The Core Claim](#the-core-claim)
+- [Why the User Must State a Hypothesis (Q4 Mandatory)](#why-the-user-must-state-a-hypothesis-q4-mandatory)
+- [The ≥30% Rule](#the-30-rule)
+- [Constructing Disconfirming Queries](#constructing-disconfirming-queries)
+- [The Verdict Categories](#the-verdict-categories)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist](#operational-checklist)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **why does the dossier skill demand a hypothesis upfront and allocate ≥30% of search budget to disconfirming evidence?**
 
 ## The Core Claim

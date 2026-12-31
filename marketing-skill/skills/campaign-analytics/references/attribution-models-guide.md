@@ -1,5 +1,18 @@
 # Attribution Models Guide
 
+## Contents
+
+- [Overview](#overview)
+- [Model 1: First-Touch Attribution](#model-1-first-touch-attribution)
+- [Model 2: Last-Touch Attribution](#model-2-last-touch-attribution)
+- [Model 3: Linear Attribution](#model-3-linear-attribution)
+- [Model 4: Time-Decay Attribution](#model-4-time-decay-attribution)
+- [Model 5: Position-Based Attribution (U-Shaped)](#model-5-position-based-attribution-u-shaped)
+- [Model Comparison Matrix](#model-comparison-matrix)
+- [Practical Guidelines](#practical-guidelines)
+- [Data Requirements](#data-requirements)
+- [Further Reading](#further-reading)
+
 Comprehensive reference for multi-touch attribution modeling in marketing analytics. This guide covers the five standard attribution models, their mathematical foundations, selection criteria, and practical application guidelines.
 
 ---

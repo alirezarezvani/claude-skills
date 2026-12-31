@@ -1,5 +1,13 @@
 # Competitive Positioning Framework
 
+## Contents
+
+- [Competitive Analysis Methodology](#competitive-analysis-methodology)
+- [Objection Handling](#objection-handling)
+- [Win/Loss Analysis](#winloss-analysis)
+- [Battlecard Creation](#battlecard-creation)
+- [Competitive Positioning During Evaluations](#competitive-positioning-during-evaluations)
+
 A comprehensive guide for Sales Engineers to analyze competitors, build battlecards, handle objections, and position for wins.
 
 ## Competitive Analysis Methodology

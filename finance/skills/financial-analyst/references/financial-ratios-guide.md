@@ -1,5 +1,14 @@
 # Financial Ratios Guide
 
+## Contents
+
+- [1. Profitability Ratios](#1-profitability-ratios)
+- [2. Liquidity Ratios](#2-liquidity-ratios)
+- [3. Leverage Ratios](#3-leverage-ratios)
+- [4. Efficiency Ratios](#4-efficiency-ratios)
+- [5. Valuation Ratios](#5-valuation-ratios)
+- [Ratio Analysis Best Practices](#ratio-analysis-best-practices)
+
 Comprehensive reference for financial ratio analysis covering formulas, interpretation, and industry benchmarks across five categories.
 
 ## 1. Profitability Ratios

@@ -1,5 +1,13 @@
 # Program Mechanics — Referral and Affiliate Design Patterns
 
+## Contents
+
+- [The Two Fundamental Program Types](#the-two-fundamental-program-types)
+- [Real-World Program Patterns](#real-world-program-patterns)
+- [Share Mechanics Deep Dive](#share-mechanics-deep-dive)
+- [Fraud Prevention](#fraud-prevention)
+- [Technology Options](#technology-options)
+
 Detailed design patterns with real-world examples. Use this as a reference when designing programs — these are the mechanics that separate programs with 10% referral rates from ones with 0.5%.
 
 ---

@@ -1,5 +1,15 @@
 # Legal Disclaimer Discipline — When + Why Mandatory
 
+## Contents
+
+- [The Core Rule](#the-core-rule)
+- [When Disclaimer Is Mandatory](#when-disclaimer-is-mandatory)
+- [What the Disclaimer Says](#what-the-disclaimer-says)
+- [Why Disclaimer Discipline Matters](#why-disclaimer-discipline-matters)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist](#operational-checklist)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **for which sub-use-cases does the patent skill require a legal disclaimer in the DOCX, and what does the disclaimer need to say?**
 
 ## The Core Rule

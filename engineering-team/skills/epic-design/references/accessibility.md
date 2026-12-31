@@ -1,5 +1,19 @@
 # Accessibility Reference
 
+## Contents
+
+- [Non-Negotiable Rules](#non-negotiable-rules)
+- [1. prefers-reduced-motion (Most Critical)](#1-prefers-reduced-motion-most-critical)
+- [Per-Effect Reduced Motion (Smarter Than Kill-All)](#per-effect-reduced-motion-smarter-than-kill-all)
+- [2. Semantic HTML Structure](#2-semantic-html-structure)
+- [3. SplitText & Screen Readers](#3-splittext--screen-readers)
+- [4. Keyboard Navigation](#4-keyboard-navigation)
+- [5. Color Contrast (WCAG 2.1 AA)](#5-color-contrast-wcag-21-aa)
+- [6. Motion-Sensitive Users — User Control](#6-motion-sensitive-users--user-control)
+- [7. Images — Alt Text Guidelines](#7-images--alt-text-guidelines)
+- [8. Loading Screen Accessibility](#8-loading-screen-accessibility)
+- [WCAG 2.1 AA Compliance Checklist](#wcag-21-aa-compliance-checklist)
+
 ## Non-Negotiable Rules
 
 Every 2.5D website MUST implement ALL of the following. These are not optional enhancements — they are legal requirements in many jurisdictions and ethical requirements always.

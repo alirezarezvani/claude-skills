@@ -1,5 +1,15 @@
 # Error budget
 
+## Contents
+
+- [Computation](#computation)
+- [Reference table](#reference-table)
+- [Burn-rate alerts (Google SRE Workbook canon)](#burn-rate-alerts-google-sre-workbook-canon)
+- [Error budget policy](#error-budget-policy)
+- [Burn-rate vs uptime alerting](#burn-rate-vs-uptime-alerting)
+- [When to skip burn-rate alerts](#when-to-skip-burn-rate-alerts)
+- [The error budget conversation](#the-error-budget-conversation)
+
 The most important number in your SLO.
 
 ## Computation

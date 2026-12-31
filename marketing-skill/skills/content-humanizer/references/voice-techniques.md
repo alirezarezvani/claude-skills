@@ -1,5 +1,12 @@
 # Voice Techniques Reference
 
+## Contents
+
+- [Step 1: Extract the Voice Profile](#step-1-extract-the-voice-profile)
+- [The Core Voice Types](#the-core-voice-types)
+- [Specific Techniques Regardless of Voice Type](#specific-techniques-regardless-of-voice-type)
+- [Voice Injection Quality Check](#voice-injection-quality-check)
+
 Techniques for injecting authentic brand voice into content. This is the Mode 3 playbook — after you've removed AI patterns (Mode 2), these techniques put the brand's specific personality in.
 
 ---

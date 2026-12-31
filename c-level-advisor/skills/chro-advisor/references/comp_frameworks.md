@@ -1,5 +1,14 @@
 # Compensation Frameworks Reference
 
+## Contents
+
+- [Comp Philosophy — The Foundation](#comp-philosophy--the-foundation)
+- [Salary Bands: Construction](#salary-bands-construction)
+- [Equity Frameworks for Startups](#equity-frameworks-for-startups)
+- [Total Comp Modeling](#total-comp-modeling)
+- [Raise and Refresh Process](#raise-and-refresh-process)
+- [Pay Equity Audit](#pay-equity-audit)
+
 Salary bands, equity design, total comp modeling, comp philosophy, and raise/refresh processes.
 
 ---

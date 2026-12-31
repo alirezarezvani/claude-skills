@@ -1,5 +1,14 @@
 # Health Scoring Framework
 
+## Contents
+
+- [Overview](#overview)
+- [Scoring Dimensions](#scoring-dimensions)
+- [Classification Thresholds](#classification-thresholds)
+- [Trend Analysis](#trend-analysis)
+- [Calibration Guidelines](#calibration-guidelines)
+- [Implementation Checklist](#implementation-checklist)
+
 Complete methodology for multi-dimensional customer health scoring in SaaS customer success.
 
 ---

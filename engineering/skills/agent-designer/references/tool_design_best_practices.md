@@ -1,5 +1,22 @@
 # Tool Design Best Practices for Multi-Agent Systems
 
+## Contents
+
+- [Overview](#overview)
+- [Core Principles](#core-principles)
+- [Input Schema Design](#input-schema-design)
+- [Output Schema Design](#output-schema-design)
+- [Error Handling](#error-handling)
+- [Security Considerations](#security-considerations)
+- [Performance Optimization](#performance-optimization)
+- [Testing Strategies](#testing-strategies)
+- [Documentation](#documentation)
+- [Versioning Strategy](#versioning-strategy)
+- [Monitoring and Observability](#monitoring-and-observability)
+- [Common Anti-Patterns](#common-anti-patterns)
+- [Best Practices Checklist](#best-practices-checklist)
+- [Conclusion](#conclusion)
+
 ## Overview
 
 This document outlines comprehensive best practices for designing tools that work effectively within multi-agent systems. Tools are the primary interface between agents and external capabilities, making their design critical for system success.

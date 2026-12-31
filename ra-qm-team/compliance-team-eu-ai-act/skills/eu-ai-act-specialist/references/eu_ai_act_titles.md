@@ -1,5 +1,23 @@
 # EU AI Act (Regulation (EU) 2024/1689) — Titles I–XII Walkthrough
 
+## Contents
+
+- [Structure of the Regulation](#structure-of-the-regulation)
+- [Title I — General Provisions (Articles 1–4)](#title-i--general-provisions-articles-14)
+- [Title II — Prohibited AI Practices (Article 5)](#title-ii--prohibited-ai-practices-article-5)
+- [Title III — High-Risk AI Systems (Articles 6–49)](#title-iii--high-risk-ai-systems-articles-649)
+- [Title IV — Transparency Obligations (Article 50)](#title-iv--transparency-obligations-article-50)
+- [Title V — General-Purpose AI Models (Articles 51–55)](#title-v--general-purpose-ai-models-articles-5155)
+- [Title VI — Measures in Support of Innovation (Articles 57–63)](#title-vi--measures-in-support-of-innovation-articles-5763)
+- [Title VII — Governance (Articles 64–70)](#title-vii--governance-articles-6470)
+- [Title VIII — EU Database (Article 71)](#title-viii--eu-database-article-71)
+- [Title IX — Post-Market Monitoring, Information Sharing, Market Surveillance (Articles 72–84)](#title-ix--post-market-monitoring-information-sharing-market-surveillance-articles-7284)
+- [Title X — Codes of Conduct and Guidelines (Articles 95–96)](#title-x--codes-of-conduct-and-guidelines-articles-9596)
+- [Title XI — Delegated and Implementing Acts (Articles 97–98)](#title-xi--delegated-and-implementing-acts-articles-9798)
+- [Title XII — Final Provisions (Articles 99–113)](#title-xii--final-provisions-articles-99113)
+- [Annexes — At a Glance](#annexes--at-a-glance)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what does each Title of the Act actually require, and which Articles do I cite in compliance artifacts?**
 
 Pair with `scripts/ai_system_risk_classifier.py` to map a system to obligations.

@@ -1,5 +1,16 @@
 # HashiCorp Vault Architecture & Patterns Reference
 
+## Contents
+
+- [Architecture Overview](#architecture-overview)
+- [High Availability Setup](#high-availability-setup)
+- [Namespaces (Enterprise)](#namespaces-enterprise)
+- [Policy Patterns](#policy-patterns)
+- [Secret Engine Configuration](#secret-engine-configuration)
+- [Performance and Scaling](#performance-and-scaling)
+- [Monitoring and Health](#monitoring-and-health)
+- [Disaster Recovery](#disaster-recovery)
+
 ## Architecture Overview
 
 Vault operates as a centralized secret management service with a client-server model. All secrets are encrypted at rest and in transit. The seal/unseal mechanism protects the master encryption key.

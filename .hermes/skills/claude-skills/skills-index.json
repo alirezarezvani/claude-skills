@@ -1,6 +1,6 @@
 {
   "source": "claude-code-skills",
-  "total_skills": 407,
+  "total_skills": 408,
   "domains": {
     "engineering": [
       {
@@ -147,6 +147,11 @@
         "name": "mcp-server-builder",
         "description": "Use when exposing an API as an MCP server or scaffolding a new MCP server in Python or TypeScript, before hand-writing tool wrappers. Generates tools from OpenAPI with openapi_to_mcp.py and validates them with mcp_validator.py.",
         "path": "engineering/mcp-server-builder"
+      },
+      {
+        "name": "metric-contracts",
+        "description": "Use when two dashboards or teams report different numbers for the same metric (revenue, active users, churn, MRR), when a dbt semantic layer or MetricFlow metric changes in a PR and you need to know what it breaks, or when defining metrics with an owner, version and one agreed definition. Lints semantic_manifest.json, diffs metric definitions for breaking changes, reconciles two sources.",
+        "path": "engineering/metric-contracts"
       },
       {
         "name": "migration-architect",
@@ -1741,6 +1746,11 @@
         "name": "knowledge-ops",
         "description": "Use when writing, checking or cleaning up SOPs and runbooks. Generates them with sop_generator.py, checks 5W2H completeness and links with runbook_validator.py and ingests an existing knowledge base with kb_ingester.py.",
         "path": "business-operations/knowledge-ops"
+      },
+      {
+        "name": "new-hire-onboarding",
+        "description": "Use when someone new is joining a team and the first day, first week or first 90 days need to go right: a 30/60/90-day onboarding plan for a new hire, a preboarding checklist before the start date (laptop, accounts, signed contract, I-9 or right-to-work check, a named buddy), or a check on how a new employee's ramp-up is going against their plan. Works from a small JSON file with stdlib scripts.",
+        "path": "business-operations/new-hire-onboarding"
       },
       {
         "name": "process-mapper",

@@ -1,5 +1,15 @@
 # Funnel Optimization Framework
 
+## Contents
+
+- [The Standard Marketing Funnel](#the-standard-marketing-funnel)
+- [Stage-by-Stage Optimization](#stage-by-stage-optimization)
+- [Bottleneck Diagnosis Framework](#bottleneck-diagnosis-framework)
+- [Funnel Math and Revenue Impact](#funnel-math-and-revenue-impact)
+- [Common Anti-Patterns](#common-anti-patterns)
+- [Segment Comparison Best Practices](#segment-comparison-best-practices)
+- [Recommended Review Cadence](#recommended-review-cadence)
+
 A stage-by-stage guide to diagnosing and improving marketing and sales funnel performance. Use this framework alongside the funnel_analyzer.py tool to identify bottlenecks and implement targeted optimizations.
 
 ---

@@ -8,7 +8,7 @@
   "homepage": "https://github.com/alirezarezvani/claude-skills",
   "repository": "https://github.com/alirezarezvani/claude-skills",
   "metadata": {
-    "description": "436 production-ready skills across 21 domains (engineering, engineering-core, marketing, product, c-level, c-level-agents, compliance-os, project management, RA/QM, business growth, finance, productivity, marketing top-level, research, research-ops, business-operations, commercial, markdown-html, loop-library, plus standards). 875 Python tools, 983 reference guides, 137 agents (cs-* + personas), 188 slash commands across 121 marketplace plugins. v2.11.2 vendors engineering/skillopt-sleep — a verbatim copy of microsoft/SkillOpt's stdlib-only skillopt_sleep engine + Claude Code plugin surface, giving a local agent a nightly gated self-improvement cycle (read-only session harvest -> mine -> offline replay -> held-out-gated CLAUDE.md/SKILL.md edits -> staged for explicit /skillopt-sleep adopt). productivity/fable-goal (unreleased, post-v2.11.1) converts a rambling description of a desired outcome into one polished /goal prompt for a fresh autonomous session. v2.11.1 turns product-team and project-management into agent-harness domains: fork-orchestrators with deterministic goal routers, a Jira MCP snapshot bridge (Kanban flow metrics + Monte Carlo forecasting), a delegation-governance loop gate, a continuous-discovery cadence tracker, and an Opportunity Solution Tree linter, with /cs-pm and /cs-product command families. v2.10.3 completes the markdown-html domain with md-slides — slide-deck converter (arrow-key / Space / PgDn / Home/End / P keyboard navigation + presenter mode with split-view clock + speaker notes + next-slide preview + URL-hash deep linking like #3 for direct slide jumps + @media print page-per-slide for browser-native PDF export). Reuses md-document's markdown parser; vanilla JS only (no framework runtime); Prism.js opt-in via --syntax. Joins md-review (v2.10.2 code-review converter), md-document (v2.10.1 long-form converter), and the v2.10.0 foundation (orchestrator + design-system). Compatible with Claude Code, Codex CLI, Gemini CLI, Cursor, OpenClaw, Hermes Agent, Mistral Vibe, and 5 more coding agents.",
+    "description": "439 production-ready skills across 21 domains (engineering, engineering-core, marketing, product, c-level, c-level-agents, compliance-os, project management, RA/QM, business growth, finance, productivity, marketing top-level, research, research-ops, business-operations, commercial, markdown-html, loop-library, plus standards). 887 Python tools, 988 reference guides, 139 agents (cs-* + personas), 193 slash commands across 123 marketplace plugins. v2.11.2 vendors engineering/skillopt-sleep — a verbatim copy of microsoft/SkillOpt's stdlib-only skillopt_sleep engine + Claude Code plugin surface, giving a local agent a nightly gated self-improvement cycle (read-only session harvest -> mine -> offline replay -> held-out-gated CLAUDE.md/SKILL.md edits -> staged for explicit /skillopt-sleep adopt). productivity/fable-goal (unreleased, post-v2.11.1) converts a rambling description of a desired outcome into one polished /goal prompt for a fresh autonomous session. v2.11.1 turns product-team and project-management into agent-harness domains: fork-orchestrators with deterministic goal routers, a Jira MCP snapshot bridge (Kanban flow metrics + Monte Carlo forecasting), a delegation-governance loop gate, a continuous-discovery cadence tracker, and an Opportunity Solution Tree linter, with /cs-pm and /cs-product command families. v2.10.3 completes the markdown-html domain with md-slides — slide-deck converter (arrow-key / Space / PgDn / Home/End / P keyboard navigation + presenter mode with split-view clock + speaker notes + next-slide preview + URL-hash deep linking like #3 for direct slide jumps + @media print page-per-slide for browser-native PDF export). Reuses md-document's markdown parser; vanilla JS only (no framework runtime); Prism.js opt-in via --syntax. Joins md-review (v2.10.2 code-review converter), md-document (v2.10.1 long-form converter), and the v2.10.0 foundation (orchestrator + design-system). Compatible with Claude Code, Codex CLI, Gemini CLI, Cursor, OpenClaw, Hermes Agent, Mistral Vibe, and 5 more coding agents.",
     "version": "2.14.20"
   },
   "plugins": [
@@ -16,7 +16,7 @@
       "name": "marketing-skills",
       "source": "./marketing-skill",
       "description": "47 marketing skills across 8 pods: Content, SEO & AEO, CRO, Channels, Growth, Intelligence, Sales enablement, and X/Twitter growth. 62 Python tools, 89 reference docs.",
-      "version": "2.14.17",
+      "version": "2.14.19",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -40,7 +40,7 @@
       "name": "c-level-skills",
       "source": "./c-level-advisor",
       "description": "33 C-level advisory skills (install the separate companion c-level-agents plugin for the persona layer): virtual board of directors (CEO, CTO, COO, CPO, CMO, CFO, CRO, CISO, CHRO) plus General Counsel, CDO, CAIO, CCO, and VP of Engineering (DORA delivery throughput analyzer, engineering hiring funnel calculator with conversion + pipeline gap, eng team structure designer with squad/tribe + manager-trigger), executive mentor, founder coach, orchestration (Chief of Staff, board meetings, decision logger), strategic capabilities (board deck builder, scenario war room, competitive intel, M&A playbook), culture frameworks. The 13 cs-* persona agents + 21 /c-level-agents:* slash commands (founder-mode router, office-hours intake, multi-role boardroom, strategic sprint pipeline, cross-model consensus, cooldown freeze) ship in the companion c-level-agents plugin.",
-      "version": "2.14.18",
+      "version": "2.14.20",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -62,7 +62,7 @@
       "name": "c-level-agents",
       "source": "./c-level-agents",
       "description": "Founder-mode executive team plugin: 13 cs-* C-suite agents (CFO, CMO, CRO, CPO, COO, CHRO, CISO, Chief of Staff, General Counsel, Chief Data Officer, Chief AI Officer, Chief Customer Officer, VP of Engineering) with distinct cognitive voices, plus 21 /c-level-agents:* slash commands — forcing-question office hours (CFO/CMO/CPO/CRO/CTO/CISO/GC/CDO/CAIO/CCO/VPE reviews), strategic sprint pipeline (brief → boardroom → decide → execute → post-mortem), and meta routing (/c-level-agents:founder-mode auto-router, /cs-onboard, /c-level-agents:cross-eval multi-model consensus, /c-level-agents:freeze cooldown lock). Wraps the 33 c-level skills with cognitive gearing, persona voice, and artifact-driven handoffs. The business-domain answer to YC Garry Tan's gstack.",
-      "version": "2.14.18",
+      "version": "2.14.20",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -112,7 +112,7 @@
       "name": "general-counsel-advisor",
       "source": "./c-level-advisor/general-counsel-advisor",
       "description": "General Counsel advisory for startups: contract risk scanner (12 founder-killer patterns: auto-renew traps, uncapped indemnity, vague IP, MFN pricing, missing DPA, one-sided venue, broad non-solicit, perpetual license-back, etc.) and term sheet analyzer (0-100 founder-friendliness across 12 dimensions). 3 in-depth references: contracts playbook (7 startup contract types), IP + regulatory landscape mapping (HIPAA, GDPR, FDA, fintech, EU AI Act, SOC 2 → ISO sequencing), term sheet decoder (full glossary + founder-friendly defaults). Standalone-installable; also bundled in c-level-skills. Stdlib-only. NOT a substitute for licensed counsel.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -155,7 +155,7 @@
       "name": "chief-data-officer-advisor",
       "source": "./c-level-advisor/chief-data-officer-advisor",
       "description": "Chief Data Officer advisory for startups: AI training data audit (origin × class × use-case matrix with GDPR Art. 6 + EU AI Act citations), data product strategy picker (warehouse vs lakehouse vs mesh + 6-layer build-vs-buy + 12-month sequencing), data asset valuator (strategic value 0-10 + M&A multiplier with carve-out penalties + 3 ranked productization paths). 4 references answering one decision each: training rights, data product strategy, customer-data-as-asset, data team org evolution. Standalone-installable; also bundled in c-level-skills. Strategic only — does not duplicate engineering data skills.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -177,7 +177,7 @@
       "name": "vpe-advisor",
       "source": "./c-level-advisor/vpe-advisor",
       "description": "VP of Engineering advisory: delivery throughput analyzer (DORA 4 metrics + cycle-time bottleneck identification with typical fixes per stage), engineering hiring funnel calculator (7-stage conversion + pipeline gap + weakest-stage fixes from sourcing to offer-accept), engineering team structure designer (squad/tribe model + manager-trigger + director-trigger + span-of-control). 4 in-depth references citing DORA / Spotify / Conway / Google SRE / Larson / Fournier. Standalone-installable; also bundled in c-level-skills. NOT a CTO skill — VPE owns how the team ships; CTO owns what to build.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -201,7 +201,7 @@
       "name": "chief-customer-officer-advisor",
       "source": "./c-level-advisor/chief-customer-officer-advisor",
       "description": "Chief Customer Officer advisory: retention decomposition analyzer (honest GRR vs NRR; 7-category churn taxonomy with preventable% scoring), customer segmentation designer (4-tier framework, ICP fit scoring across 7 weighted signals, kill list + upgrade candidates), CS coverage calculator (pooled vs named CSM ratio math + 12-month hiring plan with quarterly sequencing). 4 in-depth references each citing 5+ authoritative sources. Standalone-installable; also bundled in c-level-skills. Strategic only — does not duplicate business-growth tactical CS skills.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -223,7 +223,7 @@
       "name": "chief-ai-officer-advisor",
       "source": "./c-level-advisor/chief-ai-officer-advisor",
       "description": "Chief AI Officer advisory for startups: model build-vs-buy calculator (API vs fine-tune vs build with 3-year TCO across 6 paths + breakeven that balances economics with practical feasibility), AI risk classifier (EU AI Act tier with 7 Article citations + US state patchwork: NYC LL 144, CO AI Act, IL HB 53, CA SB 1001, IL BIPA + industry overlays for FDA AI/ML, CFPB Circular 2023-03, NYDFS Reg 23, NAIC, ECOA, Fed SR 11-7), AI cost economics (API vs self-hosted breakeven with 2026 pricing across A100/H100, utilization reality, hidden costs). 4 in-depth references each citing 5+ authoritative sources. Standalone-installable; also bundled in c-level-skills. Strategic only — does not duplicate engineering AI/ML skills.",
-      "version": "2.14.18",
+      "version": "2.14.20",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -245,8 +245,8 @@
     {
       "name": "engineering-advanced-skills",
       "source": "./engineering",
-      "description": "48 advanced engineering skills: agent designer, agent workflow designer, RAG architect, database designer + schema designer + SQL assistant, migration architect, observability designer, dependency auditor, changelog generator, API design reviewer, API test suite builder, CI/CD pipeline builder, MCP server builder, skill security auditor, skill tester, performance profiler, focused-fix, browser-automation, full-page-screenshot, git-worktree-manager, monorepo-navigator, codebase-onboarding, interview-system-designer, runbook-generator, spec-driven-workflow, secrets-vault-manager, env-secrets-manager, pr-review-expert, self-eval, tc-tracker, feature-flags-architect, kubernetes-operator, chaos-engineering, ship-gate, slo-architect, tech-debt-tracker, agent-regression-evals, coding-agent-rollout, commit-craft, agent-run-forensics, i18n-localization, mobile-release, cloud-finops and game-universe-studio.",
-      "version": "2.14.27",
+      "description": "49 advanced engineering skills: agent designer, agent workflow designer, RAG architect, database designer + schema designer + SQL assistant, migration architect, observability designer, dependency auditor, changelog generator, API design reviewer, API test suite builder, CI/CD pipeline builder, MCP server builder, skill security auditor, skill tester, performance profiler, focused-fix, browser-automation, full-page-screenshot, git-worktree-manager, monorepo-navigator, codebase-onboarding, interview-system-designer, runbook-generator, spec-driven-workflow, secrets-vault-manager, env-secrets-manager, pr-review-expert, self-eval, tc-tracker, feature-flags-architect, kubernetes-operator, chaos-engineering, ship-gate, slo-architect, tech-debt-tracker, agent-regression-evals, coding-agent-rollout, commit-craft, agent-run-forensics, i18n-localization, mobile-release, cloud-finops and game-universe-studio.",
+      "version": "2.14.30",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -269,7 +269,7 @@
       "name": "engineering-skills",
       "source": "./engineering-team",
       "description": "32 engineering skills: architecture, frontend, backend, fullstack, QA, DevOps, security, AI/ML, data engineering, Playwright (9 sub-skills), self-improving agent, Stripe integration, TDD guide, tech stack evaluator, Google Workspace CLI, a11y audit (WCAG 2.2), Azure cloud architect, GCP cloud architect, security pen testing, Snowflake development, adversarial-reviewer, ai-security, cloud-security, incident-response, red-team, threat-detection. v2.8.1 audits senior-fullstack / senior-frontend / senior-backend against karpathy-coder + Matt Pocock — each ships a 7-question forcing-question library, 4 customization profiles (JSON), deterministic decision engine, composition map into POWERFUL specialists, plus cs-fullstack-engineer / cs-frontend-engineer / cs-backend-engineer orchestrator agents (context: fork) + /cs-fullstack-review, /cs-frontend-review, /cs-backend-review, /cs-engineer-grill slash commands.",
-      "version": "2.14.11",
+      "version": "2.14.12",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -296,7 +296,7 @@
       "name": "ra-qm-skills",
       "source": "./ra-qm-team",
       "description": "Regulatory affairs & quality management skills for HealthTech/MedTech: ISO 13485 QMS, MDR 2017/745, FDA 510(k)/PMA, GDPR/DSGVO, ISO 27001 ISMS, CAPA management, risk management, clinical evaluation, SOC 2, EU CRA, NIS2 and DORA.",
-      "version": "2.14.20",
+      "version": "2.14.19",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -316,7 +316,7 @@
       "name": "product-skills",
       "source": "./product-team",
       "description": "14 bundled product skills with 19 Python tools: product-skills fork-orchestrator with continuous-discovery loop (deterministic 16-lane router, Torres cadence tracker, OST linter, /cs-product + /cs-grill-product + /cs-product-loop), product manager toolkit (RICE, PRDs), product strategist, UX researcher, UI design system, competitive teardown, landing page generator, SaaS scaffolder, product analytics, experiment designer, product discovery, roadmap communicator, spec-to-repo, design-qa (UI finish gate: inert controls, missing states, rendered WCAG 2.2 checks). Companion standalone plugins: agile-product-owner, code-to-prd, apple-hig-expert, research-summarizer, design-qa.",
-      "version": "2.14.11",
+      "version": "2.14.13",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -343,7 +343,7 @@
       "name": "pm-skills",
       "source": "./project-management",
       "description": "9 project management skills with 15 Python tools: pm-skills fork-orchestrator with agentic delivery loop (deterministic 8-lane router, Jira MCP snapshot bridge to Kanban flow metrics + Monte Carlo forecasts, delegation-governance gate, /cs-pm + /cs-grill-pm + /cs-pm-loop), senior PM, scrum master, Jira expert, Confluence expert, Atlassian admin, template creator, meeting analyzer, team communications. Bundled Atlassian Remote MCP.",
-      "version": "2.14.16",
+      "version": "2.14.17",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -361,7 +361,7 @@
       "name": "business-growth-skills",
       "source": "./business-growth",
       "description": "6 business & growth skills: customer success manager, sales engineer, revenue operations, contract & proposal writer, support ops (SLA attainment, Erlang C staffing, ticket deflection).",
-      "version": "2.14.14",
+      "version": "2.14.16",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -378,7 +378,7 @@
       "name": "finance-skills",
       "source": "./finance",
       "description": "4 finance skills: financial analyst (ratio analysis, DCF valuation, budgeting, forecasting), SaaS metrics coach (ARR, MRR, churn, CAC, LTV, NRR, Quick Ratio, projections), business investment advisor, and month-end close (close calendar, reconciliation proof, flux gate). 10 Python automation tools.",
-      "version": "2.14.17",
+      "version": "2.14.19",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -437,7 +437,7 @@
       "name": "autoresearch-agent",
       "source": "./engineering/autoresearch-agent",
       "description": "Autonomous experiment loop — optimize any file by a measurable metric. 5 slash commands (/autoresearch-agent:setup, /ar-run, /ar-loop, /ar-status, /ar-resume), 8 built-in evaluators, configurable loop intervals (10min to monthly).",
-      "version": "2.14.11",
+      "version": "2.14.12",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -456,7 +456,7 @@
       "name": "google-workspace-cli",
       "source": "./engineering-team/google-workspace-cli",
       "description": "Google Workspace administration via the gws CLI. Install, authenticate, and automate Gmail, Drive, Sheets, Calendar, Docs, Chat, and Tasks. 5 Python tools, 3 reference guides, 43 built-in recipes, 10 persona bundles.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -475,7 +475,7 @@
       "name": "code-to-prd",
       "source": "./product-team/code-to-prd",
       "description": "Reverse-engineer any codebase into a complete PRD. Frontend (React, Vue, Angular, Next.js), backend (NestJS, Django, Express, FastAPI), and fullstack. 2 Python scripts (codebase_analyzer, prd_scaffolder), 2 reference guides, /code-to-prd slash command.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -502,7 +502,7 @@
       "name": "agenthub",
       "source": "./engineering/agenthub",
       "description": "Multi-agent collaboration — spawn N parallel subagents that compete on code optimization, content drafts, research approaches, or any task that benefits from diverse solutions. 7 slash commands (/hub-init, /agenthub:spawn, /hub-status, /agenthub:eval, /agenthub:merge, /agenthub:board, /hub-run), agent templates, DAG-based orchestration, LLM judge mode, message board coordination.",
-      "version": "2.14.11",
+      "version": "2.14.13",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -543,7 +543,7 @@
       "name": "executive-mentor",
       "source": "./c-level-advisor/executive-mentor",
       "description": "Adversarial thinking partner for founders and executives. Stress-tests plans, prepares for board meetings, navigates hard calls, runs postmortems. 5 sub-skills with slash commands.",
-      "version": "2.14.7",
+      "version": "2.14.8",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -561,7 +561,7 @@
       "name": "docker-development",
       "source": "./engineering/docker-development",
       "description": "Docker and container development — Dockerfile optimization, docker-compose orchestration, multi-stage builds, security hardening, and CI/CD container pipelines.",
-      "version": "2.14.7",
+      "version": "2.14.8",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -578,7 +578,7 @@
       "name": "helm-chart-builder",
       "source": "./engineering/helm-chart-builder",
       "description": "Helm chart development — chart scaffolding, values design, template patterns, dependency management, and Kubernetes deployment strategies.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -595,7 +595,7 @@
       "name": "terraform-patterns",
       "source": "./engineering/terraform-patterns",
       "description": "Terraform infrastructure-as-code — module design patterns, state management, provider configuration, CI/CD integration, and multi-environment strategies.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -612,7 +612,7 @@
       "name": "research-summarizer",
       "source": "./product-team/research-summarizer",
       "description": "Structured research summarization — summarize academic papers, market research, user interviews, and competitive analysis into actionable insights.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -686,7 +686,7 @@
       "name": "data-quality-auditor",
       "source": "./engineering/data-quality-auditor",
       "description": "Audit datasets for completeness, consistency, accuracy, and validity. 3 stdlib-only Python tools: data profiler with DQS scoring, missing value analyzer with MCAR/MAR/MNAR classification, and multi-method outlier detector.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -703,7 +703,7 @@
       "name": "statistical-analyst",
       "source": "./engineering/statistical-analyst",
       "description": "Hypothesis testing, A/B experiment analysis, sample size calculation, and confidence intervals. 3 stdlib-only Python tools: Z-test/t-test/chi-square with effect sizes, sample size calculator with power tradeoffs, and Wilson score confidence intervals.",
-      "version": "2.14.12",
+      "version": "2.14.13",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -740,7 +740,7 @@
       "name": "design-qa",
       "source": "./product-team/design-qa",
       "description": "Gate a UI before it is called done: check the build, not the design file. Three deterministic stdlib scripts: a finish linter that blocks on controls that do nothing, dead links, placeholder copy and removed focus rings, and warns on template defaults; an interaction-state checker that derives loading, empty, error, busy and focus states from each surface's kind and blocks when they are missing or unevidenced; and a rendered audit that reads a browser snapshot and blocks on WCAG 2.2 AA failures in contrast, focus visibility, focus obscured, reflow at 320 px, accessible names and target size. Ships a read-only snapshot collector, an optional Playwright keyboard pass, cs-design-qa agent, /cs-design-qa and /cs-ui-finish-lint commands, 3 cited references and a finish sign-off.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -766,7 +766,7 @@
       "name": "llm-wiki",
       "source": "./engineering/llm-wiki",
       "description": "A second brain for Claude Code + Obsidian inspired by Karpathy's LLM Wiki gist. Turn any LLM CLI into a disciplined wiki maintainer: incrementally ingest sources into a persistent, interlinked markdown vault; update entity/concept/source pages; flag contradictions; maintain index and append-only log. Knowledge compounds instead of being re-derived by RAG on every query. Ships 3 sub-agents (wiki-ingestor, wiki-librarian, wiki-linter), 5 slash commands (/wiki-init, /wiki-ingest, /wiki-query, /wiki-lint, /wiki-log), 8 Python tools (stdlib only: init_vault, ingest_source, update_index, append_log, wiki_search BM25, lint_wiki, graph_analyzer, export_marp), 8 reference docs, full vault templates (CLAUDE.md, AGENTS.md, cursorrules, 5 page templates), and a worked example vault. Cross-tool compatible with Claude Code, Codex CLI, Cursor, Antigravity, OpenCode, and Gemini CLI.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -788,7 +788,7 @@
       "name": "karpathy-coder",
       "source": "./engineering/karpathy-coder",
       "description": "Active coding discipline enforcer based on Karpathy's 4 principles: surface assumptions, simplify, make surgical changes, define verifiable goals. Ships 4 Python tools (complexity_checker, diff_surgeon, assumption_linter, goal_verifier), a review agent, /karpathy-check command, and pre-commit hook. All stdlib-only.",
-      "version": "2.14.9",
+      "version": "2.14.10",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -808,7 +808,7 @@
       "name": "feature-flags-architect",
       "source": "./engineering/feature-flags-architect",
       "description": "End-to-end feature-flag discipline: classify, ship, ramp, retire. Detects stale flags as debt, generates phased rollout plans (ring/linear/log/cohort), and audits every flag for a documented kill switch. 3 stdlib Python tools, 4 references on flag taxonomy + provider trade-offs (LaunchDarkly/GrowthBook/Statsig/Unleash/Flipt/DIY) + rollout strategies + lifecycle. /flag-cleanup slash command. Cross-tool compatible.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -830,7 +830,7 @@
       "name": "kubernetes-operator",
       "source": "./engineering/kubernetes-operator",
       "description": "End-to-end Kubernetes Operator discipline: CRD design, reconcile-loop patterns, and OperatorHub Capability Levels. Ships CRD validator, reconcile-loop linter, and capability auditor (3 stdlib Python tools), 4 references on the operator pattern + CRD design + reconcile patterns + framework comparison (controller-runtime/kubebuilder/operator-sdk/metacontroller/KOPF), CRD + Go controller skeletons, and /operator-audit slash command. NOT a generic k8s skill — specifically the Operator pattern.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -852,7 +852,7 @@
       "name": "chaos-engineering",
       "source": "./engineering/chaos-engineering",
       "description": "End-to-end chaos engineering discipline: design experiments with hypothesis + steady-state metric + blast radius + abort criteria, calculate risk score against error budget, and generate blameless postmortems. 3 stdlib Python tools (experiment_designer, blast_radius_calculator, experiment_postmortem), 4 references on chaos principles + experiment design + 7-attack taxonomy + tooling landscape (Chaos Toolkit/Mesh/Litmus/Gremlin/AWS FIS/DIY), templates, and /chaos-experiment slash command. Composes with feature-flags-architect (kill switches as abort triggers) and kubernetes-operator (chaos targets).",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -874,7 +874,7 @@
       "name": "slo-architect",
       "source": "./engineering/slo-architect",
       "description": "End-to-end SLO/SLI/error-budget discipline per Google SRE Workbook. Ships SLO designer (refuses to render without required fields), error-budget calculator with multi-window burn-rate alert thresholds (PromQL-shaped), and SLO reviewer that catches the 7 common bugs. 4 references on principles + SLI design + error budget math + composition with feature-flags-architect/chaos-engineering/kubernetes-operator. Asset templates for SLO YAML and error budget policy. /slo-design slash command. NOT a generic observability skill.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -895,7 +895,7 @@
       "name": "write-a-skill",
       "source": "./engineering/write-a-skill",
       "description": "Skill-author skill: create new agent skills with proper structure, progressive disclosure, and bundled resources. Derived from Matt Pocock's MIT-licensed write-a-skill with: (1) 3 stdlib Python validation tools (description validator, structure validator, review-checklist runner — all enforcing Matt's 6-item checklist), (2) 4 references citing 7-8 authoritative sources each (progressive disclosure principles, description design patterns, quality gates, companion tooling), (3) cs-skill-author persona agent + /cs-write-a-skill slash command. Matt's voice and 3-phase workflow (Gather → Draft → Review) preserved verbatim per MIT.",
-      "version": "2.14.9",
+      "version": "2.14.10",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -914,7 +914,7 @@
       "name": "book-to-skill",
       "source": "./engineering/book-to-skill",
       "description": "Converts books, documentation folders, and source collections (PDF, EPUB, DOCX, HTML, Markdown, RST, AsciiDoc, RTF, MOBI/AZW) into structured agent skills: a master SKILL.md with core frameworks and a topic index, on-demand chapter files, a glossary, a patterns file, and a decision cheatsheet. Ships 4 stdlib-only tools (multi-format extractor with invisible-Unicode sanitization, four-family generated-skill validator covering frontmatter/safety/budget/index, pre- and post-flight token budget estimator with a worth-converting verdict, and a plugin emitter that wraps a compiled skill as an installable claude-skills package behind a rights gate), 5 references citing 7-8 sources each, a cs-book-to-skill agent, and /cs-book-to-skill + /cs-book-to-plugin commands. Derived from virgiliojr94/book-to-skill (MIT).",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -934,7 +934,7 @@
       "name": "workflow-builder",
       "source": "./engineering/workflow-builder",
       "description": "Workflow-builder skill: design and write deterministic multi-agent workflow scripts (.js files in .claude/workflows/) for Claude Code's Workflow tool (CLAUDE_CODE_WORKFLOWS=1, /workflows). Every session opens with an intake question set; when the user is vague, a stdlib recommendation engine infers and proposes a topology with rationale instead of stalling. Ships 3 stdlib Python tools (intake recommendation engine, .js validator enforcing pure-literal-meta / no-non-determinism / guarded-loop / parallel-thunk rules, topology scaffolder), 3 references citing 7-8 authoritative sources each (API surface, orchestration patterns, decision + intake guide), templates + a runnable example, cs-workflow-architect persona agent + /cs-workflow-build slash command. Use when building, scaffolding, or running a custom Claude Code workflow or orchestrating sub-agents (fan-out, pipeline, loop, judge-panel).",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -955,7 +955,7 @@
       "name": "caveman",
       "source": "./engineering/caveman",
       "description": "Ultra-compressed communication mode. Cuts token usage 20-50% (75% upper bound) by dropping filler, articles, pleasantries, and hedging while keeping full technical accuracy. Derived from Matt Pocock's MIT-licensed caveman with: (1) 3 stdlib Python tools (deterministic compressor, token-savings estimator with $/Mtok cost extrapolation, lint that detects banned vocab with code-block + exception-zone whitelisting), (2) 3 references citing 7-8 sources (compression principles, when caveman backfires, companion tooling), (3) cs-caveman-mode persona agent + /cs-caveman slash command. Matt's persistence rules + auto-clarity exception preserved verbatim per MIT.",
-      "version": "2.14.9",
+      "version": "2.14.10",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1031,7 +1031,7 @@
       "name": "memory-engineering",
       "source": "./engineering/memory-engineering",
       "description": "Engineer an agent's forgetting, not just its remembering. Four deterministic stdlib scripts implement the four lenses of agent memory: a cost profiler that splits construction from query spend and reports cost per correct answer (construction energy exceeds total query energy across 300 queries in the Stanford characterization); an architecture picker that scores the four paradigm families — long-context, flat RAG, structure-augmented RAG, agentic — disqualifies on hard constraints, names the cost the winning choice makes you pay, and refuses to pick when the top two tie; a density auditor that classifies every record in a memory directory or JSONL export as FACT / SKILL / LOG / PROSE, finds near-duplicates, and flags stale wording; and a forgetting-policy linter that fails any design with no forgetting rule. Ships cs-memory-engineer agent, /cs-memory-engineering and /cs-forgetting-audit commands, 4 references, and a seven-question forcing worksheet.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1074,7 +1074,7 @@
       "name": "grill-me",
       "source": "./engineering/grill-me",
       "description": "Relentless plan-and-design interrogator. Walks the decision tree one branch at a time, asking forcing questions sequentially with recommended answers. Explores codebase before asking. Derived from Matt Pocock's MIT-licensed grill-me with: (1) 3 stdlib Python tools (decision-tree extractor across 6 branch kinds, question generator with dependency-aware ordering, JSON-backed session tracker for multi-day grills), (2) 3 references citing 7-8 sources (6 forcing-question patterns, when to stop grilling, companion tooling), (3) cs-grill-master persona agent + /cs-grill-me slash command. Matt's relentless one-at-a-time interview discipline preserved verbatim per MIT.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1093,7 +1093,7 @@
       "name": "handoff-engineering",
       "source": "./engineering/handoff",
       "description": "Conversation-handoff document generator. Compacts the current session into a markdown handoff for a fresh agent — references existing artifacts (PRDs, plans, ADRs, issues, commits) by path/URL instead of duplicating them. Derived from Matt Pocock's MIT-licensed handoff with: (1) 3 stdlib Python tools (template generator tailored to 5 next-session emphases, artifact deduplicator across 5 categories of duplication, skill recommender matching content to 14 skills in this repo), (2) 4 references citing 7-8 sources (handoff structure, deduplication discipline, next-session skill matching, companion tooling), (3) cs-handoff-author persona agent + /cs-handoff slash command. Matt's no-duplication discipline + mktemp convention preserved verbatim per MIT.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1131,7 +1131,7 @@
       "name": "capture-skill",
       "source": "./productivity/capture",
       "description": "Brain-dump-to-action workspace skill. Routes vague captures into discoverable actions via classify→cluster→connect→clarify intake. Path-B from megaprompt 05.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1149,7 +1149,7 @@
       "name": "email-pair",
       "source": "./productivity/email",
       "description": "Email-workflow skill pair: inbox-setup builds your taxonomy/KB; inbox-triage classifies + drafts (drafts-only, never auto-send). KB-file contract between them. Path-B from megaprompts 06+07.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1168,7 +1168,7 @@
       "name": "reflect-skill",
       "source": "./productivity/reflect",
       "description": "Light-prompt reflection skill. Single forcing question + structured journal capture. Path-B sibling of capture from megaprompt 08.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1185,7 +1185,7 @@
       "name": "handoff-productivity",
       "source": "./productivity/handoff",
       "description": "Compact the current conversation into a handoff document for another agent to pick up. Configurable save location, redaction enforcement, SessionStart auto-load + SessionEnd reminder, self-check fidelity script, --refresh flag, mtime-guarded cleanup. Inspired by Matt Pocock's handoff (MIT).",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1205,7 +1205,7 @@
       "name": "andreessen",
       "source": "./productivity/andreessen",
       "description": "Marc Andreessen-mode decision and productivity skill. Market-first operator that pressure-tests ventures/ideas/features/bets (market > team > product; product/market fit is the only milestone; bias to build) and runs the 3x5-card + Anti-Todo routine. Fixed anti-sycophancy operating prompt: counterargument first, no disclaimers, explicit confidence levels, no capitulation. Issues hard verdicts backed by deterministic stdlib tools.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1336,7 +1336,7 @@
       "name": "monetize",
       "source": "./productivity/monetize",
       "description": "Turn one person's career history into an honest side-income plan: hidden-skills audit, opportunity scan with sourced or labeled numbers, productization, one leverage action for this week, salary-ceiling benchmark and an AI side-hustle starter pack. Every income figure is a range with a source or an 'estimate, unverified' label.",
-      "version": "2.14.11",
+      "version": "2.14.12",
       "author": {
         "name": "zhengqiuyang"
       },
@@ -1354,7 +1354,7 @@
       "name": "landing",
       "source": "./marketing/landing",
       "description": "Single-file HTML landing-page generator with 4 design styles, brand palette validation, GSAP animation patterns, kebab-slug URL hygiene. Path-B from megaprompt 04.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1373,7 +1373,7 @@
       "name": "linkedin",
       "source": "./marketing/linkedin",
       "description": "Organic LinkedIn presence, end to end, with LinkedIn's own rules enforced in code. Orchestrator (context: fork) gates every request against User Agreement §8.2 — refusing automation, scraping, engagement pods, bulk DMs, fake identity and fabricated proof, each with a compliant substitute — then routes to profile / strategy / content / engagement / analytics. Headline and whole-profile scoring with fixes ranked by points per hour; positioning brief with a mandatory exclusion list; cadence priced against real hours with a 90-minute floor; newsletter eligibility + six-month sustainability gate; post linter blocking on engagement bait and screen-reader-hostile Unicode pseudo-bold; repurposing with a reuse ledger; capped commenting roster and template-refusing outreach; analytics that test patterns against a seeded permutation null and refuse to conclude below 10 posts. 17 stdlib tools, 15 references with per-claim confidence levels. No credentials, no API calls, nothing auto-sent. Answers discussion #934.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1395,7 +1395,7 @@
       "name": "pulse",
       "source": "./research/pulse",
       "description": "Multi-source recency research. Reddit/HN/X/web sentiment + trending. Research-pack convention (1 q/sec, three-count tracking). Path-B from megaprompt 01.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1434,7 +1434,7 @@
       "name": "litreview",
       "source": "./research/litreview",
       "description": "Academic literature orientation skill. PICO/SPIDER frameworks, systematic review structure, 8-section DOCX guide. Research-pack convention. Path-B from megaprompt 09.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1454,7 +1454,7 @@
       "name": "grants",
       "source": "./research/grants",
       "description": "NIH grant-funding intelligence skill. RePORTER/NOSI/study-section navigation, R01/R21/K-award strategy. Research-pack convention. Path-B from megaprompt 11.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1475,7 +1475,7 @@
       "name": "dossier",
       "source": "./research/dossier",
       "description": "Decision-grade entity research. Due-diligence/background-check/competitor-prep with tier-weighted verdict + citation tracker. Research-pack convention. Path-B from megaprompt 02.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1495,7 +1495,7 @@
       "name": "patent",
       "source": "./research/patent",
       "description": "Patent prior-art + IP landscape skill. FTO/novelty/family-resolver via 3-pass Jaccard heuristic. Research-pack convention. Path-B from megaprompt 12.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1515,7 +1515,7 @@
       "name": "syllabus",
       "source": "./research/syllabus",
       "description": "Course supplementary-reading skill. Topic-grouper + bundled Node.js DOCX generator for syllabus-anchored reading lists. Research-pack convention. Path-B from megaprompt 10.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1535,7 +1535,7 @@
       "name": "notebooklm",
       "source": "./research/notebooklm",
       "description": "Google NotebookLM browser-automation skill. 4 actions (read/extract, add-source, Studio outputs, create notebook). Screenshot-first + find-before-click + fire-and-notify async discipline. Path-B from megaprompt 03.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1555,7 +1555,7 @@
       "name": "research-orchestrator",
       "source": "./research/research",
       "description": "Research orchestrator (hybrid router + fallback). Deterministic SIGNALS classification routes to 6 specialists (pulse/litreview/grants/dossier/patent/syllabus) at >=2 signals, else runs own 8-step plan-decompose-search-synthesize-cite fallback. Routing transparency mandatory. Path-B from megaprompt 13.",
-      "version": "2.14.7",
+      "version": "2.14.8",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1594,7 +1594,7 @@
       "name": "aeo",
       "source": "./marketing-skill/skills/aeo",
       "description": "Answer Engine Optimization (AEO) skill — optimize content to be cited by AI language models (ChatGPT, Perplexity, Claude, Gemini, Mistral) as authoritative sources. Distinct from SEO (which optimizes for search rankings), AEO optimizes for citation in LLM-generated responses. 3 stdlib Python tools (aeo_audit, aeo_optimizer, citation_tracker), 3 references citing 8 sources each, industry-aware thresholds for 8 industries (saas/healthcare/finance/legal/ecommerce/b2b/media/education). Ported from alirezarezvani/aeo-box.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1638,7 +1638,7 @@
       "name": "security-guidance",
       "source": "./engineering/security-guidance",
       "description": "PreToolUse security reminder hook for Claude Code. Catches 12 common security anti-patterns in Edit/Write/MultiEdit operations BEFORE they happen — command injection (exec, os.system, subprocess shell=True), XSS (innerHTML, dangerouslySetInnerHTML, document.write), SQL injection (f-string queries, .format), unsafe deserialization (pickle, yaml.unsafe_load), code injection (eval, new Function), and GitHub Actions workflow injection. Session-state caching prevents duplicate warnings; 30-day auto-cleanup. Disable per-session with ENABLE_SECURITY_REMINDER=0. Ported from David Dworken at Anthropic.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1679,8 +1679,8 @@
     {
       "name": "business-operations-skills",
       "source": "./business-operations",
-      "description": "Internal BizOps domain. v2.8.0 ships 7 skills: orchestrator + process-mapper (BPMN/bottleneck/cycle-time, Lean+TOC) + vendor-management (scorecard+SLA+3rd-party risk, NIST SP 800-161/ISO 27036) + capacity-planner (Erlang-C queueing math for ops teams, NOT engineering) + internal-comms (ADKAR+Kotter 8-step, NOT marketing) + knowledge-ops (SOP+runbook+KB hygiene with 5W2H, context: fork) + procurement-optimizer (UNSPSC spend categorization + supplier consolidation). Orchestrator uses context: fork to route inquiries via Matt Pocock grill discipline (one question per turn, recommended answer, canon-cited challenge). Every SKILL.md ships a Forcing-question library section. 18 stdlib Python tools, 24+ reference docs. Distinct from business-growth (external sales) and c-level-advisor (strategic).",
-      "version": "2.14.6",
+      "description": "Internal BizOps domain. Ships 8 skills: orchestrator + process-mapper (BPMN/bottleneck/cycle-time, Lean+TOC) + vendor-management (scorecard+SLA+3rd-party risk, NIST SP 800-161/ISO 27036) + capacity-planner (Erlang-C queueing math for ops teams, NOT engineering) + internal-comms (ADKAR+Kotter 8-step, NOT marketing) + knowledge-ops (SOP+runbook+KB hygiene with 5W2H, context: fork) + procurement-optimizer (UNSPSC spend categorization + supplier consolidation) + new-hire-onboarding (preboarding gate, checkable 30/60/90 plans, ramp check). Orchestrator uses context: fork to route inquiries via Matt Pocock grill discipline (one question per turn, recommended answer, canon-cited challenge). Every SKILL.md ships a Forcing-question library section. 21 stdlib Python tools, 24+ reference docs. Distinct from business-growth (external sales) and c-level-advisor (strategic).",
+      "version": "2.14.19",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1719,7 +1719,7 @@
       "name": "commercial-skills",
       "source": "./commercial",
       "description": "Per-deal-and-packaging Commercial domain. v2.8.0 ships 8 skills: orchestrator + pricing-strategist (model picker + Van Westendorp WTP + packaging) + deal-desk (deal scorer + discount approval routing + redline) + partnerships-architect (5-tier classifier + joint GTM + revshare modeler) + channel-economics (cost-to-serve + ROI + mix optimizer) + commercial-policy (data-backed discount matrix + exception flow + linter) + rfp-responder (Shipley structured RFP/RFI/RFQ + win-theme + winrate predictor, context: fork) + commercial-forecaster (4Q-weighted bookings + cohort NRR/GRR + funnel-confidence with mandatory assumption disclosure). Hard rules: pricing outputs model+range (never a single number), deal outputs route to named human approver (never auto-approve), forecast outputs surface conversion assumption, RFP never invents claims for GAP requirements. 21 stdlib Python tools, 28+ reference docs. Distinct from business-growth (sales execution), c-level-advisor/cro-advisor (strategic), finance (close+report).",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1779,7 +1779,7 @@
       "name": "research-ops-skills",
       "source": "./research-ops",
       "description": "Enterprise / cross-functional Research Operations domain — the managed counterpart to the academic research/ domain. v2.9.0 ships 5 skills: orchestrator (context: fork), clinical-research (protocol synopsis, endpoint selection, sample-size/power for means/proportions/survival, phase-gate feasibility), research-finance (R&D budgeting with F&A split, burn/runway, capitalize-vs-expense routing, portfolio ROI), market-research (TAM/SAM/SOM top-down and bottoms-up, survey sampling with FPC, Kotler segmentation), and product-research (goal-matched study design, method-based saturation, insight synthesis flagging single-source anecdotes). Hard rules: outputs are estimates routed to a named clinical or finance owner, market sizes show method + assumptions, product insights require recurrence across independent participants. 24 stdlib Python tools, 12 reference docs. Distinct from ra-qm-team, finance, research/grants, product-team, and marketing-skill.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1874,7 +1874,7 @@
       "name": "compliance-os",
       "source": "./compliance-os",
       "description": "Compliance OS — meta-orchestrator for multi-framework compliance programs spanning 9 frameworks (ISO 27001, ISO 13485, ISO 42001, ISO 14971, EU AI Act, MDR 745, GDPR, SOC 2, FDA QSR). Framework selector, cross-framework control mapper, audit simulator, and consolidated evidence-pool generator (stdlib Python), plus 3 cs-* compliance agents and 3 /cs-* readiness commands.",
-      "version": "2.14.18",
+      "version": "2.14.19",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1914,7 +1914,7 @@
       "name": "behuman",
       "source": "./engineering/behuman",
       "description": "Self-Mirror consciousness loop for human-like AI responses. Adds inner dialogue (Self → Mirror → Conscious Response) to make AI output feel authentic, not robotic. Zero dependencies — pure prompt technique.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1931,7 +1931,7 @@
       "name": "power-user-coach",
       "source": "./engineering/claude-coach",
       "description": "Personal Claude power-user coach. Delivers a personalized, ranked cheat-code glossary on first activation, then surfaces at most one tip per turn when it would genuinely improve the next attempt. Ships cheat-codes glossary, coaching-rules decision tree, three stdlib Python tools, cs-claude-coach agent, and /cs-claude-coach command.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -2041,7 +2041,7 @@
       "name": "compliance-team-eu-ai-act",
       "source": "./ra-qm-team/compliance-team-eu-ai-act",
       "description": "EU AI Act (Regulation (EU) 2024/1689) operational compliance specialist: AI system risk classifier (Articles 5/6/50 + Annex III), conformity assessment planner (Article 43 + Annex IV checklist), and obligation tracker (provider/deployer/importer/distributor + GPAI Articles 51-55). Article-level references and cross-framework mapping to ISO 42001, NIST AI RMF, GDPR. Stdlib-only.",
-      "version": "2.14.18",
+      "version": "2.14.19",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -2059,7 +2059,7 @@
       "name": "compliance-team-iso42001",
       "source": "./ra-qm-team/compliance-team-iso42001",
       "description": "ISO/IEC 42001:2023 AI Management System (AIMS) specialist: AIMS gap analyzer (Clauses 4-10 coverage + remediation priority), AI risk register builder (Annex A 38 controls per ISO 23894), and AIMS audit scheduler (Clause 9.2 cadence + auditor independence). Cross-framework mapping to EU AI Act, NIST AI RMF, ISO 23894. Stdlib-only.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -2124,7 +2124,7 @@
       "name": "cra-readiness",
       "source": "./ra-qm-team/cra-readiness",
       "description": "Get products ready for the EU Cyber Resilience Act (Regulation 2024/2847). Four deterministic stdlib scripts: a scope classifier that sorts a portfolio into default, important class I/II and critical (Annex III/IV), blocks conformity routes Article 32 does not allow, checks support periods and names the CSIRT for Article 14 reports; an Article 14 clock for the 24h/72h/14-day/one-month deadlines live since 11 September 2026; an Annex I/II/VII gap check before the EU declaration of conformity; and an SBOM floor check for CycloneDX and SPDX. Ships cs-cra-officer agent, /cs-cra-readiness and /cs-cra-report commands, 3 cited references and an Article 14 runbook.",
-      "version": "2.14.18",
+      "version": "2.14.19",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -2195,7 +2195,7 @@
       "name": "medical-device-software",
       "source": "./ra-qm-team/medical-device-software",
       "description": "Get medical device software through IEC 62304 and IEC 81001-5-1. Four deterministic stdlib scripts: a software safety classifier (62304 4.3 with A1 external controls and segregation) that also sets the FDA Basic/Enhanced documentation level and flags 524B cyber devices; a lifecycle gap check scoped by class, with IEC 81001-5-1 security activities; a SOUP register check with SBOM cross-check; and a trace matrix release gate. Ships cs-device-software-lead agent, /cs-medical-device-software and /cs-soup-review commands and 4 references with per-claim confidence levels.",
-      "version": "2.14.18",
+      "version": "2.14.19",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -2237,7 +2237,7 @@
       "name": "human-gate",
       "source": "./engineering/human-gate",
       "description": "Human-verification gate for an agent loop: builds a single-file review page (the page itself makes no network request; a reviewed HTML artifact's own https: assets still load), collects batched feedback as structured batch.v1 data instead of chat prose, and refuses to close while a BLOCKER is open, the reviewer is unnamed, or nobody has reviewed. Non-blocking, headless-guarded, round-capped. Stdlib-only.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani",
         "url": "https://alirezarezvani.com"
@@ -2257,7 +2257,7 @@
       "name": "agent-launcher-skills",
       "source": "./agent-launcher",
       "description": "Build, launch, grade, and schedule Claude Managed Agents (CMA) in your own Anthropic account — a plugin re-implementation of Anthropic's launch-your-agent reference skill (Apache-2.0; independent, not a fork). Every session starts with a goal (./my-agent/goal.json, opt-in SessionStart hook, driven by /cs-goal); loop_compiler.py compiles it into a bounded grade->iterate loop (max_iterations 1..20), a recurring cron scheduled-deployment loop, or a single-pass interview->stage->launch workflow. 6 skills: orchestrator (context: fork goal router) + interview + stage-launch + grade-iterate + run-without-you + wrap-up. 18 stdlib-only deterministic scaffolders (no network/API calls; live launches emitted as BYOK curl that never prints the key), 4 agents, 8 commands, hooks, 5 references, 4 assets. Validators enforce CMA limits. Distinct from engineering/agent-harness (generic domain loop) and write-a-skill (authors Claude Code skills, not CMAs).",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -2282,7 +2282,7 @@
       "name": "agent-memory",
       "source": "./engineering/agent-memory",
       "description": "A four-tier memory ladder for Claude Code where promotion is earned by recurrence, not asserted by confidence. L0 raw transcripts are never injected; L1 candidate atoms are gitignored and recalled on lexical relevance per prompt; L2 project context loads each session start; L3 stable persona is always loaded. L1 to L2 needs three distinct sessions spanning two distinct calendar days (a stated claim needs two; a verified claim is the only single-observation path); L2 to L3 needs two projects and thirty days. Two gates refuse rather than guess: a claim altered by the redaction pass never promotes on evidence alone, and a contradicted claim freezes until a human resolves it. Three hooks run the loop unattended and every one fails open. Nothing reaches a committed CLAUDE.md without an explicit human adopt. Ships 5 stdlib scripts, 3 hooks, a cs-memory-curator agent, /cs-memory, a JSON schema, and a 69-check validator. Concept from TencentCloud/TencentDB-Agent-Memory (MIT); no upstream code included.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -2325,7 +2325,7 @@
       "name": "deep-learning-book",
       "source": "./engineering/deep-learning-book",
       "description": "Study companion for the Deep Learning textbook by Goodfellow, Bengio & Courville (MIT Press, 2016), free to read at deeplearningbook.org. Twenty chapter files, a glossary, patterns and a cheatsheet index the whole book, and a delta reference dates it against 2026 practice with per-claim confidence levels: double descent qualifying the U-curve, AdamW splitting weight decay from L2, transformers displacing Chapter 10's recurrence, diffusion growing out of Chapter 18's score matching. Four stdlib tools make it executable — a prerequisite-closed reading-path planner that refuses goals the book does not cover, a training diagnostic running Chapter 11's rules in priority order so a NaN is never reported as overfitting, a capacity planner that ranks 'shrink the model' last when overparameterized, and a parameter/FLOP/activation-memory calculator that refuses a stack whose shapes do not connect. A companion, not a compilation: the book is copyrighted, so nothing here reproduces its text.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -2363,7 +2363,7 @@
       "name": "agent-regression-evals",
       "source": "./engineering/agent-regression-evals",
       "description": "Prove an agent, prompt, model or tool change did not make the agent worse. Three deterministic stdlib scripts: a trajectory checker that grades tool-call paths (strict / unordered / subset / superset match modes, argument matching, forbidden tools that block in every mode, call ceilings); a flake detector that classifies each case as stable or flaky from repeated trials and reports pass@k and pass^k with Wilson intervals; and a paired regression gate that averages trials per case, tests per-case differences with a t-based CI and an exact one-sided McNemar test, and blocks the merge on a significant drop, a critical-case regression, a dropped case, or a quarantine entry without owner and expiry. Ships cs-eval-gatekeeper agent, /cs-agent-evals and /cs-eval-gate commands, 3 references, and a CI job example.",
-      "version": "2.14.5",
+      "version": "2.14.6",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -2407,7 +2407,7 @@
       "name": "readme-polish",
       "source": "./engineering/readme-polish",
       "description": "Upgrade an existing README to the visual and structural standard of the leading repos in its own ecosystem: archetype calibration, component selection, restraint boundaries, honesty rules, and a deterministic lint gate. Ships scripts/check_readme.py, a stdlib-only README gate for dead links, placeholder badges, broken anchors, oversized diagrams and a missing first-screen install command.",
-      "version": "2.14.12",
+      "version": "2.14.13",
       "author": {
         "name": "zhengqiuyang"
       },
@@ -2426,7 +2426,7 @@
       "name": "i18n-localization",
       "source": "./engineering/i18n-localization",
       "description": "Ship a new language without the usual breakage. Three deterministic stdlib scripts: a translation-file checker for JSON/ARB (i18next, ICU), .properties, .strings, Android strings.xml and gettext .po that blocks on missing keys, renamed placeholders, ICU syntax errors, plural/select without other, zero branches that never match and plural categories the target locale needs, from the embedded Unicode CLDR 49 table (ru few/many, ar six forms); a hardcoded-string scanner for React, Vue, Svelte and HTML that flags text and user-facing attributes outside t(), concatenated translations, locale-less toLocaleString and '$' + amount; and a pseudo-locale generator (en-XA accented and expanded, ar-XB right-to-left) that keeps placeholders and ICU syntax intact. Ships cs-i18n-engineer agent, /cs-i18n-check and /cs-pseudo-locale commands and 3 cited references.",
-      "version": "2.14.7",
+      "version": "2.14.8",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -2473,7 +2473,7 @@
       "name": "coding-agent-rollout",
       "source": "./engineering/coding-agent-rollout",
       "description": "Roll Claude Code out to a team with guardrails you can check. Four deterministic stdlib scripts: a settings linter that reads shared, local, user and managed settings together (array merge, deny-ask-allow order) and blocks blanket shell allows, pre-approved destructive commands and committed credentials; an MCP and plugin inventory that blocks anything missing from your approved list or holding a literal secret, and flags unpinned or plain-http servers; a CLAUDE.md layering audit that resolves every layer and @import and flags broken imports, contradictions, secrets and resident size; and a privacy-safe adoption tracker that turns local session files into counts only and classifies the rollout as PILOT, SPREADING, EMBEDDED or STALLED. Ships cs-claude-code-rollout agent, /cs-claude-rollout and /cs-claude-settings-lint commands, 3 references, a baseline managed-settings policy and a four-phase rollout plan.",
-      "version": "2.14.8",
+      "version": "2.14.9",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -2556,6 +2556,28 @@
       "category": "development"
     },
     {
+      "name": "metric-contracts",
+      "source": "./engineering/metric-contracts",
+      "description": "Keep business metrics (revenue, active users, MRR, churn) to one owned, versioned definition and find out why two dashboards disagree. Three deterministic stdlib scripts over dbt's semantic_manifest.json (legacy and 1.12 spec) or a plain contract JSON: a 13-rule definition linter (owner, unresolved inputs, average of ratios, count vs count_distinct, summed balances, duplicate and conflicting definitions); a base-vs-head metric diff that classifies breaking, renamed, removed, affected and cosmetic changes, requires a version bump and names the dbt exposures to warn; and a two-source reconciler that names the pattern of the gap (time zone bucketing, unit or VAT scale, step change, late data, excluded subset, join fan-out). Ships cs-metric-steward agent, /cs-metric-check and /cs-metric-reconcile commands and 3 cited references. No warehouse access.",
+      "version": "2.14.23",
+      "author": {
+        "name": "Alireza Rezvani"
+      },
+      "keywords": [
+        "metrics",
+        "semantic-layer",
+        "dbt",
+        "metricflow",
+        "data-contracts",
+        "analytics-engineering",
+        "kpi",
+        "reconciliation",
+        "breaking-changes",
+        "bi"
+      ],
+      "category": "development"
+    },
+    {
       "name": "support-ops",
       "source": "./business-growth/support-ops",
       "description": "Run a customer support queue on numbers from a helpdesk ticket export. Three deterministic stdlib scripts: an SLA check that measures first-response and resolution attainment on business or calendar hours with holidays, counts open breaches as misses and lists tickets due next; a staffing planner using Erlang C for phone and chat (service level, ASA, occupancy cap, shrinkage, chat concurrency) and workload with backlog drain for email, with the roster gap per interval; and a deflection finder that ranks contact reasons and routes each to a help-center article, a macro or a product fix. Ships cs-support-ops-lead agent, /cs-support-sla, /cs-support-staffing and /cs-support-deflection commands and 3 cited references.",
@@ -2575,6 +2597,27 @@
         "support-operations"
       ],
       "category": "business-growth"
+    },
+    {
+      "name": "new-hire-onboarding",
+      "source": "./business-operations/new-hire-onboarding",
+      "description": "Get a new hire's first day and first 90 days right from one JSON file per hire. Three deterministic stdlib scripts: a preboarding gate that dates every task (contract, laptop, accounts, payroll, day-one agenda) against the start date in business days, applies the US I-9 and UK right-to-work deadlines and refuses a start with no named manager or buddy; a 30/60/90 plan builder that refuses milestones nobody could check and books day-30/60/90 checkpoints and weekly buddy meetings; and a ramp check that finds missed checkpoints, overdue milestones and a lapsed buddy without ever judging probation. Ships cs-onboarding-lead agent, /cs-preboarding-check, /cs-onboarding-plan and /cs-ramp-check commands and 3 cited references.",
+      "version": "2.14.18",
+      "author": {
+        "name": "Alireza Rezvani"
+      },
+      "keywords": [
+        "onboarding",
+        "new-hire",
+        "preboarding",
+        "30-60-90",
+        "i-9",
+        "right-to-work",
+        "buddy",
+        "people-ops",
+        "hr"
+      ],
+      "category": "business-operations"
     }
   ]
 }

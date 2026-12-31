@@ -1,5 +1,14 @@
 # Values.yaml Design Reference
 
+## Contents
+
+- [Design Principles](#design-principles)
+- [Standard Values Structure](#standard-values-structure)
+- [Anti-Patterns](#anti-patterns)
+- [Override Patterns](#override-patterns)
+- [Type Safety with values.schema.json](#type-safety-with-valuesschemajson)
+- [Testing Values](#testing-values)
+
 ## Design Principles
 
 ### 1. Every Value Is Documented

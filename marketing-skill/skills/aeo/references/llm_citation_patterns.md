@@ -1,5 +1,15 @@
 # LLM Citation Patterns — How ChatGPT, Perplexity, Claude, Gemini, and Mistral Choose Sources
 
+## Contents
+
+- [The Five Players (as of 2026)](#the-five-players-as-of-2026)
+- [Per-LLM Citation Behavior](#per-llm-citation-behavior)
+- [Citation Correlation Across LLMs](#citation-correlation-across-llms)
+- [What Triggers Citation (Empirical)](#what-triggers-citation-empirical)
+- [Time-Sensitivity of Citation](#time-sensitivity-of-citation)
+- [Operational Discipline](#operational-discipline)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers one decision: **for a given query, how does each major LLM decide which sources to cite — and what does this imply for AEO strategy?**
 
 ## The Five Players (as of 2026)

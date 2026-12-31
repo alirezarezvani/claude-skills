@@ -236,7 +236,7 @@ LI_LeadGen_CMOs-SaaS_Whitepaper_{MonYY}
 
 ### Weekly Review
 
-Run both tools on the week's numbers, then review:
+Run both tools on the week's numbers, then review. Treat one week as a reading, not a trend: compare against the trailing 6+ weeks before any pause, scale or budget move.
 - Spend vs. budget pacing
 - CPA/ROAS vs. targets — from `roas_calculator.py`, margin-adjusted, not platform-reported
 - Account health score trend — from `ad_health_scorer.py`; investigate any category that dropped

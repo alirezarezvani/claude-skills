@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "name": "gemini-cli-skills",
-  "total_skills": 474,
+  "total_skills": 475,
   "skills": [
     {
       "name": "content-strategist",
@@ -242,6 +242,11 @@
       "name": "knowledge-ops",
       "category": "business-operations",
       "description": "Use when writing, checking or cleaning up SOPs and runbooks. Generates them with sop_generator.py, checks 5W2H completeness and links with runbook_validator.py and ingests an existing knowledge base with kb_ingester.py."
+    },
+    {
+      "name": "new-hire-onboarding",
+      "category": "business-operations",
+      "description": "Use when someone new is joining a team and the first day, first week or first 90 days need to go right: a 30/60/90-day onboarding plan for a new hire, a preboarding checklist before the start date (laptop, accounts, signed contract, I-9 or right-to-work check, a named buddy), or a check on how a new employee's ramp-up is going against their plan. Works from a small JSON file with stdlib scripts."
     },
     {
       "name": "process-mapper",
@@ -1424,6 +1429,11 @@
       "description": "Use to land the winning AgentHub branch, archive the others and clean up worktrees."
     },
     {
+      "name": "metric-contracts",
+      "category": "engineering-advanced",
+      "description": "Use when two dashboards or teams report different numbers for the same metric (revenue, active users, churn, MRR), when a dbt semantic layer or MetricFlow metric changes in a PR and you need to know what it breaks, or when defining metrics with an owner, version and one agreed definition. Lints semantic_manifest.json, diffs metric definitions for breaking changes, reconciles two sources."
+    },
+    {
       "name": "migration-architect",
       "category": "engineering-advanced",
       "description": "Plan a migration with zero or minimal downtime: phased plan, compatibility check, rollback scripts, for schemas, databases and services. Load whenever the user must change a live table, move a database or cut over without downtime."
@@ -2388,7 +2398,7 @@
       "description": "Business-growth resources"
     },
     "business-operations": {
-      "count": 7,
+      "count": 8,
       "description": "Business-operations resources"
     },
     "c-level": {
@@ -2416,7 +2426,7 @@
       "description": "Engineering resources"
     },
     "engineering-advanced": {
-      "count": 99,
+      "count": 100,
       "description": "Engineering-advanced resources"
     },
     "finance": {

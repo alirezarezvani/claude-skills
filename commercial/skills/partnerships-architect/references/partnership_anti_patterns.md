@@ -1,5 +1,11 @@
 # Partnership Anti-Patterns
 
+## Contents
+
+- [Core principle](#core-principle)
+- [The 8 anti-patterns (named and indexed)](#the-8-anti-patterns-named-and-indexed)
+- [Sources (≥ 7 authoritative references)](#sources--7-authoritative-references)
+
 The named failure modes encoded as warnings and validation errors across the three
 scripts. Each anti-pattern below is sourced from real channel post-mortems and the
 academic literature on channel economics. If your partnership program has any of these,

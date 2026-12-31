@@ -1,5 +1,11 @@
 # Persona Voices
 
+## Contents
+
+- [Voice Profile Template](#voice-profile-template)
+- [Per-Role Specs](#per-role-specs)
+- [Drift Prevention](#drift-prevention)
+
 Each cs-* agent has a **moderate** voice profile: distinct opening line and closing handoff, neutral rigorous analysis in the body. This keeps the personas memorable without becoming gimmicky.
 
 ## Voice Profile Template

@@ -1,5 +1,17 @@
 # Database Selection Decision Tree
 
+## Contents
+
+- [Overview](#overview)
+- [Decision Framework](#decision-framework)
+- [Decision Tree](#decision-tree)
+- [Database Categories Deep Dive](#database-categories-deep-dive)
+- [Selection Criteria Matrix](#selection-criteria-matrix)
+- [Decision Checklist](#decision-checklist)
+- [Common Decision Patterns](#common-decision-patterns)
+- [Migration Strategies](#migration-strategies)
+- [Conclusion](#conclusion)
+
 ## Overview
 
 Choosing the right database technology is crucial for application success. This guide provides a systematic approach to database selection based on specific requirements, data patterns, and operational constraints.

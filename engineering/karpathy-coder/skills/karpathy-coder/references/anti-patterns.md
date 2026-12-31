@@ -1,5 +1,13 @@
 # Anti-Patterns Gallery
 
+## Contents
+
+- [Principle #1 — Think Before Coding](#principle-1--think-before-coding)
+- [Principle #2 — Simplicity First](#principle-2--simplicity-first)
+- [Principle #3 — Surgical Changes](#principle-3--surgical-changes)
+- [Principle #4 — Goal-Driven Execution](#principle-4--goal-driven-execution)
+- [Quick-reference decision table](#quick-reference-decision-table)
+
 Before/after examples for each of the 4 Karpathy principles. Use these to calibrate your reviews.
 
 ## Principle #1 — Think Before Coding

@@ -1,5 +1,16 @@
 # URL Design Guide
 
+## Contents
+
+- [Universal URL Rules](#universal-url-rules)
+- [SaaS / B2B Software](#saas--b2b-software)
+- [Blog / Content Site](#blog--content-site)
+- [E-Commerce](#e-commerce)
+- [Local Business / Service Area](#local-business--service-area)
+- [URL Redirect Mapping (When Restructuring)](#url-redirect-mapping-when-restructuring)
+- [Canonicalization](#canonicalization)
+- [HTTP Status Code Reference](#http-status-code-reference)
+
 URL structure by site type — with examples of what good and bad looks like in practice.
 
 ---

@@ -1,5 +1,18 @@
 # Campaign Metrics Benchmarks
 
+## Contents
+
+- [How to Use This Reference](#how-to-use-this-reference)
+- [Click-Through Rate (CTR) Benchmarks](#click-through-rate-ctr-benchmarks)
+- [Cost Per Click (CPC) Benchmarks](#cost-per-click-cpc-benchmarks)
+- [Cost Per Mille / Thousand Impressions (CPM) Benchmarks](#cost-per-mille--thousand-impressions-cpm-benchmarks)
+- [Cost Per Acquisition (CPA) Benchmarks](#cost-per-acquisition-cpa-benchmarks)
+- [Cost Per Lead (CPL) Benchmarks](#cost-per-lead-cpl-benchmarks)
+- [Return on Ad Spend (ROAS) Benchmarks](#return-on-ad-spend-roas-benchmarks)
+- [Conversion Rate Benchmarks](#conversion-rate-benchmarks)
+- [Seasonal Adjustments](#seasonal-adjustments)
+- [Using Benchmarks Effectively](#using-benchmarks-effectively)
+
 Industry benchmark reference for marketing campaign performance metrics. Use these benchmarks to contextualize your campaign results, identify underperformance, and set realistic targets.
 
 ---

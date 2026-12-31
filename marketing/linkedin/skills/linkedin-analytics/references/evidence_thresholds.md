@@ -1,5 +1,14 @@
 # Evidence Thresholds — why most LinkedIn "insights" are noise
 
+## Contents
+
+- [The four gates](#the-four-gates)
+- [Why a found pattern is a hypothesis, not a finding](#why-a-found-pattern-is-a-hypothesis-not-a-finding)
+- [The uncomfortable arithmetic](#the-uncomfortable-arithmetic)
+- [Things that are not evidence](#things-that-are-not-evidence)
+- [What to do instead of measuring more](#what-to-do-instead-of-measuring-more)
+- [Sources](#sources)
+
 The characteristic sentence of LinkedIn analytics is: "carousels do 3x better for
 me." It is usually built on four posts. With engagement as heavy-tailed as it is,
 four posts will show a 3x difference between almost any two groups you care to

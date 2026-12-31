@@ -1,5 +1,15 @@
 # What To Keep — facts and skills, not logs
 
+## Contents
+
+- [1. More memory can make an agent worse](#1-more-memory-can-make-an-agent-worse)
+- [2. Density is the metric, not volume](#2-density-is-the-metric-not-volume)
+- [3. Memento — the model manages its own context](#3-memento--the-model-manages-its-own-context)
+- [4. The three record types, and how to tell them apart](#4-the-three-record-types-and-how-to-tell-them-apart)
+- [5. What this means for your write path](#5-what-this-means-for-your-write-path)
+- [Sources](#sources)
+- [Related tools in this skill](#related-tools-in-this-skill)
+
 > The Microsoft lens: *what is worth keeping?*
 >
 > Every figure is attributed with a confidence level.

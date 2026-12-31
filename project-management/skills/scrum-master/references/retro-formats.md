@@ -1,5 +1,17 @@
 # Sprint Retrospective Formats
 
+## Contents
+
+- [Start/Stop/Continue](#startstopcontinue)
+- [Glad/Sad/Mad](#gladsadmad)
+- [4Ls (Liked, Learned, Lacked, Longed For)](#4ls-liked-learned-lacked-longed-for)
+- [Sailboat](#sailboat)
+- [Timeline](#timeline)
+- [Starfish](#starfish)
+- [Speed Dating](#speed-dating)
+- [Three Little Pigs](#three-little-pigs)
+- [Facilitation Best Practices](#facilitation-best-practices)
+
 ## Start/Stop/Continue
 
 **Best for:** Teams new to retrospectives, quick format

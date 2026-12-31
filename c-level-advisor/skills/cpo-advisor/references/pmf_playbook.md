@@ -1,5 +1,17 @@
 # PMF Playbook
 
+## Contents
+
+- [What PMF Actually Is](#what-pmf-actually-is)
+- [Step 1: Find Your Best Customers First](#step-1-find-your-best-customers-first)
+- [Step 2: Measure the Three PMF Signals](#step-2-measure-the-three-pmf-signals)
+- [Step 3: Run PMF Experiments (Pre-PMF)](#step-3-run-pmf-experiments-pre-pmf)
+- [Step 4: Validate PMF (Post-Signal, Pre-Scale)](#step-4-validate-pmf-post-signal-pre-scale)
+- [PMF by Business Model](#pmf-by-business-model)
+- [After PMF: The Scaling Trap](#after-pmf-the-scaling-trap)
+- [How to Know When PMF Is Slipping](#how-to-know-when-pmf-is-slipping)
+- [Quick Reference](#quick-reference)
+
 How to find product-market fit, measure it, and not lose it. Steps, not theory.
 
 ---

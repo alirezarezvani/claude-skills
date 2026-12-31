@@ -1,5 +1,18 @@
 # Bottleneck Anti-Patterns
 
+## Contents
+
+- [Sources](#sources)
+- [AP-1. Optimizing the non-constraint](#ap-1-optimizing-the-non-constraint)
+- [AP-2. Adding resources before identifying the constraint](#ap-2-adding-resources-before-identifying-the-constraint)
+- [AP-3. Mistaking wait time for processing time](#ap-3-mistaking-wait-time-for-processing-time)
+- [AP-4. Inspection-as-quality](#ap-4-inspection-as-quality)
+- [AP-5. Optimizing the documented process, not the actual one](#ap-5-optimizing-the-documented-process-not-the-actual-one)
+- [AP-6. Batched approvals as the default](#ap-6-batched-approvals-as-the-default)
+- [AP-7. Local efficiency metrics](#ap-7-local-efficiency-metrics)
+- [AP-8. Skipping the value-stream map and going straight to automation](#ap-8-skipping-the-value-stream-map-and-going-straight-to-automation)
+- [AP-9. Treating cycle time as fixed](#ap-9-treating-cycle-time-as-fixed)
+
 Seven plus specific anti-patterns that recur in business-process improvement
 work. Each is sourced to primary literature, and each has a corresponding
 detection or recommendation in the skill's tools.

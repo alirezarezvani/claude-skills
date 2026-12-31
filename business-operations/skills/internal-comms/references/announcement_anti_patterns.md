@@ -1,5 +1,18 @@
 # Internal-Comms Announcement Anti-Patterns
 
+## Contents
+
+- [1. Slack-only announcement of a layoff (or any disruptive change)](#1-slack-only-announcement-of-a-layoff-or-any-disruptive-change)
+- [2. Passive voice for accountability — "decisions have been made"](#2-passive-voice-for-accountability--decisions-have-been-made)
+- [3. Magnitude downplay — "minor restructuring" for a 30% RIF](#3-magnitude-downplay--minor-restructuring-for-a-30-rif)
+- [4. Celebratory framing for a job cut](#4-celebratory-framing-for-a-job-cut)
+- [5. Leadership absent on day-of](#5-leadership-absent-on-day-of)
+- [6. No manager talking points (managers find out same time as ICs)](#6-no-manager-talking-points-managers-find-out-same-time-as-ics)
+- [7. No follow-up touchpoints](#7-no-follow-up-touchpoints)
+- [8. No FAQ for a disruptive change](#8-no-faq-for-a-disruptive-change)
+- [Case-study sources](#case-study-sources)
+- [Sources at a glance](#sources-at-a-glance)
+
 Eight specific anti-patterns drawn from Prosci research, MIT Sloan layoffs research, HBR transparent-leadership work, and three case studies of public failures. Each is a "do not send" signal when surfaced by the skill's validators.
 
 ---

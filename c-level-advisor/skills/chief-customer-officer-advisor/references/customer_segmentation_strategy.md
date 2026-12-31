@@ -1,5 +1,15 @@
 # Customer Segmentation Strategy — The Decision: "How do we invest differently across customers?"
 
+## Contents
+
+- [The Failure Mode](#the-failure-mode)
+- [The 4-Tier Framework](#the-4-tier-framework)
+- [ICP Fit Scoring (0-10 weighted)](#icp-fit-scoring-0-10-weighted)
+- [The Kill List (politically difficult, financially obvious)](#the-kill-list-politically-difficult-financially-obvious)
+- [Tier Transition Triggers](#tier-transition-triggers)
+- [Why Segmentation Is Strategic, Not Operational](#why-segmentation-is-strategic-not-operational)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **which customers get how much investment from CS — and why?**
 
 Pair with `scripts/customer_segmentation_designer.py` for automation.

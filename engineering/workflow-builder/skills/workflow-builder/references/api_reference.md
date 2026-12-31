@@ -1,5 +1,18 @@
 # Workflow API Reference
 
+## Contents
+
+- [1. `meta` declaration](#1-meta-declaration)
+- [2. Injected globals](#2-injected-globals)
+- [3. `agent()` options](#3-agent-options)
+- [4. `pipeline()` vs `parallel()`](#4-pipeline-vs-parallel)
+- [5. `budget` object](#5-budget-object)
+- [6. Caps & limits](#6-caps--limits)
+- [7. Sandbox restrictions](#7-sandbox-restrictions)
+- [8. Execution & resume](#8-execution--resume)
+- [9. Enabling the feature](#9-enabling-the-feature)
+- [Sources](#sources)
+
 Complete surface for Claude Code's Workflow tool: every global, option, cap, and constant a workflow `.js` file can rely on. A workflow file has exactly two parts in order — a `meta` literal, then an async body that uses the injected globals below.
 
 ## 1. `meta` declaration

@@ -1,5 +1,11 @@
 # Queueing Theory Canon for Ops Capacity Planning
 
+## Contents
+
+- [The Canon](#the-canon)
+- [How These Connect to the Tools](#how-these-connect-to-the-tools)
+- [The One-Sentence Summary](#the-one-sentence-summary)
+
 Capacity planning for ops teams (Support, CX, BizOps, Finance ops, IT ops)
 without queueing theory is guesswork. The fundamental insight: as
 utilization approaches 100%, wait time approaches infinity non-linearly.

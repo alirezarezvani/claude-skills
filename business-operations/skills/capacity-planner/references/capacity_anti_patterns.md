@@ -1,5 +1,14 @@
 # Capacity Planning Anti-Patterns
 
+## Contents
+
+- [The Anti-Patterns](#the-anti-patterns)
+- [Additional Anti-Patterns Worth Naming](#additional-anti-patterns-worth-naming)
+- [Christensen-Raynor on Resource Allocation](#christensen-raynor-on-resource-allocation)
+- [Lencioni and Goldratt: The Two Disciplines](#lencioni-and-goldratt-the-two-disciplines)
+- [McKinsey + MIT Sloan on Queueing-Blind Staffing](#mckinsey--mit-sloan-on-queueing-blind-staffing)
+- [The Closing Discipline](#the-closing-discipline)
+
 Every ops leader who has missed a peak season has fallen into one or
 more of these patterns. The math (queueing-theory-canon.md) and the
 people factors (ops-workforce-planning-canon.md) make each of these

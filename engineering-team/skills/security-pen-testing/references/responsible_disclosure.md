@@ -1,5 +1,14 @@
 # Responsible Disclosure Guide
 
+## Contents
+
+- [Disclosure Timeline Templates](#disclosure-timeline-templates)
+- [Communication Templates](#communication-templates)
+- [Legal Considerations](#legal-considerations)
+- [Bug Bounty Program Integration](#bug-bounty-program-integration)
+- [CVE Request Process](#cve-request-process)
+- [Key Principles Summary](#key-principles-summary)
+
 A complete guide for responsibly reporting security vulnerabilities found during authorized testing or independent security research.
 
 ---

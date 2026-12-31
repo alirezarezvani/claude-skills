@@ -1,5 +1,16 @@
 # Technology Evaluation Framework
 
+## Contents
+
+- [Evaluation Process](#evaluation-process)
+- [Evaluation Criteria Matrix](#evaluation-criteria-matrix)
+- [Vendor Evaluation Template](#vendor-evaluation-template)
+- [Build vs Buy Decision Framework](#build-vs-buy-decision-framework)
+- [Proof of Concept Guidelines](#proof-of-concept-guidelines)
+- [Technology Categories](#technology-categories)
+- [Continuous Evaluation](#continuous-evaluation)
+- [Decision Documentation](#decision-documentation)
+
 ## Evaluation Process
 
 ### Phase 1: Requirements Gathering (Week 1)

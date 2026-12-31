@@ -1,5 +1,13 @@
 # Summary Templates Reference
 
+## Contents
+
+- [Academic Paper (IMRAD)](#academic-paper-imrad)
+- [Web Article (Claim-Evidence-Implication)](#web-article-claim-evidence-implication)
+- [Technical Report (Executive Summary)](#technical-report-executive-summary)
+- [Comparative Analysis (Matrix + Synthesis)](#comparative-analysis-matrix--synthesis)
+- [Literature Review (Thematic)](#literature-review-thematic)
+
 ## Academic Paper (IMRAD)
 
 Use for peer-reviewed journal articles, conference papers, and research studies.

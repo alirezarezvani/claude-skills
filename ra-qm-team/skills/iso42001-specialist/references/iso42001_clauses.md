@@ -1,5 +1,17 @@
 # ISO/IEC 42001:2023 — Clauses 4-10 Walkthrough
 
+## Contents
+
+- [Annex SL High-Level Structure](#annex-sl-high-level-structure)
+- [Clause 4 — Context of the Organization](#clause-4--context-of-the-organization)
+- [Clause 5 — Leadership](#clause-5--leadership)
+- [Clause 6 — Planning](#clause-6--planning)
+- [Clause 7 — Support](#clause-7--support)
+- [Clause 8 — Operation](#clause-8--operation)
+- [Clause 9 — Performance Evaluation](#clause-9--performance-evaluation)
+- [Clause 10 — Improvement](#clause-10--improvement)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **for each clause of ISO 42001, what audit evidence does the certification body expect, and which existing ISMS/QMS artifact can I reuse?**
 
 Pair with `scripts/aims_gap_analyzer.py` for automated coverage scoring.

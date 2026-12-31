@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **new-hire-onboarding** (business-operations; standalone plugin and in business-operations-skills): get a new hire's first day and first 90 days right from one JSON file. `preboarding_gate.py` dates every task (contract, laptop, accounts, payroll, day-one agenda) against the start date in business days, applies the US I-9 (Section 2 within 3 business days) and UK right-to-work (before day one) deadlines and returns NOT_READY with no named manager or buddy; `plan_builder.py` builds a 30/60/90 plan and refuses milestones with no `done_when`; `ramp_check.py` finds missed checkpoints, overdue milestones, a lapsed buddy and manager gaps, and never judges probation. `cs-onboarding-lead` agent, `/cs-preboarding-check`, `/cs-onboarding-plan`, `/cs-ramp-check`, 3 references and a skill-router hook (also in business-operations-skills; off with `SKILL_ROUTER=0`); the "onboarding raises retention 82%" figure is flagged as having no public primary study. Builds the October audit's proposal #8.
+
 ### Fixed
 - **api-design-reviewer** (engineering-advanced-skills): `breaking_change_detector.py` now reports a required response header that is removed or made optional (for example `Location` after a 202), following local `$ref`s, with a regression test in `scripts/test_api_response_headers.py` (#1238, thanks @h-gunasekara).
 - **agenthub** (agenthub, engineering-advanced-skills): merge cleanup removes loser worktrees before deleting their branches, and checks that each archive tag points at its branch tip, so a stale tag no longer lets a loser commit lose its last ref (#1227, fixes #1225, thanks @CJstate).
@@ -57,6 +60,9 @@ again. No renames; `claude plugin update` picks up the changed plugins.
   - **cra-readiness:** Delegated Regulation (EU) 2026/881 on delayed dissemination (Art 14(9)) added; harmonised-standards status as of Nov 2026 (EN 40000-1-1/-1-2 ratified, none cited); SRP launch confirmed from ENISA's press release; Digital Omnibus status updated to the Council mandate.
   - **nis2-readiness:** pending changes in COM(2026) 13 (small mid-caps, ransomware data, ENISA registry) and the Digital Omnibus Council mandate (national single entry point, GDPR 96 h); 2026 Court referrals.
   - **dora-readiness:** Delegated Regulation (EU) 2025/532 on subcontracting, the 18 Nov 2025 CTPP list and the Art 31(12) subsidiary window, and the Omnibus change to Art 19.
+
+### Fixed
+- **Trigger-rate gate**: drafting held-out prompts for a new skill now retries up to 3 times when the drafter returns malformed JSON or no usable case for the skill (wrong path, wrong prompt count), and names the reason, instead of reporting the skill NOT_MEASURED with no detail and failing the PR.
 
 ## [2.14.17] - 2026-11-26 — app-store-optimization Google Play title limit fix
 

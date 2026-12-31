@@ -1,6 +1,7 @@
 ---
 name: priced-in-growth
 description: Solve for the revenue growth implied by a stock price and stress-test the assumptions. Use when a user asks what growth is priced in, whether a valuation is demanding, or to reverse a DCF with their own inputs.
+license: MIT
 ---
 
 # Priced-In Growth

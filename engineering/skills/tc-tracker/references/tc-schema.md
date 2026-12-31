@@ -4,13 +4,13 @@
 
 - [Top-Level Fields](#top-level-fields)
 - [description](#description)
-- [files_affected (array of objects)](#filesaffected-array-of-objects)
-- [revision_history (array of objects, append-only)](#revisionhistory-array-of-objects-append-only)
-- [test_cases (array of objects)](#testcases-array-of-objects)
+- [files_affected (array of objects)](#files_affected-array-of-objects)
+- [revision_history (array of objects, append-only)](#revision_history-array-of-objects-append-only)
+- [test_cases (array of objects)](#test_cases-array-of-objects)
 - [approval](#approval)
-- [session_context](#sessioncontext)
+- [session_context](#session_context)
 - [metadata](#metadata)
-- [Registry Schema (`tc_registry.json`)](#registry-schema-tcregistryjson)
+- [Registry Schema (`tc_registry.json`)](#registry-schema-tc_registryjson)
 
 A TC record is a JSON object stored at `docs/TC/records/<TC-ID>/tc_record.json`. Every record is validated against this schema and a state machine on every write.
 

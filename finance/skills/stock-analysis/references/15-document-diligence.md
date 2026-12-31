@@ -16,7 +16,7 @@ Everything else in this skill assumes the inputs are real. This file is where yo
 - [7. Segment note](#7-segment-note)
 - [8. The auditor's report — read this in full, every year](#8-the-auditors-report--read-this-in-full-every-year)
 - [9. Consolidated vs standalone, AOC-1 and the subsidiary map](#9-consolidated-vs-standalone-aoc-1-and-the-subsidiary-map)
-- [10. Earnings-call transcripts and Q&A behaviour](#10-earnings-call-transcripts-and-qa-behaviour)
+- [10. Earnings-call transcripts and management Q&A behaviour](#10-earnings-call-transcripts-and-management-qa-behaviour)
 - [11. Investor presentations vs audited filings](#11-investor-presentations-vs-audited-filings)
 - [12. DRHP / RHP / S-1 and offer documents](#12-drhp--rhp--s-1-and-offer-documents)
 - [13. Credit rating rationales and rating actions](#13-credit-rating-rationales-and-rating-actions)

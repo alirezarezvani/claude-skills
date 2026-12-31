@@ -5,7 +5,7 @@
 - [Core principle](#core-principle)
 - [The 3-tier discipline](#the-3-tier-discipline)
 - [Source register (≥ 7 cited)](#source-register--7-cited)
-- [Calibration table — used by `bookings_forecaster.py`](#calibration-table--used-by-bookingsforecasterpy)
+- [Calibration table — used by `bookings_forecaster.py`](#calibration-table--used-by-bookings_forecasterpy)
 - [Hard rules surfaced from canon](#hard-rules-surfaced-from-canon)
 
 Curated, opinionated knowledge base for SaaS bookings + ARR forecasting. Source material behind

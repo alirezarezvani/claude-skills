@@ -1,5 +1,19 @@
 # Single-File HTML Discipline — Why Inline + CDN-Only Externals
 
+## Contents
+
+- [The Core Claim](#the-core-claim)
+- [What "Self-Contained" Means](#what-self-contained-means)
+- [What's NOT Self-Contained (Allowed Externals)](#whats-not-self-contained-allowed-externals)
+- [Why Inline, Not Separate Files](#why-inline-not-separate-files)
+- [When Single-File Breaks Down](#when-single-file-breaks-down)
+- [Accessibility Minimums](#accessibility-minimums)
+- [File Size Targets](#file-size-targets)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist (Per Generation)](#operational-checklist-per-generation)
+- [Why This Discipline Beats Alternatives](#why-this-discipline-beats-alternatives)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **why does the landing skill output a single self-contained `.html` file with all CSS + JS inline (rather than separate files or a build pipeline), and what does "self-contained" actually mean?**
 
 ## The Core Claim

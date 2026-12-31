@@ -1,4 +1,14 @@
 # Mental Models Catalog for Marketing
+
+## Contents
+
+- [Foundational Thinking Models](#foundational-thinking-models)
+- [Understanding Buyers & Human Psychology](#understanding-buyers--human-psychology)
+- [Influencing Behavior & Persuasion](#influencing-behavior--persuasion)
+- [Pricing Psychology](#pricing-psychology)
+- [Design & Delivery Models](#design--delivery-models)
+- [Growth & Scaling Models](#growth--scaling-models)
+
 ## Foundational Thinking Models
 
 These models sharpen your strategy and help you solve the right problems.

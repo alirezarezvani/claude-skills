@@ -1,5 +1,11 @@
 # Ops Workforce Planning Canon
 
+## Contents
+
+- [The Canon](#the-canon)
+- [How These Connect to the Tools](#how-these-connect-to-the-tools)
+- [The Hard Truths](#the-hard-truths)
+
 Capacity sizing is half the answer. The other half is the human reality
 of hiring, ramping, retaining, and structuring the people who staff the
 queue. This reference assembles the operational-leadership canon needed

@@ -1,5 +1,14 @@
 # Scenario Planning Reference
 
+## Contents
+
+- [Shell's Scenario Planning Methodology](#shells-scenario-planning-methodology)
+- [Monte Carlo Thinking for Startups](#monte-carlo-thinking-for-startups)
+- [Pre-Mortem Technique](#pre-mortem-technique)
+- [Cascade Effect Mapping](#cascade-effect-mapping)
+- [Trigger-Based Contingency Plans](#trigger-based-contingency-plans)
+- [How Many Scenarios to Model](#how-many-scenarios-to-model)
+
 ## Shell's Scenario Planning Methodology
 
 Shell invented modern scenario planning in the 1970s after the oil crisis. Core insight: **scenarios are not forecasts — they're tools for thinking.**

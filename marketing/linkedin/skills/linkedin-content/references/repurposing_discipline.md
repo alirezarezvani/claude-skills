@@ -1,5 +1,15 @@
 # Repurposing Discipline — one idea, many surfaces, no duplicates
 
+## Contents
+
+- [What makes a unit standalone](#what-makes-a-unit-standalone)
+- [The reuse ledger](#the-reuse-ledger)
+- [What you always have to add](#what-you-always-have-to-add)
+- [Source types and what they yield](#source-types-and-what-they-yield)
+- [Cross-platform, not just within LinkedIn](#cross-platform-not-just-within-linkedin)
+- [Frequency](#frequency)
+- [Sources](#sources)
+
 Repurposing is the highest-leverage move available to anyone who already produces
 work: a talk, an article, a README, an internal write-up, a customer call you
 took notes on. It is also the fastest route to a feed that feels like a rerun.

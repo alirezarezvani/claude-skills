@@ -1,5 +1,18 @@
 # SQL Query Patterns Reference
 
+## Contents
+
+- [JOIN Patterns](#join-patterns)
+- [Common Table Expressions (CTEs)](#common-table-expressions-ctes)
+- [Window Functions](#window-functions)
+- [Subquery Patterns](#subquery-patterns)
+- [Aggregation Patterns](#aggregation-patterns)
+- [UPSERT Patterns](#upsert-patterns)
+- [JSON Operations](#json-operations)
+- [Pagination Patterns](#pagination-patterns)
+- [Bulk Operations](#bulk-operations)
+- [Utility Patterns](#utility-patterns)
+
 Common query patterns for everyday database operations. All examples use PostgreSQL syntax with dialect notes where they differ.
 
 ---

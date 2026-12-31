@@ -1,5 +1,13 @@
 # Product/Market Fit & Bias-to-Build Canon
 
+## Contents
+
+- [Product/market fit: before vs after](#productmarket-fit-before-vs-after)
+- [Bias to build: "It's Time to Build"](#bias-to-build-its-time-to-build)
+- [Software is eating the world (why the leverage is in software)](#software-is-eating-the-world-why-the-leverage-is-in-software)
+- [Steel-man (per the operating prompt)](#steel-man-per-the-operating-prompt)
+- [Sources](#sources)
+
 Two Andreessen ideas the skill operationalizes: (1) the obsessive focus on **product/market fit**
 as the only milestone that matters, and (2) the **bias to build** — action over deliberation.
 

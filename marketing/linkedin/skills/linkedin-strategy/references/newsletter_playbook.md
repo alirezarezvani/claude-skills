@@ -1,5 +1,16 @@
 # Newsletter Playbook — a standing promise, priced before it is made
 
+## Contents
+
+- [Eligibility — what LinkedIn actually says](#eligibility--what-linkedin-actually-says)
+- [Sustainability, over six months](#sustainability-over-six-months)
+- [Shape — twelve issues, not twelve essays](#shape--twelve-issues-not-twelve-essays)
+- [Naming](#naming)
+- [The stop rule, written before issue one](#the-stop-rule-written-before-issue-one)
+- [Newsletter versus posts](#newsletter-versus-posts)
+- [Repurposing between the two](#repurposing-between-the-two)
+- [Sources](#sources)
+
 A LinkedIn newsletter notifies every subscriber on every issue. That notification
 is the whole value and the whole risk: it is a standing promise about frequency
 and subject, made to people who opted in on the strength of the first issue.

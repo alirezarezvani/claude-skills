@@ -1,5 +1,11 @@
 # BeHuman API Integration Guide
 
+## Contents
+
+- [Using as a Prompt Layer](#using-as-a-prompt-layer)
+- [Output Parser (Conceptual)](#output-parser-conceptual)
+- [Claude Code / Skill Usage](#claude-code--skill-usage)
+
 ## Using as a Prompt Layer
 
 BeHuman works as a system prompt technique. No separate model or API needed.

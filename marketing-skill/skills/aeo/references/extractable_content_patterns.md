@@ -1,5 +1,18 @@
 # Extractable Content Patterns for AI Citability
 
+## Contents
+
+- [Why Patterns Matter](#why-patterns-matter)
+- [Pattern 1: Definition Block](#pattern-1-definition-block)
+- [Pattern 2: Numbered Steps (How-To)](#pattern-2-numbered-steps-how-to)
+- [Pattern 3: Comparison Table](#pattern-3-comparison-table)
+- [Pattern 4: FAQ Block](#pattern-4-faq-block)
+- [Pattern 5: Statistic with Attribution](#pattern-5-statistic-with-attribution)
+- [Pattern 6: Expert Quote Block](#pattern-6-expert-quote-block)
+- [Pattern 7: Quick-Scan Summary Box](#pattern-7-quick-scan-summary-box)
+- [Combining Patterns](#combining-patterns)
+- [Citations (6 sources)](#citations-6-sources)
+
 Ready-to-use block templates for the content patterns answer engines reliably extract and cite. Folded in from the former `ai-seo` skill (merged into `aeo` 2026-06). Use these when `aeo_audit.py` flags low structure scores, and apply them via `aeo_optimizer.py` rewrite modes.
 
 ---

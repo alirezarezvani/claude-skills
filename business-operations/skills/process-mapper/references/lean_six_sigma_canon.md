@@ -1,5 +1,15 @@
 # Lean / Six Sigma / Theory-of-Constraints Canon
 
+## Contents
+
+- [Sources](#sources)
+- [The Seven Wastes (TIMWOOD)](#the-seven-wastes-timwood)
+- [Value Stream Mapping (Rother & Shook)](#value-stream-mapping-rother--shook)
+- [Theory of Constraints (Goldratt)](#theory-of-constraints-goldratt)
+- [Kanban WIP Limits (Anderson)](#kanban-wip-limits-anderson)
+- [Six Sigma DMAIC and Rework](#six-sigma-dmaic-and-rework)
+- [Reinertsen's Queueing Insights](#reinertsens-queueing-insights)
+
 A working reference for the process-mapper skill. The concepts below are the
 intellectual foundation for every detection rule and verdict band the skill
 emits. Citations are deliberately to the primary sources, not blog posts.

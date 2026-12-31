@@ -1,5 +1,14 @@
 # BPMN Essentials for Business-Process Documentation
 
+## Contents
+
+- [Sources](#sources)
+- [Core BPMN elements](#core-bpmn-elements)
+- [Method and Style rules (Silver)](#method-and-style-rules-silver)
+- [Common notation mistakes (Recker 2010; Freund/Rücker)](#common-notation-mistakes-recker-2010-freundrücker)
+- [When to use BPMN vs. simpler notations](#when-to-use-bpmn-vs-simpler-notations)
+- [BPMN 2.0 execution semantics](#bpmn-20-execution-semantics)
+
 A practical reference on BPMN (Business Process Model and Notation) for
 process-mapper users. The skill emits text-based swim-lane diagrams that
 approximate the BPMN structure without requiring users to install Visio,

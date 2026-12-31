@@ -1,5 +1,14 @@
 # SOC 2 Evidence Collection Guide
 
+## Contents
+
+- [Evidence Fundamentals](#evidence-fundamentals)
+- [Evidence by Control Area](#evidence-by-control-area)
+- [Evidence Automation](#evidence-automation)
+- [Sampling Methodology](#sampling-methodology)
+- [Type I vs Type II Evidence Differences](#type-i-vs-type-ii-evidence-differences)
+- [Common Evidence Pitfalls](#common-evidence-pitfalls)
+
 Practical guide for collecting, organizing, and maintaining audit evidence for SOC 2 Type I and Type II engagements. Covers evidence types, automation strategies, and documentation requirements.
 
 ---

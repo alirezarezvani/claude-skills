@@ -1,5 +1,15 @@
 # Workspace Detection Tactics
 
+## Contents
+
+- [The Core Rule](#the-core-rule)
+- [Context 1: Claude Code CLI (filesystem-native)](#context-1-claude-code-cli-filesystem-native)
+- [Context 2: Claude.ai with project knowledge](#context-2-claudeai-with-project-knowledge)
+- [Context 3: Connected tools (Notion, Drive, GitHub, Slack via MCP)](#context-3-connected-tools-notion-drive-github-slack-via-mcp)
+- [Context 4: No accessible workspace](#context-4-no-accessible-workspace)
+- [Operational Checklist (Per Run)](#operational-checklist-per-run)
+- [Why This Matters](#why-this-matters)
+
 This reference answers exactly one decision: **how does the capture skill verify Section 3 connections without fabricating them, across the four contexts the skill might run in?**
 
 Pair with `scripts/workspace_inventory.py` for the deterministic Glob+Grep implementation.

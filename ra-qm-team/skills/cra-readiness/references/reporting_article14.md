@@ -1,5 +1,17 @@
 # Article 14 reporting: what is live since 11 September 2026
 
+## Contents
+
+- [Dates](#dates)
+- [What must be reported](#what-must-be-reported)
+- [The three clocks](#the-three-clocks)
+- [Where reports go (Art 14(7))](#where-reports-go-art-147)
+- [Legacy products](#legacy-products)
+- [Penalties and the SME carve-out](#penalties-and-the-sme-carve-out)
+- [Pending changes to watch](#pending-changes-to-watch)
+- [Delayed dissemination: Delegated Regulation (EU) 2026/881](#delayed-dissemination-delegated-regulation-eu-2026881)
+- [Sources](#sources)
+
 Reporting is the only CRA duty already in force for most manufacturers, and it
 reaches products shipped years before the CRA existed. Everything here is from
 Regulation (EU) 2024/2847 unless marked otherwise.

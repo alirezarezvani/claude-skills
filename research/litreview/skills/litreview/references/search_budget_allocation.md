@@ -1,5 +1,20 @@
 # Search Budget Allocation — Quick / Standard / Deep + Cross-Search Intelligence
 
+## Contents
+
+- [The Core Constraint](#the-core-constraint)
+- [Why Three Tiers (Not One Adaptive Budget)](#why-three-tiers-not-one-adaptive-budget)
+- [Quick Scan (5 searches)](#quick-scan-5-searches)
+- [Standard Review (10 searches)](#standard-review-10-searches)
+- [Deep Dive (20 searches)](#deep-dive-20-searches)
+- [Cross-Search Intelligence](#cross-search-intelligence)
+- [Why Cross-Search Intelligence Matters](#why-cross-search-intelligence-matters)
+- [Sequential Execution Discipline](#sequential-execution-discipline)
+- [Lane Check (Replaces Plan-Tier Detection)](#lane-check-replaces-plan-tier-detection)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist](#operational-checklist)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **how does litreview spend its search budget across the 5/10/20 depth tiers, and what makes the cross-search intelligence layer add value beyond per-query results?**
 
 Pair with `scripts/cross_search_aggregator.py` for the deterministic implementation.

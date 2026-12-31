@@ -1,5 +1,13 @@
 # Marketing Org Reference
 
+## Contents
+
+- [1. Marketing Team Structure by Stage](#1-marketing-team-structure-by-stage)
+- [2. Hiring Sequence](#2-hiring-sequence)
+- [3. Agency vs. In-House](#3-agency-vs-in-house)
+- [4. Marketing Ops and Tech Stack](#4-marketing-ops-and-tech-stack)
+- [5. Cross-Functional Alignment](#5-cross-functional-alignment)
+
 Team structure, hiring sequence, agency decisions, marketing ops, and cross-functional alignment — by company stage.
 
 ---

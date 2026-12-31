@@ -1,5 +1,18 @@
 # Executive Decision Framework
 
+## Contents
+
+- [Decision-Making Process](#decision-making-process)
+- [Strategic Decision Categories](#strategic-decision-categories)
+- [Decision Support Tools](#decision-support-tools)
+- [Strategic Options Framework](#strategic-options-framework)
+- [Stakeholder Management](#stakeholder-management)
+- [Performance Metrics](#performance-metrics)
+- [Decision Biases to Avoid](#decision-biases-to-avoid)
+- [Executive Communication](#executive-communication)
+- [Strategic Planning Cycle](#strategic-planning-cycle)
+- [Exit Strategy Planning](#exit-strategy-planning)
+
 ## Decision-Making Process
 
 ### The DECIDE Framework

@@ -1,5 +1,12 @@
 # env-secrets-manager reference
 
+## Contents
+
+- [Required Variable Validation Script](#required-variable-validation-script)
+- [Secret Leak Detection](#secret-leak-detection)
+- [Pre-commit Hook Installation](#pre-commit-hook-installation)
+- [Credential Rotation Workflow](#credential-rotation-workflow)
+
 ## Required Variable Validation Script
 
 ```bash

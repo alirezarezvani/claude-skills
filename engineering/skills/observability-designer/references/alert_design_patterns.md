@@ -1,5 +1,18 @@
 # Alert Design Patterns: A Guide to Effective Alerting
 
+## Contents
+
+- [Introduction](#introduction)
+- [Fundamental Principles](#fundamental-principles)
+- [Alert Design Patterns](#alert-design-patterns)
+- [Alert Routing and Escalation](#alert-routing-and-escalation)
+- [Alert Fatigue Prevention](#alert-fatigue-prevention)
+- [Runbook Integration](#runbook-integration)
+- [Testing and Validation](#testing-and-validation)
+- [Advanced Patterns](#advanced-patterns)
+- [Anti-Patterns to Avoid](#anti-patterns-to-avoid)
+- [Implementation Checklist](#implementation-checklist)
+
 ## Introduction
 
 Well-designed alerts are the difference between a reliable system and 3 AM pages about non-issues. This guide provides patterns and anti-patterns for creating alerts that provide value without causing fatigue.

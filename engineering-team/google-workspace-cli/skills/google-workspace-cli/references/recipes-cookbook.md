@@ -1,5 +1,18 @@
 # Google Workspace CLI Recipes Cookbook
 
+## Contents
+
+- [Recipe Categories](#recipe-categories)
+- [Email Recipes (8)](#email-recipes-8)
+- [Files Recipes (7)](#files-recipes-7)
+- [Calendar Recipes (6)](#calendar-recipes-6)
+- [Reporting Recipes (5)](#reporting-recipes-5)
+- [Collaboration Recipes (5)](#collaboration-recipes-5)
+- [Data Recipes (4)](#data-recipes-4)
+- [Admin Recipes (4)](#admin-recipes-4)
+- [Cross-Service Recipes (4)](#cross-service-recipes-4)
+- [Persona Mapping](#persona-mapping)
+
 Catalog of 43 recipe command templates (a local catalog shipped with this skill, not built into the gws CLI) organized by category, with command sequences and persona mapping.
 
 > **These are command templates, not verified invocations.** The `gws` CLI ([github.com/googleworkspace/cli](https://github.com/googleworkspace/cli)) generates its command surface dynamically from Google's Discovery Service and is pre-v1.0. Before running any command below, verify its exact syntax with `gws --help`, `gws <service> --help`, or `gws schema <service>.<resource>.<method>`. Verified upstream patterns: discovery commands are `gws <service> <resource> <method> --params '{...}' --json '{...}'`; helpers are `+`-prefixed (`gws gmail +send`, `gws calendar +agenda`, `gws workflow +standup-report`).

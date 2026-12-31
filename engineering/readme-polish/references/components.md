@@ -1,5 +1,18 @@
 # Component Syntax and Limits
 
+## Contents
+
+- [Component Selection](#component-selection)
+- [Anti-Patterns](#anti-patterns)
+- [Badge row](#badge-row)
+- [Native callouts](#native-callouts)
+- [Mermaid](#mermaid)
+- [Explicit anchors](#explicit-anchors)
+- [Collapsible sections](#collapsible-sections)
+- [Tables](#tables)
+- [Images](#images)
+- [Limits enforced by the gate](#limits-enforced-by-the-gate)
+
 Every component below is native to common Markdown renderers. Keep the count low and the meaning
 high.
 

@@ -1,5 +1,17 @@
 # GPAI Obligations — Articles 51–55 + Annex XI–XIII
 
+## Contents
+
+- [What is GPAI?](#what-is-gpai)
+- [Systemic-Risk GPAI Designation (Article 51)](#systemic-risk-gpai-designation-article-51)
+- [Article 53 — Obligations for ALL GPAI Providers](#article-53--obligations-for-all-gpai-providers)
+- [Article 54 — Authorized Representative for Non-EU GPAI Providers](#article-54--authorized-representative-for-non-eu-gpai-providers)
+- [Article 55 — Additional Obligations for Systemic-Risk GPAI](#article-55--additional-obligations-for-systemic-risk-gpai)
+- [Code of Practice (Article 56) — Bridging Instrument](#code-of-practice-article-56--bridging-instrument)
+- [Provider-of-System vs Provider-of-Model Boundaries](#provider-of-system-vs-provider-of-model-boundaries)
+- [Practical Decision Tree](#practical-decision-tree)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **is a foundation model a GPAI, does it have systemic risk, and what obligations apply?**
 
 ## What is GPAI?

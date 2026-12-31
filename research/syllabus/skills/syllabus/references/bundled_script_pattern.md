@@ -1,5 +1,17 @@
 # Bundled Script Pattern — Why JS for DOCX Generation, Not Inline
 
+## Contents
+
+- [The Core Trade](#the-core-trade)
+- [When to Bundle (vs Inline)](#when-to-bundle-vs-inline)
+- [The Pattern Used Here](#the-pattern-used-here)
+- [Skill Orchestrator's Role](#skill-orchestrators-role)
+- [Why Node.js Specifically](#why-nodejs-specifically)
+- [File Structure](#file-structure)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist](#operational-checklist)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **why does the syllabus skill ship a bundled `generate_reading_list.js` script rather than inlining the DOCX generation logic in SKILL.md?**
 
 ## The Core Trade

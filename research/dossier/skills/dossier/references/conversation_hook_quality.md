@@ -1,5 +1,17 @@
 # Conversation Hook Quality — Finding-Tied vs Generic
 
+## Contents
+
+- [The Core Frame](#the-core-frame)
+- [The Quality Bar](#the-quality-bar)
+- [Side-by-Side Examples](#side-by-side-examples)
+- [Hook Construction Pattern](#hook-construction-pattern)
+- [Anti-Patterns](#anti-patterns)
+- [Hook Tier (Implicit)](#hook-tier-implicit)
+- [Hook Discipline by Purpose (Q3)](#hook-discipline-by-purpose-q3)
+- [Operational Checklist](#operational-checklist)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **what makes a conversation hook (Section 8 of the dossier DOCX) useful enough to justify a meeting prep workflow?**
 
 ## The Core Frame

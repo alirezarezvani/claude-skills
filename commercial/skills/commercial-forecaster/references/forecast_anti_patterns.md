@@ -1,5 +1,12 @@
 # Forecast Anti-Patterns
 
+## Contents
+
+- [Core principle](#core-principle)
+- [Anti-pattern catalog (≥ 8)](#anti-pattern-catalog--8)
+- [Source register (≥ 7 cited)](#source-register--7-cited)
+- [Hard rules](#hard-rules)
+
 The cataloged failure modes of SaaS commercial forecasting. Source material behind the skill's
 warnings, hard rules, and the forcing-question library.
 

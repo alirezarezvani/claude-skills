@@ -1,5 +1,20 @@
 # DOCX 9-Section Spec — NIH Grants Strategic Overview
 
+## Contents
+
+- [The Core Frame](#the-core-frame)
+- [Section 1: Executive Summary](#section-1-executive-summary)
+- [Section 2: Research Positioning](#section-2-research-positioning)
+- [Section 3: Target Institutes](#section-3-target-institutes)
+- [Section 4: Grant Opportunities](#section-4-grant-opportunities)
+- [Section 5: Funded Overlap](#section-5-funded-overlap)
+- [Section 6: Study Sections](#section-6-study-sections)
+- [Section 7: Strategic Recommendations & Next Steps](#section-7-strategic-recommendations--next-steps)
+- [Section 8: References](#section-8-references)
+- [Section 9: Audit Log](#section-9-audit-log)
+- [DOCX Technical Requirements](#docx-technical-requirements)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **what are the 9 sections of the grants .docx, and what does each need to be useful to a researcher submitting to NIH?**
 
 ## The Core Frame

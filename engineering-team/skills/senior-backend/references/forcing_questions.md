@@ -1,5 +1,16 @@
 # Backend Engineer — Forcing-Question Library
 
+## Contents
+
+- [Q1 — "What is your read/write ratio, and what is your one-year QPS forecast at p99?"](#q1--what-is-your-readwrite-ratio-and-what-is-your-one-year-qps-forecast-at-p99)
+- [Q2 — "Tenancy model: single-tenant, shared multi-tenant, or isolated multi-tenant?"](#q2--tenancy-model-single-tenant-shared-multi-tenant-or-isolated-multi-tenant)
+- [Q3 — "Sync request/response, async (queue), or event-driven? Pick a default and a rationale."](#q3--sync-requestresponse-async-queue-or-event-driven-pick-a-default-and-a-rationale)
+- [Q4 — "Data sensitivity tier: public, internal, PII, PHI, or PCI?"](#q4--data-sensitivity-tier-public-internal-pii-phi-or-pci)
+- [Q5 — "Monolith, modular monolith, or microservices — and what is the team-size justification?"](#q5--monolith-modular-monolith-or-microservices--and-what-is-the-team-size-justification)
+- [Q6 — "What is your RPO and RTO?"](#q6--what-is-your-rpo-and-rto)
+- [Q7 — "What is the SLO (service-level objective), and who is the named error-budget consumer?"](#q7--what-is-the-slo-service-level-objective-and-who-is-the-named-error-budget-consumer)
+- [How to use this library in a conversation](#how-to-use-this-library-in-a-conversation)
+
 **Discipline (Matt Pocock, derived from `engineering/grill-me`, MIT):** walk these one at a time. Do not skip ahead. Do not bundle. Answers must be written down. If the user cannot answer one, **that is your next investigation** — stop and surface the gap.
 
 These seven questions gate every meaningful backend decision: pattern pick (monolith / modular / services / serverless), database choice, sync vs. async, tenancy model, SLO commitment.

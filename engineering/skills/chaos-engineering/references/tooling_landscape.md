@@ -1,5 +1,19 @@
 # Tooling landscape
 
+## Contents
+
+- [At-a-glance](#at-a-glance)
+- [Decision tree](#decision-tree)
+- [Chaos Toolkit](#chaos-toolkit)
+- [Chaos Mesh](#chaos-mesh)
+- [Litmus](#litmus)
+- [Gremlin](#gremlin)
+- [AWS FIS (Fault Injection Simulator)](#aws-fis-fault-injection-simulator)
+- [Custom (DIY)](#custom-diy)
+- [Pricing rule of thumb](#pricing-rule-of-thumb)
+- [Migration paths](#migration-paths)
+- [Selection checklist](#selection-checklist)
+
 Six options. Pick by stack, license preference, and required attack types.
 
 ## At-a-glance

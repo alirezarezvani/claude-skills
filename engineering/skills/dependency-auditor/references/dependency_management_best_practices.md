@@ -1,5 +1,16 @@
 # Dependency Management Best Practices
 
+## Contents
+
+- [Strategic Foundation](#strategic-foundation)
+- [Operational Practices](#operational-practices)
+- [Security Management](#security-management)
+- [Multi-Language Considerations](#multi-language-considerations)
+- [Performance and Optimization](#performance-and-optimization)
+- [Monitoring and Metrics](#monitoring-and-metrics)
+- [Team Organization and Training](#team-organization-and-training)
+- [Conclusion](#conclusion)
+
 A comprehensive guide to effective dependency management across the software development lifecycle, covering strategy, governance, security, and operational practices.
 
 ## Strategic Foundation

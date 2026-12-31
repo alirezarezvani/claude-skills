@@ -1,5 +1,15 @@
 # Knowledge Extraction Canon — why structure beats summary
 
+## Contents
+
+- [1. The distinction: structure vs. summary](#1-the-distinction-structure-vs-summary)
+- [2. Atomicity: one idea per file](#2-atomicity-one-idea-per-file)
+- [3. Chunking: why named frameworks survive compression](#3-chunking-why-named-frameworks-survive-compression)
+- [4. Why anti-patterns get their own section](#4-why-anti-patterns-get-their-own-section)
+- [5. Why the cheatsheet is the differentiated layer](#5-why-the-cheatsheet-is-the-differentiated-layer)
+- [6. What does not convert well](#6-what-does-not-convert-well)
+- [Sources](#sources)
+
 The converter's first quality rule is "extract structure, not summaries." That is not a style
 preference. It comes from a long line of work on what makes written knowledge usable later.
 

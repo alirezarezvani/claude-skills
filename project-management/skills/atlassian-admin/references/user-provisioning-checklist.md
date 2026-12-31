@@ -1,5 +1,15 @@
 # User Provisioning & Lifecycle Management Checklist
 
+## Contents
+
+- [Overview](#overview)
+- [Onboarding Steps](#onboarding-steps)
+- [Role-Based Access Templates](#role-based-access-templates)
+- [Group Membership Standards](#group-membership-standards)
+- [Offboarding Procedure](#offboarding-procedure)
+- [Quarterly Access Reviews](#quarterly-access-reviews)
+- [Automation Opportunities](#automation-opportunities)
+
 ## Overview
 
 This checklist covers the complete user lifecycle in Atlassian Cloud products, from onboarding through offboarding. Consistent provisioning ensures security, compliance, and a smooth user experience.

@@ -1,5 +1,18 @@
 # Portfolio Prioritization Models & Decision Frameworks
 
+## Contents
+
+- [Executive Overview](#executive-overview)
+- [Model Selection Decision Tree](#model-selection-decision-tree)
+- [Quantitative Prioritization Models](#quantitative-prioritization-models)
+- [Qualitative Prioritization Frameworks](#qualitative-prioritization-frameworks)
+- [Advanced Prioritization Models](#advanced-prioritization-models)
+- [Decision Trees for Model Selection](#decision-trees-for-model-selection)
+- [Hybrid Prioritization Approaches](#hybrid-prioritization-approaches)
+- [Implementation Best Practices](#implementation-best-practices)
+- [Tools and Templates](#tools-and-templates)
+- [Advanced Topics](#advanced-topics)
+
 ## Executive Overview
 
 This reference guide provides senior project managers with sophisticated prioritization methodologies for managing complex project portfolios. It covers quantitative scoring models (WSJF, ICE, RICE), qualitative frameworks (MoSCoW, Kano), and decision trees for selecting the optimal prioritization approach based on context, stakeholder needs, and strategic objectives.

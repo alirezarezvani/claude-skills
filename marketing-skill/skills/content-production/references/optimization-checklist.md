@@ -1,5 +1,16 @@
 # Pre-Publish Optimization Checklist
 
+## Contents
+
+- [Gate 1: SEO Signals](#gate-1-seo-signals)
+- [Gate 2: Readability](#gate-2-readability)
+- [Gate 3: Structure & Content Quality](#gate-3-structure--content-quality)
+- [Gate 4: Internal Linking](#gate-4-internal-linking)
+- [Gate 5: Factual Accuracy](#gate-5-factual-accuracy)
+- [Gate 6: Brand & Voice](#gate-6-brand--voice)
+- [Gate 7: Final Readthrough](#gate-7-final-readthrough)
+- [Scoring Summary](#scoring-summary)
+
 Run this before every piece goes live. Each section is a gate — fail a gate, fix it before moving on.
 
 ---

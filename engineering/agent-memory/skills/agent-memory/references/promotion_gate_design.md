@@ -1,5 +1,16 @@
 # Designing the gates — why these thresholds, and what they cost
 
+## Contents
+
+- [1. The asymmetry that sets every threshold](#1-the-asymmetry-that-sets-every-threshold)
+- [2. Why 3 sessions, and why days matter separately](#2-why-3-sessions-and-why-days-matter-separately)
+- [3. The confidence fast paths](#3-the-confidence-fast-paths)
+- [4. Redaction blocks promotion — a *durability-independent* barrier](#4-redaction-blocks-promotion--a-durability-independent-barrier)
+- [5. Contradiction blocks promotion, and detection is a filter](#5-contradiction-blocks-promotion-and-detection-is-a-filter)
+- [6. Caps, and the two different things a cap can mean](#6-caps-and-the-two-different-things-a-cap-can-mean)
+- [7. What would falsify this design](#7-what-would-falsify-this-design)
+- [Sources](#sources)
+
 The tiers are easy. The gates are the whole design. This file states what each
 threshold is *for*, what it lets through, and what it wrongly blocks — because a
 gate whose failure modes are undocumented will be "fixed" by the first person

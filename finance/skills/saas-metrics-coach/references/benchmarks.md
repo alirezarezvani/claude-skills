@@ -1,5 +1,17 @@
 # SaaS Industry Benchmarks
 
+## Contents
+
+- [Stage Definitions](#stage-definitions)
+- [Monthly Churn Rate](#monthly-churn-rate)
+- [LTV:CAC Ratio](#ltvcac-ratio)
+- [CAC Payback Period](#cac-payback-period)
+- [NRR (Net Revenue Retention)](#nrr-net-revenue-retention)
+- [MoM MRR Growth](#mom-mrr-growth)
+- [Gross Margin](#gross-margin)
+- [Rule of 40](#rule-of-40)
+- [Quick Reference Card](#quick-reference-card)
+
 Industry-standard benchmark ranges for SaaS metrics, segmented by company stage and market segment.
 
 **Sources:**

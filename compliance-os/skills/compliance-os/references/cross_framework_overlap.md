@@ -1,5 +1,15 @@
 # Cross-Framework Overlap — The 9-Framework × Control-Family Matrix
 
+## Contents
+
+- [The 9 Frameworks](#the-9-frameworks)
+- [Highest-Overlap Pairs (where reuse leverage is maximized)](#highest-overlap-pairs-where-reuse-leverage-is-maximized)
+- [Control Family Overlap Matrix (summary)](#control-family-overlap-matrix-summary)
+- [How to Use This Matrix](#how-to-use-this-matrix)
+- [Practical Reuse Sequencing](#practical-reuse-sequencing)
+- [Confidence Levels Explained](#confidence-levels-explained)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **for each common control family, which of the 9 supported frameworks address it, and at what confidence?**
 
 Pair with `scripts/cross_framework_mapper.py` for the deterministic lookup.

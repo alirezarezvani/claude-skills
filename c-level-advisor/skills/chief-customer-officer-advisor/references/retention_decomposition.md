@@ -1,5 +1,15 @@
 # Retention Decomposition — The Decision: "Is our retention number honest?"
 
+## Contents
+
+- [The Vanity Trap](#the-vanity-trap)
+- [The Honest Metrics](#the-honest-metrics)
+- [The 7-Category Churn Taxonomy](#the-7-category-churn-taxonomy)
+- [Leading Indicators (catch churn before it happens)](#leading-indicators-catch-churn-before-it-happens)
+- [Cohort Analysis: Mandatory Discipline](#cohort-analysis-mandatory-discipline)
+- [NPS / CSAT — Use Carefully](#nps--csat--use-carefully)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what does our retention number actually mean, and where is the leakage?**
 
 Pair with `scripts/retention_decomposition_analyzer.py` for automation.

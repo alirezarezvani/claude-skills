@@ -1,5 +1,12 @@
 # Board Governance & Investor Relations Guide
 
+## Contents
+
+- [Board of Directors Management](#board-of-directors-management)
+- [Investor Relations](#investor-relations)
+- [Governance Best Practices](#governance-best-practices)
+- [Templates & Tools](#templates--tools)
+
 ## Board of Directors Management
 
 ### Board Composition

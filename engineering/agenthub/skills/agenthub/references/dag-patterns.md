@@ -1,5 +1,14 @@
 # Git DAG Patterns for Multi-Agent Collaboration
 
+## Contents
+
+- [Core Concepts](#core-concepts)
+- [Merge Strategies](#merge-strategies)
+- [Archive Strategy](#archive-strategy)
+- [Immutability Rules](#immutability-rules)
+- [DAG Visualization](#dag-visualization)
+- [Worktree Isolation](#worktree-isolation)
+
 ## Core Concepts
 
 ### Directed Acyclic Graph (DAG)

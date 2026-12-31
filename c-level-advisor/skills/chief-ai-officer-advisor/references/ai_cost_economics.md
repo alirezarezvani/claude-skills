@@ -1,5 +1,19 @@
 # AI Cost Economics — The Decision: "When does self-hosted beat API, and at what hidden cost?"
 
+## Contents
+
+- [The Mental Model](#the-mental-model)
+- [2026 API Pricing (illustrative; verify quarterly)](#2026-api-pricing-illustrative-verify-quarterly)
+- [Self-Hosted Inference Economics](#self-hosted-inference-economics)
+- [Utilization Reality Check](#utilization-reality-check)
+- [Hidden Costs of Self-Hosted](#hidden-costs-of-self-hosted)
+- [Hidden Costs of API](#hidden-costs-of-api)
+- [Migration Cost: API → Self-Hosted](#migration-cost-api--self-hosted)
+- [Decision Heuristics](#decision-heuristics)
+- [Prompt Caching: The Underrated Lever](#prompt-caching-the-underrated-lever)
+- [Failure Modes](#failure-modes)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **at what monthly token volume does self-hosting beat API, and what hidden costs determine whether the migration is worth it?**
 
 Pair with `scripts/ai_cost_economics.py` for automation.

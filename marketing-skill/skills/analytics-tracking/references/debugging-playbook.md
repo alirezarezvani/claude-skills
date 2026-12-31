@@ -1,5 +1,13 @@
 # Tracking Debug Playbook
 
+## Contents
+
+- [The Debug Mindset](#the-debug-mindset)
+- [The Debug Stack (Bottom-Up)](#the-debug-stack-bottom-up)
+- [Tool Setup](#tool-setup)
+- [Common Issues and Fixes](#common-issues-and-fixes)
+- [Debug Checklist Template](#debug-checklist-template)
+
 Step-by-step methodology for diagnosing and fixing analytics tracking issues.
 
 ---

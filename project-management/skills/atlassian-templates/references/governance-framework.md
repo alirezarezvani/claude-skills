@@ -1,5 +1,17 @@
 # Template Governance Framework
 
+## Contents
+
+- [Overview](#overview)
+- [Ownership Model](#ownership-model)
+- [Approval Workflow](#approval-workflow)
+- [Change Management](#change-management)
+- [Deprecation Process](#deprecation-process)
+- [Usage Tracking](#usage-tracking)
+- [Quality Standards](#quality-standards)
+- [Review Cadence](#review-cadence)
+- [Getting Started](#getting-started)
+
 ## Overview
 
 Operational framework for managing template lifecycle — creation, updates, deprecation, and quality enforcement with concrete thresholds and decision criteria.

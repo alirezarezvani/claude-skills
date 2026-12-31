@@ -1,5 +1,18 @@
 # GSAP Animation Patterns — Entrance, ScrollTrigger, Parallax, Floats
 
+## Contents
+
+- [The Five Required Patterns](#the-five-required-patterns)
+- [Pattern 1: Hero Entrance (GSAP Timeline)](#pattern-1-hero-entrance-gsap-timeline)
+- [Pattern 2: Mouse Parallax](#pattern-2-mouse-parallax)
+- [Pattern 3: Scroll-Triggered Feature Cards](#pattern-3-scroll-triggered-feature-cards)
+- [Pattern 4: Floating Decorative Shapes (CSS Keyframes)](#pattern-4-floating-decorative-shapes-css-keyframes)
+- [Pattern 5: Scroll Indicator (CSS Bounce)](#pattern-5-scroll-indicator-css-bounce)
+- [When GSAP vs CSS](#when-gsap-vs-css)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist (Per Generation)](#operational-checklist-per-generation)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **what 5 animation patterns make a landing page feel "premium" without overshooting into demo-reel territory, and how are they implemented in GSAP + CSS?**
 
 ## The Five Required Patterns

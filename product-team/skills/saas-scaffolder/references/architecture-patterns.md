@@ -1,5 +1,16 @@
 # SaaS Architecture Patterns
 
+## Contents
+
+- [Overview](#overview)
+- [Multi-Tenancy Models](#multi-tenancy-models)
+- [API-First Design](#api-first-design)
+- [Event-Driven Architecture](#event-driven-architecture)
+- [CQRS (Command Query Responsibility Segregation)](#cqrs-command-query-responsibility-segregation)
+- [Microservices vs Monolith Decision Matrix](#microservices-vs-monolith-decision-matrix)
+- [Serverless Considerations](#serverless-considerations)
+- [Infrastructure Recommendations by Stage](#infrastructure-recommendations-by-stage)
+
 ## Overview
 
 This reference covers the key architectural decisions when building SaaS applications. Each pattern includes trade-offs and decision criteria to help teams make informed choices early in the development process.

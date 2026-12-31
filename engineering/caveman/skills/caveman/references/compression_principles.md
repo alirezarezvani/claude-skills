@@ -1,5 +1,17 @@
 # Compression Principles for LLM Output
 
+## Contents
+
+- [Matt Pocock's Foundational Insight](#matt-pococks-foundational-insight)
+- [What Counts as Fluff (Safe to Drop)](#what-counts-as-fluff-safe-to-drop)
+- [What Counts as Substance (Must Stay)](#what-counts-as-substance-must-stay)
+- [The Abbreviation Cost-Benefit](#the-abbreviation-cost-benefit)
+- [Causality Arrows: The Compression Win](#causality-arrows-the-compression-win)
+- [Compression Anti-Patterns](#compression-anti-patterns)
+- [Compression vs Clarity Tradeoff](#compression-vs-clarity-tradeoff)
+- [How Much Compression Is Realistic?](#how-much-compression-is-realistic)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what should be cut and what must stay when compressing LLM output for token efficiency?**
 
 Pair with `scripts/caveman_compressor.py` for deterministic application.

@@ -1,5 +1,17 @@
 # RFP Anti-Patterns — Failure Modes the Skill Refuses to Enable
 
+## Contents
+
+- [1. Inventing claims to fill GAP requirements](#1-inventing-claims-to-fill-gap-requirements)
+- [2. No bid/no-bid review — respond to every RFP](#2-no-bidno-bid-review--respond-to-every-rfp)
+- [3. Missing mandatory disqualifiers until Day 12](#3-missing-mandatory-disqualifiers-until-day-12)
+- [4. No win-theme — generic response](#4-no-win-theme--generic-response)
+- [5. Answering the question you wanted asked, not the question they asked](#5-answering-the-question-you-wanted-asked-not-the-question-they-asked)
+- [6. No compliance matrix — no traceability](#6-no-compliance-matrix--no-traceability)
+- [7. Late-entry without acknowledging the relationship deficit](#7-late-entry-without-acknowledging-the-relationship-deficit)
+- [8. Treating WEIGHTED requirements like MANDATORY](#8-treating-weighted-requirements-like-mandatory)
+- [Sources](#sources)
+
 Eight RFP-response failure modes documented across Shipley failure-mode analyses, APMP case studies, Strategic Proposals research, federal loss reviews, MIT Sloan B2B research, Bain commercial-discipline studies, and Gartner. Each anti-pattern names what goes wrong, why teams fall into it, and how the skill prevents it.
 
 ## 1. Inventing claims to fill GAP requirements

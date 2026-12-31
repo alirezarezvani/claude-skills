@@ -1,5 +1,14 @@
 # Attack Path Methodology
 
+## Contents
+
+- [Attack Path Graph Model](#attack-path-graph-model)
+- [Effort Score Formula](#effort-score-formula)
+- [Choke Point Identification](#choke-point-identification)
+- [Effort-vs-Impact Matrix](#effort-vs-impact-matrix)
+- [Access Level Constraints](#access-level-constraints)
+- [OPSEC Risk Registry](#opsec-risk-registry)
+
 Reference documentation for attack path graph construction, choke point scoring, and effort-vs-impact analysis used in red team engagement planning.
 
 ---

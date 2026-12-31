@@ -1,5 +1,13 @@
 # Hard Things — Decision Frameworks for the Calls Nobody Wants to Make
 
+## Contents
+
+- [Part 1: Firing](#part-1-firing)
+- [Part 2: Layoffs](#part-2-layoffs)
+- [Part 3: Pivoting](#part-3-pivoting)
+- [Part 4: Co-Founder Conflicts](#part-4-co-founder-conflicts)
+- [Part 5: Shutting Down a Product Line](#part-5-shutting-down-a-product-line)
+
 Firing people. Laying off teams. Pivoting when you've raised money on the old direction. Telling a co-founder it's over. Shutting down a product.
 
 This isn't a framework for feeling better about hard calls. It's a framework for making them correctly.

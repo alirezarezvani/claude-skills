@@ -1,5 +1,19 @@
 # Anonymization Protocol
 
+## Contents
+
+- [When This Protocol Applies](#when-this-protocol-applies)
+- [Rule 1: Financial Figures → Relative Ranges](#rule-1-financial-figures--relative-ranges)
+- [Rule 2: Customer Names → Anonymized Labels](#rule-2-customer-names--anonymized-labels)
+- [Rule 3: Revenue Figures → Percentage Changes or Stage Descriptors](#rule-3-revenue-figures--percentage-changes-or-stage-descriptors)
+- [Rule 4: Employee Names → Roles Only](#rule-4-employee-names--roles-only)
+- [Rule 5: Investor Names → Generic Descriptors](#rule-5-investor-names--generic-descriptors)
+- [Rule 6: Location → Country or Region](#rule-6-location--country-or-region)
+- [Anonymization Decision Tree](#anonymization-decision-tree)
+- [Required vs Optional Anonymization](#required-vs-optional-anonymization)
+- [What to Do If You're Unsure](#what-to-do-if-youre-unsure)
+- [Audit Log (Internal Only)](#audit-log-internal-only)
+
 Rules for stripping sensitive company data before any external API call, web search, or tool invocation that sends data outside the local environment.
 
 ---

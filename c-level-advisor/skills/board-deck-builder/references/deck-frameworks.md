@@ -1,5 +1,15 @@
 # Board Deck Frameworks
 
+## Contents
+
+- [The SaaS Board Pack (Christoph Janz / Point Nine Style)](#the-saas-board-pack-christoph-janz--point-nine-style)
+- [Sequoia Board Deck Structure](#sequoia-board-deck-structure)
+- [Investor-Specific Tailoring](#investor-specific-tailoring)
+- [How to Present Bad News](#how-to-present-bad-news)
+- [Appendix Data That Boards Actually Use](#appendix-data-that-boards-actually-use)
+- [Quarterly vs Monthly Board Meetings](#quarterly-vs-monthly-board-meetings)
+- [Meeting Logistics (Often Overlooked)](#meeting-logistics-often-overlooked)
+
 ## The SaaS Board Pack (Christoph Janz / Point Nine Style)
 
 Point Nine's board pack format became the de facto standard for early-stage SaaS. Core principle: **the numbers tell the story; the narrative explains the numbers.**

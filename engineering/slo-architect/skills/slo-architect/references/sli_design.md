@@ -1,5 +1,14 @@
 # SLI design
 
+## Contents
+
+- [The user-experience test](#the-user-experience-test)
+- [The 5 SLI types](#the-5-sli-types)
+- [SLI vs SLO target — concrete examples](#sli-vs-slo-target--concrete-examples)
+- [Common SLI mistakes](#common-sli-mistakes)
+- [Defining the numerator/denominator precisely](#defining-the-numeratordenominator-precisely)
+- [Review the SLI as the system evolves](#review-the-sli-as-the-system-evolves)
+
 The SLI is the foundation. Get it wrong and the SLO is meaningless — green dashboard, angry users.
 
 ## The user-experience test

@@ -1,5 +1,15 @@
 # M&A Due Diligence Checklist
 
+## Contents
+
+- [Financial Due Diligence](#financial-due-diligence)
+- [Technical Due Diligence](#technical-due-diligence)
+- [Legal Due Diligence](#legal-due-diligence)
+- [People Due Diligence](#people-due-diligence)
+- [Market Due Diligence](#market-due-diligence)
+- [Red Flag Severity Guide](#red-flag-severity-guide)
+- [Due Diligence Timeline](#due-diligence-timeline)
+
 Comprehensive due diligence organized by domain. Not every item applies to every deal — focus on what matters for YOUR acquisition rationale.
 
 ## Financial Due Diligence

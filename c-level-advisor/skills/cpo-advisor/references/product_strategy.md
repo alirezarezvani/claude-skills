@@ -1,5 +1,14 @@
 # Product Strategy Reference
 
+## Contents
+
+- [1. Vision Frameworks](#1-vision-frameworks)
+- [2. Competitive Moats](#2-competitive-moats)
+- [3. Product Positioning](#3-product-positioning)
+- [4. Portfolio Management](#4-portfolio-management)
+- [5. Board-Level Product Reporting](#5-board-level-product-reporting)
+- [Quick Reference: Framework Summary](#quick-reference-framework-summary)
+
 Frameworks for product vision, competitive positioning, portfolio management, and board reporting. No theory — only what CPOs actually use.
 
 ---

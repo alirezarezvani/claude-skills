@@ -1,5 +1,16 @@
 # Fullstack Engineer — Forcing-Question Library
 
+## Contents
+
+- [Q1 — "What is your team size today, and what is the credible 12-month engineer headcount?"](#q1--what-is-your-team-size-today-and-what-is-the-credible-12-month-engineer-headcount)
+- [Q2 — "What is your target deployment cadence — per-PR, daily, weekly, or quarterly?"](#q2--what-is-your-target-deployment-cadence--per-pr-daily-weekly-or-quarterly)
+- [Q3 — "Customer-facing product, internal tool, or marketing site? Pick exactly one."](#q3--customer-facing-product-internal-tool-or-marketing-site-pick-exactly-one)
+- [Q4 — "What is your one-year p50 and p99 traffic forecast in RPS or daily-active users?"](#q4--what-is-your-one-year-p50-and-p99-traffic-forecast-in-rps-or-daily-active-users)
+- [Q5 — "Are you hiring against your stack, or training your existing team into it?"](#q5--are-you-hiring-against-your-stack-or-training-your-existing-team-into-it)
+- [Q6 — "What is the year-one monthly cloud + SaaS budget ceiling?"](#q6--what-is-the-year-one-monthly-cloud--saas-budget-ceiling)
+- [Q7 — "What does *done* look like? Name the verifiable success criteria — three measurable metrics, each with a target."](#q7--what-does-done-look-like-name-the-verifiable-success-criteria--three-measurable-metrics-each-with-a-target)
+- [How to use this library in a conversation](#how-to-use-this-library-in-a-conversation)
+
 **Discipline (Matt Pocock, derived from `engineering/grill-me`, MIT):** walk these one at a time. Do not skip ahead. Do not bundle. Answers must be written down. If the user cannot answer one, **that is your next investigation** — stop and surface the gap.
 
 These seven questions are the Matt Pocock grill that gates every meaningful fullstack decision (stack pick, scale step, build-vs-buy, monolith-vs-microservices). Each has a recommended answer with canon citation and a **kill criterion** — the condition under which the plan fails the question and the work should stop until the gap is closed.

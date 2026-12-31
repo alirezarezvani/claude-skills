@@ -1,5 +1,14 @@
 # Data Quality Concepts Reference
 
+## Contents
+
+- [Missingness Mechanisms (Rubin, 1976)](#missingness-mechanisms-rubin-1976)
+- [Data Quality Score (DQS) Methodology](#data-quality-score-dqs-methodology)
+- [Outlier Detection Methods](#outlier-detection-methods)
+- [Imputation Strategies](#imputation-strategies)
+- [Common Silent Data Quality Failures](#common-silent-data-quality-failures)
+- [References](#references)
+
 Deep-dive reference for the Data Quality Auditor skill. Keep SKILL.md lean — this is where the theory lives.
 
 ---

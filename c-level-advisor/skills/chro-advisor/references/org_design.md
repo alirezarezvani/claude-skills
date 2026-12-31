@@ -1,5 +1,16 @@
 # Org Design Reference
 
+## Contents
+
+- [Core Org Design Principles](#core-org-design-principles)
+- [Spans of Control](#spans-of-control)
+- [When to Add Management Layers](#when-to-add-management-layers)
+- [Functional vs. Product Org Structures](#functional-vs-product-org-structures)
+- [Title Frameworks](#title-frameworks)
+- [Career Ladders](#career-ladders)
+- [Reorg Playbook](#reorg-playbook)
+- [Founder → Professional Management Transition](#founder--professional-management-transition)
+
 Spans of control, layering decisions, reorgs, title frameworks, career ladders, and the founder→professional management transition.
 
 ---

@@ -1,5 +1,16 @@
 # Pricing Models — Deep Dive
 
+## Contents
+
+- [Model 1: Per-Seat / Per-User](#model-1-per-seat--per-user)
+- [Model 2: Usage-Based (Consumption)](#model-2-usage-based-consumption)
+- [Model 3: Feature-Based (Tiered Flat Fee)](#model-3-feature-based-tiered-flat-fee)
+- [Model 4: Flat Fee](#model-4-flat-fee)
+- [Model 5: Freemium](#model-5-freemium)
+- [Model 6: Hybrid Pricing](#model-6-hybrid-pricing)
+- [Pricing Model Selection Framework](#pricing-model-selection-framework)
+- [Pricing Model Benchmarks](#pricing-model-benchmarks)
+
 Comprehensive reference for SaaS pricing models with real-world examples and when to use each.
 
 ---

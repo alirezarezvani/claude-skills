@@ -1,5 +1,16 @@
 # Rights and Provenance
 
+## Contents
+
+- [1. What the tool does and does not do](#1-what-the-tool-does-and-does-not-do)
+- [2. The idea/expression line](#2-the-ideaexpression-line)
+- [3. Fair use, honestly](#3-fair-use-honestly)
+- [4. Outside the US](#4-outside-the-us)
+- [5. The rights gate](#5-the-rights-gate)
+- [6. Attribution the compiled skill must carry](#6-attribution-the-compiled-skill-must-carry)
+- [7. Practical guidance](#7-practical-guidance)
+- [Sources](#sources)
+
 **Not legal advice.** This document explains the posture the tool takes and why. Where money,
 publication, or an employer's exposure is involved, ask a lawyer.
 

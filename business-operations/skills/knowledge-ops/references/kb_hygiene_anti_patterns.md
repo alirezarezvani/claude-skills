@@ -1,5 +1,19 @@
 # Knowledge-Base Hygiene Anti-Patterns
 
+## Contents
+
+- [The pattern](#the-pattern)
+- [1. No owner per SOP](#1-no-owner-per-sop)
+- [2. No last-reviewed date](#2-no-last-reviewed-date)
+- [3. Step says "verify the service is up" (vague success signal)](#3-step-says-verify-the-service-is-up-vague-success-signal)
+- [4. Runbook with no rollback](#4-runbook-with-no-rollback)
+- [5. Wiki sprawl across 4 tools](#5-wiki-sprawl-across-4-tools)
+- [6. Glossary drift (CSM = Customer Success Manager OR Customer Solutions Manager?)](#6-glossary-drift-csm--customer-success-manager-or-customer-solutions-manager)
+- [7. Orphan pages nobody can find](#7-orphan-pages-nobody-can-find)
+- [8. SOPs that document the happy path only](#8-sops-that-document-the-happy-path-only)
+- [9. Compliance SOPs without version control](#9-compliance-sops-without-version-control)
+- [How this skill applies the anti-patterns](#how-this-skill-applies-the-anti-patterns)
+
 The recurring failure modes that turn a useful company wiki into a sprawl of stale, unfindable, contradictory docs. Eight anti-patterns, each anchored to authoritative sources. Seven citations.
 
 ## The pattern

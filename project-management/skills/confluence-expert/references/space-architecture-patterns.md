@@ -1,5 +1,16 @@
 # Confluence Space Architecture Patterns
 
+## Contents
+
+- [Overview](#overview)
+- [Space Organization Patterns](#space-organization-patterns)
+- [Page Hierarchy Best Practices](#page-hierarchy-best-practices)
+- [Labeling Taxonomy](#labeling-taxonomy)
+- [Cross-Space Linking](#cross-space-linking)
+- [Archive Strategy](#archive-strategy)
+- [Permission Inheritance Patterns](#permission-inheritance-patterns)
+- [Scaling Considerations](#scaling-considerations)
+
 ## Overview
 
 Well-organized Confluence spaces dramatically improve information discoverability and team productivity. This guide covers proven space organization patterns, page hierarchy best practices, and governance strategies.

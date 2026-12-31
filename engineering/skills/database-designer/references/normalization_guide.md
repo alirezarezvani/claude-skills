@@ -1,5 +1,15 @@
 # Database Normalization Guide
 
+## Contents
+
+- [Overview](#overview)
+- [Normal Forms](#normal-forms)
+- [Denormalization Strategies](#denormalization-strategies)
+- [Trade-offs Analysis](#trade-offs-analysis)
+- [Best Practices](#best-practices)
+- [Common Anti-Patterns](#common-anti-patterns)
+- [Conclusion](#conclusion)
+
 ## Overview
 
 Database normalization is the process of organizing data to minimize redundancy and dependency issues. It involves decomposing tables to eliminate data anomalies and improve data integrity.

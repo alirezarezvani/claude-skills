@@ -1,5 +1,15 @@
 # AI Training Data Rights — The Decision: "Can we train on this data?"
 
+## Contents
+
+- [The Three Dimensions](#the-three-dimensions)
+- [The Verdict Matrix (excerpt — full logic in audit tool)](#the-verdict-matrix-excerpt--full-logic-in-audit-tool)
+- [GDPR Art. 6 Lawful Basis Decision Tree (EU residents only)](#gdpr-art-6-lawful-basis-decision-tree-eu-residents-only)
+- [EU AI Act High-Risk Triggers](#eu-ai-act-high-risk-triggers)
+- [US State Patchwork](#us-state-patchwork)
+- [Practical Decision Pattern](#practical-decision-pattern)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision per data source: **may we use this for AI training, and for which use case?** It does so by combining three independent dimensions into a verdict.
 
 Pair with `scripts/ai_training_data_audit.py` for automation. **Not legal advice.**

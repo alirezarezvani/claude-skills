@@ -1,5 +1,18 @@
 # Engineering Team Structure — The Decision: "How do we organize engineers to ship without coordination overhead?"
 
+## Contents
+
+- [Core Principle: Conway's Law](#core-principle-conways-law)
+- [The Squad / Chapter / Tribe Model (Adapted)](#the-squad--chapter--tribe-model-adapted)
+- [Headcount-to-Structure Map](#headcount-to-structure-map)
+- [Span of Control](#span-of-control)
+- [The EM vs Tech Lead Distinction](#the-em-vs-tech-lead-distinction)
+- [Manager-Trigger Rules](#manager-trigger-rules)
+- [Squad Sizing Discipline](#squad-sizing-discipline)
+- [Cross-Functional Squad vs Component Squad](#cross-functional-squad-vs-component-squad)
+- [Chapter Discipline](#chapter-discipline)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **at our headcount and work-stream complexity, what's the right structure — and when do we add managers?**
 
 Pair with `scripts/eng_team_structure_designer.py` for automation.

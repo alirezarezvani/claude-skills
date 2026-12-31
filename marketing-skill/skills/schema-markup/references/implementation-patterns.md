@@ -1,5 +1,20 @@
 # Implementation Patterns
 
+## Contents
+
+- [Article (Blog Post)](#article-blog-post)
+- [HowTo Guide](#howto-guide)
+- [FAQPage](#faqpage)
+- [Product with Offers and Ratings](#product-with-offers-and-ratings)
+- [Organization (Site-Wide, in Header Template)](#organization-site-wide-in-header-template)
+- [LocalBusiness](#localbusiness)
+- [BreadcrumbList](#breadcrumblist)
+- [VideoObject](#videoobject)
+- [Combined: Article + BreadcrumbList (Most Blog Posts)](#combined-article--breadcrumblist-most-blog-posts)
+- [WebSite (Homepage Only)](#website-homepage-only)
+- [Duration Format Reference (ISO 8601)](#duration-format-reference-iso-8601)
+- [Availability Values Reference](#availability-values-reference)
+
 Copy-paste JSON-LD patterns for every common schema type. Replace ALL_CAPS placeholders with real values. Test at rich-results.google.com before deploying.
 
 ---

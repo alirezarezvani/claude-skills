@@ -1,5 +1,24 @@
 # Plain English Alternatives
 
+## Contents
+
+- [A](#a)
+- [B](#b)
+- [C](#c)
+- [D](#d)
+- [E](#e)
+- [F](#f)
+- [G-H](#g-h)
+- [I](#i)
+- [L-M](#l-m)
+- [N-O](#n-o)
+- [P](#p)
+- [R](#r)
+- [S](#s)
+- [T-U](#t-u)
+- [V-Z](#v-z)
+- [Phrases to Remove Entirely](#phrases-to-remove-entirely)
+
 Replace complex or pompous words with plain English alternatives.
 
 Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Government Style Manual (2024), plainlanguage.gov

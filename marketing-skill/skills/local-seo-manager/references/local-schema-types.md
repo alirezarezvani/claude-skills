@@ -1,5 +1,16 @@
 # Local Business Schema Types — Reference Guide
 
+## Contents
+
+- [1. LocalBusiness + HomeAndConstructionBusiness](#1-localbusiness--homeandconstructionbusiness)
+- [2. Service (per service page)](#2-service-per-service-page)
+- [3. FAQPage](#3-faqpage)
+- [4. HowTo (for how-to content)](#4-howto-for-how-to-content)
+- [5. Review (individual review)](#5-review-individual-review)
+- [Implementation in WordPress](#implementation-in-wordpress)
+- [Validation](#validation)
+- [Common Errors to Avoid](#common-errors-to-avoid)
+
 Complete schema.org reference for local service businesses. All examples are JSON-LD format.
 
 ---

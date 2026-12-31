@@ -1,5 +1,15 @@
 # Post-Acquisition Integration Playbook
 
+## Contents
+
+- [The Integration Paradox](#the-integration-paradox)
+- [Pre-Close (Day -30 to 0)](#pre-close-day--30-to-0)
+- [Week 1 (Days 1-7): Stabilize](#week-1-days-1-7-stabilize)
+- [Month 1 (Days 1-30): Orient](#month-1-days-1-30-orient)
+- [Month 2-3 (Days 31-100): Integrate](#month-2-3-days-31-100-integrate)
+- [Post-100 Days](#post-100-days)
+- [The Kill Switch](#the-kill-switch)
+
 The 100-day plan for integrating an acquisition. Most acquisitions fail not because of bad deals but bad integration.
 
 ## The Integration Paradox

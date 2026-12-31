@@ -1,5 +1,12 @@
 # Channel Partner Canon
 
+## Contents
+
+- [Core principle](#core-principle)
+- [The 5 tiers](#the-5-tiers)
+- [Industry profile notes](#industry-profile-notes)
+- [Sources (≥ 7 authoritative references)](#sources--7-authoritative-references)
+
 Curated, opinionated knowledge base behind `partner_tier_classifier.py`'s scoring rules
 and the 5-tier model. This is the source material; the script encodes the deterministic
 floors derived from it.

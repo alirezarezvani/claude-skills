@@ -1,5 +1,24 @@
 # Asset Class Norms (LP perspective)
 
+## Contents
+
+- [How to read this file](#how-to-read-this-file)
+- [At a glance](#at-a-glance)
+- [Multifamily — value-add](#multifamily--value-add)
+- [Multifamily — core / core-plus](#multifamily--core--core-plus)
+- [Industrial](#industrial)
+- [Retail — necessity (grocery-anchored / service-oriented)](#retail--necessity-grocery-anchored--service-oriented)
+- [Retail — experiential / large-format / mall](#retail--experiential--large-format--mall)
+- [Office](#office)
+- [Mixed-Use](#mixed-use)
+- [Single Family Rental (SFR)](#single-family-rental-sfr)
+- [Short-Term Rental (STR)](#short-term-rental-str)
+- [Development (ground-up)](#development-ground-up)
+- [Hard Money / Bridge Loan (fund or direct)](#hard-money--bridge-loan-fund-or-direct)
+- [Private Credit (fund)](#private-credit-fund)
+- [Other](#other)
+- [Provenance](#provenance)
+
 A factual baseline for screening passive deals. The ranges here are **screening
 heuristics, not underwriting** — use them to spot when a deal's claimed return,
 hold, or risk profile is far enough outside category norm to warrant deeper

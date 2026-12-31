@@ -1,5 +1,19 @@
 # Orchestration Patterns
 
+## Contents
+
+- [1. Fan-out then synthesize](#1-fan-out-then-synthesize)
+- [2. Pipeline: stage then stage (no barrier)](#2-pipeline-stage-then-stage-no-barrier)
+- [3. Barrier when you must dedup / merge first](#3-barrier-when-you-must-dedup--merge-first)
+- [4. Loop until target count](#4-loop-until-target-count)
+- [5. Loop until budget runs low](#5-loop-until-budget-runs-low)
+- [6. Adversarial verification (skeptic vote)](#6-adversarial-verification-skeptic-vote)
+- [7. Judge panel](#7-judge-panel)
+- [8. Loop until dry](#8-loop-until-dry)
+- [9. Nested workflow](#9-nested-workflow)
+- [Schema declarations](#schema-declarations)
+- [Sources](#sources)
+
 Copy-paste shapes for the common multi-agent topologies. Pick by answering the topology questions in [decision_and_intake_guide.md](decision_and_intake_guide.md), then adapt one of these.
 
 ## 1. Fan-out then synthesize

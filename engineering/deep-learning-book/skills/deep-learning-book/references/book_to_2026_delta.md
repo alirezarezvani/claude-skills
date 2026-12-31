@@ -1,5 +1,13 @@
 # The 2016 → 2026 Delta
 
+## Contents
+
+- [Chapters that aged well (read as current)](#chapters-that-aged-well-read-as-current)
+- [The five corrections that matter](#the-five-corrections-that-matter)
+- [Additions the book has no chapter for](#additions-the-book-has-no-chapter-for)
+- [How to use this file](#how-to-use-this-file)
+- [Sources](#sources)
+
 The book was published in 2016. *Attention Is All You Need* appeared in 2017. Everything below
 tracks what a reader should hold, discount, or replace — per chapter, with a confidence level on
 each claim.

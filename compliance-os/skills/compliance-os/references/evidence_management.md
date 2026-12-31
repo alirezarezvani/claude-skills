@@ -1,5 +1,18 @@
 # Evidence Management — Unified Pool + Reuse Leverage
 
+## Contents
+
+- [The Evidence Reuse Problem](#the-evidence-reuse-problem)
+- [The Reuse-Leverage Score](#the-reuse-leverage-score)
+- [Evidence Acquisition Cost](#evidence-acquisition-cost)
+- [Retention by Framework](#retention-by-framework)
+- [Evidence Freshness](#evidence-freshness)
+- [Evidence Owner Assignment](#evidence-owner-assignment)
+- [Evidence Storage Architecture](#evidence-storage-architecture)
+- [Evidence Pool Quality Indicators](#evidence-pool-quality-indicators)
+- [Evidence Pool Audit (the meta-audit)](#evidence-pool-audit-the-meta-audit)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **how do we collect compliance evidence once and satisfy multiple frameworks, without losing audit-grade traceability?**
 
 Pair with `scripts/evidence_pool_generator.py` for the deterministic evidence catalogue.

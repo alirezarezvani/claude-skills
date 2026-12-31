@@ -1,5 +1,16 @@
 # CLAUDE.md layering and measuring adoption
 
+## Contents
+
+- [1. The layers](#1-the-layers)
+- [2. Imports](#2-imports)
+- [3. Size](#3-size)
+- [4. What a shared memory file must not hold](#4-what-a-shared-memory-file-must-not-hold)
+- [5. Transcripts and retention](#5-transcripts-and-retention)
+- [6. OpenTelemetry, for organizations that want a dashboard](#6-opentelemetry-for-organizations-that-want-a-dashboard)
+- [7. Adoption stages](#7-adoption-stages)
+- [Sources](#sources)
+
 What Claude Code loads as instructions at session start, and how to tell
 whether a rollout is being used without reading anyone's sessions.
 

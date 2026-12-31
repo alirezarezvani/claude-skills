@@ -1,5 +1,16 @@
 # Tiered agent memory — the canon, and what this skill takes from it
 
+## Contents
+
+- [1. The idea: tiers are an *injection policy*, not a storage format](#1-the-idea-tiers-are-an-injection-policy-not-a-storage-format)
+- [2. TencentDB-Agent-Memory — the source of the framing](#2-tencentdb-agent-memory--the-source-of-the-framing)
+- [3. MemGPT / Letta — memory as an OS paging problem](#3-memgpt--letta--memory-as-an-os-paging-problem)
+- [4. Generative Agents — reflection, and the cost it implies](#4-generative-agents--reflection-and-the-cost-it-implies)
+- [5. Spaced repetition — why recurrence is the right durability signal](#5-spaced-repetition--why-recurrence-is-the-right-durability-signal)
+- [6. Cache promotion policies — the closest true prior art](#6-cache-promotion-policies--the-closest-true-prior-art)
+- [7. Anthropic on context engineering](#7-anthropic-on-context-engineering)
+- [What follows from all of this](#what-follows-from-all-of-this)
+
 Every claim below carries a confidence level. Where a source is paraphrased
 rather than quoted, that is stated. Where a figure comes from a vendor rather
 than a controlled study, that is stated too — following the `andreessen`

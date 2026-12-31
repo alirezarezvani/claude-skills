@@ -1,5 +1,13 @@
 # Agent Templates
 
+## Contents
+
+- [optimizer](#optimizer)
+- [refactorer](#refactorer)
+- [test-writer](#test-writer)
+- [bug-fixer](#bug-fixer)
+- [Using Templates](#using-templates)
+
 Predefined dispatch prompt templates for `/agenthub:spawn --template <name>`. Each template defines the iteration pattern agents follow in their worktrees.
 
 ## optimizer

@@ -1,5 +1,17 @@
 # Parallel Execution Discipline — Why 1 q/sec, Why Parallel-Across-Sources
 
+## Contents
+
+- [The Two Rules That Govern Execution](#the-two-rules-that-govern-execution)
+- [Why 1 q/sec Specifically](#why-1-qsec-specifically)
+- [Concurrency Patterns](#concurrency-patterns)
+- [Plan-Tier Detection (Rate-Limit Header Signals)](#plan-tier-detection-rate-limit-header-signals)
+- [Failure Modes and Recovery](#failure-modes-and-recovery)
+- [Why Not More Aggressive (3 qps, exponential backoff, 5 retries)?](#why-not-more-aggressive-3-qps-exponential-backoff-5-retries)
+- [Concurrent Execution in Practice](#concurrent-execution-in-practice)
+- [Operational Checklist](#operational-checklist)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **how does pulse balance speed (parallel execution) against politeness (1 q/sec rate limits), and when does the skill degrade vs continue?**
 
 ## The Two Rules That Govern Execution

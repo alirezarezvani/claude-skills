@@ -1,5 +1,17 @@
 # Accessibility and Inclusion — the part of LinkedIn craft nobody audits
 
+## Contents
+
+- [1. Unicode pseudo-bold is the big one — blocking](#1-unicode-pseudo-bold-is-the-big-one--blocking)
+- [2. Alt text on images — LinkedIn supports it and will not write it](#2-alt-text-on-images--linkedin-supports-it-and-will-not-write-it)
+- [3. Video captions — the floor, and also just correct](#3-video-captions--the-floor-and-also-just-correct)
+- [4. Emoji load — warning, not blocking](#4-emoji-load--warning-not-blocking)
+- [5. ALL-CAPS lines — warning](#5-all-caps-lines--warning)
+- [6. Colour and contrast in carousels and images](#6-colour-and-contrast-in-carousels-and-images)
+- [7. Plain language is an accessibility feature](#7-plain-language-is-an-accessibility-feature)
+- [8. What this costs](#8-what-this-costs)
+- [Sources](#sources)
+
 LinkedIn is a professional network, which means a meaningful fraction of your
 audience uses assistive technology at work — screen readers, captions,
 magnification, high-contrast modes. It also means the accessibility failures in

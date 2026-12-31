@@ -1,5 +1,15 @@
 # Data Team Org Evolution — The Decision: "What data role do we hire next, and when do we centralize vs embed?"
 
+## Contents
+
+- [The Wrong Question](#the-wrong-question)
+- [The Right Question](#the-right-question)
+- [The Five Stages](#the-five-stages)
+- [Specific Roles Defined](#specific-roles-defined)
+- [The Centralize-vs-Embed Trigger](#the-centralize-vs-embed-trigger)
+- [Anti-Patterns](#anti-patterns)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **for our stage and business decisions we can't currently make, what is the next role to add — and at what point do we centralize vs embed?**
 
 ## The Wrong Question

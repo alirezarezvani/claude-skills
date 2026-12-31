@@ -1,5 +1,16 @@
 # CS Team Org Evolution — The Decision: "What CS role do we hire next, and how is CS different from Support / AM / IM?"
 
+## Contents
+
+- [The Wrong Question](#the-wrong-question)
+- [The Right Question](#the-right-question)
+- [The Six Customer-Facing Roles (founders confuse these)](#the-six-customer-facing-roles-founders-confuse-these)
+- [The Five Stages](#the-five-stages)
+- [The AM vs CSM Split Decision](#the-am-vs-csm-split-decision)
+- [Anti-Patterns](#anti-patterns)
+- [The Hiring Sequencing Rule](#the-hiring-sequencing-rule)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **for our stage and the customer outcomes we're failing to deliver, what is the next CS role to hire?**
 
 ## The Wrong Question

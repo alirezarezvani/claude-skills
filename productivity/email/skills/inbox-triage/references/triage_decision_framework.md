@@ -1,5 +1,17 @@
 # Triage Decision Framework — TAKE IT / WORTH / PASS / FLAG
 
+## Contents
+
+- [The Four Categories](#the-four-categories)
+- [Decision Flow](#decision-flow)
+- [Draft Tone Per Category](#draft-tone-per-category)
+- [Non-Opportunity Decisions](#non-opportunity-decisions)
+- [When `evaluation-framework.md` Doesn't Exist](#when-evaluation-frameworkmd-doesnt-exist)
+- [VIP Override Discipline](#vip-override-discipline)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist](#operational-checklist)
+- [Citations](#citations)
+
 This reference answers exactly one decision: **for each decision-required email, which of the 4 recommendation categories does it land in, and what draft tone matches each?**
 
 Pair with `evaluation-framework.md` (the user's specific TAKE-IT / PASS signals from setup S4).

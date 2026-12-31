@@ -1,5 +1,13 @@
 # SaaS Architecture Patterns
 
+## Contents
+
+- [Multi-Tenant Architecture](#multi-tenant-architecture)
+- [Authentication Patterns](#authentication-patterns)
+- [Billing Integration Patterns](#billing-integration-patterns)
+- [API Versioning Patterns](#api-versioning-patterns)
+- [Database Schema Patterns for SaaS](#database-schema-patterns-for-saas)
+
 This reference outlines common architecture choices for SaaS products.
 
 ## Multi-Tenant Architecture

@@ -1,5 +1,17 @@
 # Content Brief Guide
 
+## Contents
+
+- [Why Briefs Fail (and How to Fix Them)](#why-briefs-fail-and-how-to-fix-them)
+- [The Most Important Field: Angle](#the-most-important-field-angle)
+- [Keyword Targeting: What Actually Matters](#keyword-targeting-what-actually-matters)
+- [The Competitive Gap: Finding the Opening](#the-competitive-gap-finding-the-opening)
+- [Structure: H2s Are the Real Deliverable](#structure-h2s-are-the-real-deliverable)
+- [Sources: Non-Negotiable Before Drafting](#sources-non-negotiable-before-drafting)
+- [Internal Linking: Plan It Before, Not After](#internal-linking-plan-it-before-not-after)
+- [Success Criteria: If You Don't Define It, You Can't Measure It](#success-criteria-if-you-dont-define-it-you-cant-measure-it)
+- [Brief Anti-Patterns](#brief-anti-patterns)
+
 A brief isn't a writing assignment. It's a contract between the strategist and the writer — and when you're both the same person, it's still the contract between your thinking brain and your writing brain. Skip it and you'll rewrite. Do it right and the draft almost writes itself.
 
 ---

@@ -1,5 +1,13 @@
 # Multi-Agent Coordination Strategies
 
+## Contents
+
+- [Patterns](#patterns)
+- [Agent Configuration](#agent-configuration)
+- [Evaluation Strategies](#evaluation-strategies)
+- [Failure Handling](#failure-handling)
+- [Communication Protocol](#communication-protocol)
+
 ## Patterns
 
 ### Fan-Out / Fan-In

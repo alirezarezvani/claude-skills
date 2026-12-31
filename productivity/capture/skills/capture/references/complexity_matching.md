@@ -1,5 +1,15 @@
 # Complexity Matching — Compressed vs Full 4-Section Output
 
+## Contents
+
+- [The Core Rule](#the-core-rule)
+- [When to Use Each Format](#when-to-use-each-format)
+- [Format A: Full 4-Section](#format-a-full-4-section)
+- [Format B: Compressed](#format-b-compressed)
+- [Worked Examples](#worked-examples)
+- [Operational Checklist](#operational-checklist)
+- [Why This Matters](#why-this-matters)
+
 This reference answers exactly one decision: **when does capture use the full 4-section format vs the compressed format, and what does each look like in practice?**
 
 Pair with `scripts/complexity_estimator.py` for the deterministic recommendation.

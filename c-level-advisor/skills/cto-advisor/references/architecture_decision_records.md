@@ -1,5 +1,16 @@
 # Architecture Decision Records (ADR) Framework
 
+## Contents
+
+- [What is an ADR?](#what-is-an-adr)
+- [ADR Template](#adr-template)
+- [Example ADRs](#example-adrs)
+- [Common Architecture Decisions](#common-architecture-decisions)
+- [ADR Best Practices](#adr-best-practices)
+- [Decision Evaluation Framework](#decision-evaluation-framework)
+- [Anti-patterns to Avoid](#anti-patterns-to-avoid)
+- [Review Checklist](#review-checklist)
+
 ## What is an ADR?
 
 Architecture Decision Records capture important architectural decisions made along with their context and consequences. They help maintain institutional knowledge and explain why systems are built the way they are.

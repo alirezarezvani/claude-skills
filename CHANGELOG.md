@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.14.22] - 2026-12-31 — log-distill, test-impact, agents-md-audit and hook-doctor
+
 ### Added
 - **log-distill** (new plugin, engineering; also in engineering-advanced-skills): cuts a failed test, build or CI log to the failures that explain it before an agent reads it. `log_distill.py` reads pytest, jest, vitest, go test, cargo, tsc, eslint and GitHub Actions output, drops repeats and noise, groups failures by cause with counts and names the failing step. A real failed GitHub Actions job went from ~9,565 tokens to ~109; it ignores `::error::` text a script only echoes.
 - **test-impact** (new plugin, engineering; also in engineering-advanced-skills): picks the test files a change can reach through imports (Python, JS/TS with `tsconfig` paths, Go) and prints the import chain and the command for each; config, lockfile, unparsable or untraceable changes return run-all. Mutation-tested on a fixture project: 22 of 22 caught mutants were inside the selection, which averaged 22.5% of the test files.

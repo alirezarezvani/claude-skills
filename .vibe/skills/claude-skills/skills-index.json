@@ -1,7 +1,7 @@
 {
   "source": "claude-code-skills",
   "layout": "nested",
-  "total_skills": 408,
+  "total_skills": 409,
   "domains": {
     "engineering": [
       {

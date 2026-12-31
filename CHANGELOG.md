@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- **api-design-reviewer** (engineering-advanced-skills): `breaking_change_detector.py` now reports a required response header that is removed or made optional (for example `Location` after a 202), following local `$ref`s, with a regression test in `scripts/test_api_response_headers.py` (#1238, thanks @h-gunasekara).
+- **agenthub** (agenthub, engineering-advanced-skills): merge cleanup removes loser worktrees before deleting their branches, and checks that each archive tag points at its branch tip, so a stale tag no longer lets a loser commit lose its last ref (#1227, fixes #1225, thanks @CJstate).
+- **i18n-localization**: the 51–70 character row of the text-expansion table now reads 131–140%, citing IBM's own guidance (i18n-localization, engineering-advanced-skills; #1241, fixes #1239, thanks @hamitarsln).
+- **chief-ai-officer-advisor** (chief-ai-officer-advisor, c-level-skills): `ai_cost_economics.py` bills self-hosted GPU time in GPU-hours, so multi-GPU 70B-class options are no longer undercounted, and breakeven above warm capacity is computed per token or reported as none (#1224, fixes #1218, thanks @lumpenop). Claude Sonnet 5 and Haiku 4.5 list prices updated to $2/$10 and $1/$5 per million tokens, checked against the Claude pricing page on 2026-12-31 (#1235, part of #1219, thanks @ENEFB).
+- **cfo-advisor** (c-level-skills, c-level-agents): `burn_rate_calculator.py` labels model months by calendar month, so month 20 from January 2025 is August 2026 instead of skipping a month (#1228, thanks @Bortlesboat).
+- **revenue-operations** (business-growth-skills): ratios without a meaningful value (burn multiple with shrinking ARR, CAC payback with negative margin, MAPE with zero actuals, coverage without quota) are `n/a` with a reason or rated Red, instead of being rated good; closed deals are no longer counted as pipeline (#1220, thanks @davidcelekli).
+- **stock-analysis** (finance-skills): an explicit `0` in a scenario's DCF overrides (`terminal_growth`, `stage1_years`, `fade_years`, `wacc`) is kept instead of falling back to the base case (#1232, thanks @thejesh23).
+- **paid-ads** (marketing-skills): `roas_calculator.py` and the weekly review ask to confirm a pause or budget increase against the trailing 6+ weeks instead of acting on one period (#1216, thanks @mharnett).
+- **seo-audit** (marketing-skills): the initial assessment asks when a traffic drop started and compares it with Google's Search Status Dashboard (#1236, refs #1229, thanks @ENEFB).
+- **sales-engineer** (business-growth-skills), **competitor-alternatives** (marketing-skills), **landing-page-generator** (product-skills): competitor facts, migration help, testimonials, customer counts and trial terms come only from the user; otherwise the output marks a placeholder (#1212, #1210 fixes #1208, #1209 fixes #1207, thanks @vigneshm1995personal).
+- **personas:** seven persona agents use kebab-case `name` values matching their file names (#1240, thanks @xiaoyuzhou21).
+
 ## [2.14.20] - 2026-12-03 — figure-view, agent-harness bundles and Prisma 7 fixes
 
 ### Added

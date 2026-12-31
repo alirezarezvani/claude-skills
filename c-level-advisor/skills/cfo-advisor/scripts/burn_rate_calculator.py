@@ -18,7 +18,7 @@ import csv
 import io
 import sys
 from dataclasses import dataclass, field
-from datetime import date, timedelta
+from datetime import date
 from typing import Optional
 
 
@@ -82,6 +82,19 @@ class MonthResult:
 # ---------------------------------------------------------------------------
 # Core calculator
 # ---------------------------------------------------------------------------
+
+def _forecast_month(start: date, month: int) -> date:
+    """Return the first day of a model month, with the start month counted as 1.
+
+    >>> _forecast_month(date(2025, 1, 1), 20).isoformat()
+    '2026-08-01'
+    >>> _forecast_month(date(2023, 12, 31), 3).isoformat()
+    '2024-02-01'
+    """
+    offset = (start.month - 1) + (month - 1)
+    years, month_index = divmod(offset, 12)
+    return date(start.year + years, month_index + 1, 1)
+
 
 class RunwayCalculator:
 
@@ -153,12 +166,7 @@ class RunwayCalculator:
 
             # Label
             if cfg.start_date:
-                month_date = date(
-                    cfg.start_date.year,
-                    cfg.start_date.month,
-                    1,
-                ) + timedelta(days=32 * (m - 1))
-                month_date = month_date.replace(day=1)
+                month_date = _forecast_month(cfg.start_date, m)
                 label = f"Month {m:02d} ({month_date.strftime('%b %Y')})"
             else:
                 label = f"Month {m:02d}"

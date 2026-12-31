@@ -1,0 +1,15 @@
+{
+  "name": "log-distill",
+  "description": "Use when a test run, build or CI job failed and the log is too long to read or paste. Cuts pytest, jest, vitest, go, cargo, tsc, eslint and GitHub Actions logs to the failures that explain them, deduplicated and grouped by cause. Stdlib script, no network.",
+  "version": "2.14.22",
+  "author": {
+    "name": "Alireza Rezvani",
+    "url": "https://alirezarezvani.com"
+  },
+  "homepage": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/log-distill",
+  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "skills": [
+    "./skills/log-distill"
+  ]
+}

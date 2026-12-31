@@ -1,0 +1,1057 @@
+2026-12-31T07:21:20.1000000Z ##[group]Run npx jest --ci
+2026-12-31T07:21:20.1000001Z [36;1mnpx jest --ci[0m
+2026-12-31T07:21:20.1000002Z ##[endgroup]
+2026-12-31T07:21:21.0000000Z FAIL test/math.test.js
+2026-12-31T07:21:21.0000000Z   ● adds big
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     expect(received).toBe(expected) // Object.is equality
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     Expected: 201
+2026-12-31T07:21:21.0000000Z     Received: 202
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m { sum } [33m=[39m require([32m"../src/math"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m 2 |[39m test([32m"adds"[39m[33m,[39m () [33m=>[39m expect(sum([35m1[39m[33m,[39m [35m2[39m))[33m.[39mtoBe([35m3[39m))[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 3 |[39m test([32m"adds big"[39m[33m,[39m () [33m=>[39m expect(sum([35m200[39m[33m,[39m [35m1[39m))[33m.[39mtoBe([35m201[39m))[33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                            [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 4 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.toBe (test/math.test.js:3:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature39.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 39 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f39')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature39.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature38.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 38 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f38')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature38.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature37.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 37 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f37')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature37.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature35.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 35 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f35')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature35.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature36.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 36 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f36')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature36.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature34.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 34 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f34')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature34.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature32.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 32 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f32')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature32.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature33.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 33 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f33')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature33.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature31.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 31 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f31')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature31.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature30.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 30 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f30')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature30.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature29.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 29 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f29')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature29.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature28.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 28 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f28')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature28.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature27.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 27 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f27')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature27.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature25.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 25 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f25')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature25.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature26.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 26 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f26')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature26.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature22.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 22 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f22')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature22.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature24.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 24 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f24')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature24.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature23.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 23 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f23')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature23.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature21.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 21 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f21')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature21.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature19.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 19 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f19')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature19.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature20.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 20 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f20')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature20.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature18.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 18 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f18')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature18.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature17.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 17 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f17')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature17.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature16.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 16 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f16')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature16.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature15.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 15 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f15')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature15.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature13.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 13 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f13')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature13.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature14.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 14 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f14')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature14.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature12.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 12 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f12')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature12.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature11.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 11 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f11')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature11.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature10.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 10 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f10')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature10.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature9.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 9 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f9')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature9.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature8.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 8 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f8')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature8.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature7.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 7 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f7')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature7.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature6.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 6 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f6')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature6.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature5.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 5 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f5')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature5.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature4.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 4 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f4')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature4.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature3.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 3 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f3')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature3.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature2.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 2 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f2')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature2.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature1.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 1 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f1')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature1.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z Summary of all failing tests
+2026-12-31T07:21:21.0000000Z FAIL test/math.test.js
+2026-12-31T07:21:21.0000000Z   ● adds big
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     expect(received).toBe(expected) // Object.is equality
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     Expected: 201
+2026-12-31T07:21:21.0000000Z     Received: 202
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m { sum } [33m=[39m require([32m"../src/math"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m 2 |[39m test([32m"adds"[39m[33m,[39m () [33m=>[39m expect(sum([35m1[39m[33m,[39m [35m2[39m))[33m.[39mtoBe([35m3[39m))[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 3 |[39m test([32m"adds big"[39m[33m,[39m () [33m=>[39m expect(sum([35m200[39m[33m,[39m [35m1[39m))[33m.[39mtoBe([35m201[39m))[33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                            [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 4 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.toBe (test/math.test.js:3:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature39.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 39 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f39')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature39.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature38.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 38 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f38')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature38.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature37.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 37 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f37')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature37.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature35.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 35 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f35')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature35.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature36.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 36 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f36')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature36.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature34.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 34 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f34')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature34.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature32.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 32 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f32')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature32.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature33.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 33 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f33')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature33.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature31.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 31 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f31')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature31.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature30.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 30 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f30')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature30.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature29.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 29 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f29')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature29.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature28.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 28 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f28')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature28.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature27.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 27 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f27')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature27.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature25.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 25 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f25')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature25.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature26.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 26 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f26')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature26.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature22.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 22 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f22')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature22.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature24.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 24 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f24')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature24.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature23.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 23 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f23')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature23.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature21.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 21 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f21')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature21.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature19.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 19 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f19')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature19.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature20.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 20 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f20')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature20.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature18.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 18 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f18')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature18.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature17.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 17 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f17')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature17.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature16.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 16 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f16')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature16.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature15.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 15 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f15')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature15.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature13.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 13 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f13')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature13.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature14.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 14 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f14')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature14.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature12.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 12 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f12')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature12.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature11.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 11 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f11')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature11.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature10.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 10 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f10')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature10.test.js:2:44)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature9.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 9 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f9')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature9.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature8.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 8 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f8')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature8.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature7.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 7 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f7')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature7.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature6.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 6 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f6')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature6.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature5.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 5 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f5')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature5.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature4.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 4 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f4')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature4.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature3.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 3 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f3')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature3.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature2.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 2 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f2')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature2.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z FAIL test/feature1.test.js
+2026-12-31T07:21:21.0000000Z   ● feature 1 is gated
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     TypeError: Cannot read properties of undefined (reading 'f1')
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z     [0m [90m 1 |[39m [36mconst[39m settings [33m=[39m require([32m"./settings.json"[39m)[33m;[39m
+2026-12-31T07:21:21.0000000Z     [31m[1m>[22m[39m[90m 2 |[39m module[33m.[39mexports[33m.[39mgetFlag [33m=[39m (name) [33m=>[39m settings[33m.[39mflags[name][33m;[39m
+2026-12-31T07:21:21.0000000Z      [90m   |[39m                                                  [31m[1m^[22m[39m
+2026-12-31T07:21:21.0000000Z      [90m 3 |[39m[0m
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z       at Object.<anonymous>.module.exports.getFlag (src/config.js:2:50)
+2026-12-31T07:21:21.0000000Z       at Object.getFlag (test/feature1.test.js:2:43)
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z 
+2026-12-31T07:21:21.0000000Z Test Suites: 40 failed, 40 total
+2026-12-31T07:21:21.0000000Z Tests:       40 failed, 1 passed, 41 total
+2026-12-31T07:21:21.0000000Z Snapshots:   0 total
+2026-12-31T07:21:21.0000000Z Time:        0.646 s
+2026-12-31T07:21:21.0000000Z Ran all test suites.
+2026-12-31T07:21:25.7949098Z ##[error]Process completed with exit code 1.

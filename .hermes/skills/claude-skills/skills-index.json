@@ -1,6 +1,6 @@
 {
   "source": "claude-code-skills",
-  "total_skills": 410,
+  "total_skills": 414,
   "domains": {
     "engineering": [
       {
@@ -22,6 +22,11 @@
         "name": "agent-workflow-designer",
         "description": "Use when architecting a multi-step LLM or agent pipeline, choosing single vs multi-agent, or fixing context bloat and broken handoffs. Scaffolds the pattern, handoff contracts and failure handling with workflow_scaffolder.py.",
         "path": "engineering/agent-workflow-designer"
+      },
+      {
+        "name": "agents-md-audit",
+        "description": "Use when an agent follows a CLAUDE.md, AGENTS.md or GEMINI.md instruction that no longer works (a moved path, a renamed npm script, the wrong package manager), or before trusting an instruction file in an unfamiliar repo. Checks every file the instructions name against the repo. agents_md_audit.py, stdlib, read-only.",
+        "path": "engineering/agents-md-audit"
       },
       {
         "name": "api-design-reviewer",
@@ -124,6 +129,11 @@
         "path": "engineering/git-worktree-manager"
       },
       {
+        "name": "hook-doctor",
+        "description": "Use when a Claude Code hook does not fire, fires on the wrong tool, or its output is ignored: checks every settings.json and plugin hooks.json for the mistakes Claude Code drops silently (wrong event case, list matchers, lowercase tool names, missing nested hooks, bad paths, untrusted folder). hook_doctor.py, stdlib.",
+        "path": "engineering/hook-doctor"
+      },
+      {
         "name": "i18n-localization",
         "description": "Use when adding UI text, adding or shipping a language, reviewing translation files, or building i18n into an app. Checks missing keys, placeholders and CLDR plural forms with locale_sync.py, finds hardcoded strings with hardcoded_strings.py, and builds a pseudo-locale with pseudo_localize.py.",
         "path": "engineering/i18n-localization"
@@ -137,6 +147,11 @@
         "name": "kubernetes-operator",
         "description": "Use when building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, KOPF), before writing the controller. Validates CRDs with crd_validator.py, lints reconcile loops with reconcile_lint.py and scores OperatorHub capability level.",
         "path": "engineering/kubernetes-operator"
+      },
+      {
+        "name": "log-distill",
+        "description": "Use when a test run, build or CI job failed and its log is too long to read or paste (pytest, jest, vitest, go test, cargo, tsc, eslint, GitHub Actions). Cuts the log to the failures that explain it: deduplicated, grouped by cause, with the failing step and project frames. log_distill.py, stdlib.",
+        "path": "engineering/log-distill"
       },
       {
         "name": "mcp-oauth-triage",
@@ -242,6 +257,11 @@
         "name": "tech-debt-tracker",
         "description": "Find, rank and track tech debt in a codebase. Use whenever the user asks what to refactor first, plans a cleanup sprint, modernizes legacy code or wants to know how messy the code is.",
         "path": "engineering/tech-debt-tracker"
+      },
+      {
+        "name": "test-impact",
+        "description": "Use before running tests on a change, or when the full suite is too slow to run after every edit: picks the test files that can reach the changed code through imports (Python, JS/TS, Go), with the import chain for each and the command to run them. Says run-all when it can't be sure. test_impact.py, stdlib.",
+        "path": "engineering/test-impact"
       },
       {
         "name": "agent-harness",

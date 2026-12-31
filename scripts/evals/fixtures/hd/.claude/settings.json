@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "bash", "hooks": [ { "type": "command", "command": ".claude/hooks/guard.sh" } ] },
+      { "matcher": ["Edit", "Write"], "hooks": [ { "type": "command", "command": "python3 .claude/hooks/fmt.py", "timeout": "30" } ] }
+    ],
+    "postToolUse": [ { "matcher": "Edit", "hooks": [ { "type": "command", "command": "echo done" } ] } ],
+    "Stop": [ { "type": "command", "command": "say finished" } ],
+    "UserPromptSubmit": [ { "matcher": "deploy", "hooks": [ { "type": "command", "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/ctx.sh" } ] } ]
+  }
+}

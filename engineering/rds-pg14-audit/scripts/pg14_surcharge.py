@@ -4,7 +4,8 @@
 Reads `aws rds describe-db-instances --output json` (a file, or "-" for stdin) or a
 hand-written list of rows with the same keys. Makes no network or AWS calls.
 
-Exit codes: 0 no PostgreSQL 14 found, 1 PostgreSQL 14 found, 2 bad input.
+Exit codes: 0 nothing to act on, 1 a PostgreSQL 14 database was found (priced, not priced
+or facing a forced upgrade), 2 bad input. Older majors alone are listed but exit 0.
 """
 import argparse
 import json
@@ -52,6 +53,9 @@ RATES = {
     "us-gov-east-1": (0.120, 0.240, 0.102, 0.204),
     "us-gov-west-1": (0.120, 0.240, 0.102, 0.204),
 }
+RATES_NOTE = ("Rates from the AWS Price List API, checked 2026-12-16. Outside ap-southeast-6, AWS had not "
+              "published a PostgreSQL 14 vCPU rate, so vCPU prices use the PostgreSQL 11-13 rates. "
+              "Check current pricing before setting a budget.")
 HOURS_PER_MONTH = 730
 HOURS_PER_YEAR = 8760
 ENGINES = ("postgres", "aurora-postgresql")
@@ -143,6 +147,7 @@ def audit(rows, region=None):
     report["charges_start"] = "2027-03-01"
     report["year_3_rate_starts"] = "2029-03-01"
     report["extended_support_ends"] = "2030-02-28"
+    report["rates_note"] = RATES_NOTE
     return report
 
 
@@ -161,7 +166,8 @@ def load(path):
 def render(report):
     totals = report["totals_usd"]
     lines = ["RDS PostgreSQL 14 Extended Support surcharge (USD, compute only)",
-             "Charges start 2027-03-01, year 3 rate starts 2029-03-01", ""]
+             "Charges start 2027-03-01, year 3 rate starts 2029-03-01",
+             report["rates_note"], ""]
     for item in report["instances"]:
         lines.append(
             f"  {item['id']}: {item['class']} {item['region']}, {item['billable_vcpus']} billable vCPU, "

@@ -1,5 +1,13 @@
 # Board Dynamics — Managing the People Who Can Fire You
 
+## Contents
+
+- [Part 1: Understanding Board Member Types](#part-1-understanding-board-member-types)
+- [Part 2: Information Architecture](#part-2-information-architecture)
+- [Part 3: Running Effective Board Meetings](#part-3-running-effective-board-meetings)
+- [Part 4: When the Board Loses Confidence](#part-4-when-the-board-loses-confidence)
+- [Part 5: Managing Investor Expectations](#part-5-managing-investor-expectations)
+
 Your board has the power to fire you. Most boards don't want to. But the relationship deteriorates in predictable ways, and the founders who get replaced are rarely blindsided — in hindsight, they saw it coming.
 
 This is the playbook for building a board that works for you, not against you.

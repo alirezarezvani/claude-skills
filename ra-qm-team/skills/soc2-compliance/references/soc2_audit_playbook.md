@@ -1,5 +1,18 @@
 # SOC 2 Type II Audit Playbook
 
+## Contents
+
+- [Key Difference from ISO Audits](#key-difference-from-iso-audits)
+- [When to Use This Playbook](#when-to-use-this-playbook)
+- [The Five Trust Services Criteria (TSC)](#the-five-trust-services-criteria-tsc)
+- [The Type II Workflow (12-month cycle)](#the-type-ii-workflow-12-month-cycle)
+- [Most Common SOC 2 Type II Exceptions](#most-common-soc-2-type-ii-exceptions)
+- [Type II vs Type I Discipline Delta](#type-ii-vs-type-i-discipline-delta)
+- [ISO 27001 ↔ SOC 2 Reuse](#iso-27001--soc-2-reuse)
+- [Privacy TSC + GDPR Overlap](#privacy-tsc--gdpr-overlap)
+- [Cross-Framework Reuse](#cross-framework-reuse)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **how do we prepare for and operate the SOC 2 Type II examination cycle — the 6-12 month observation period that produces the bound SOC 2 report?**
 
 Pair with this skill's Python tools (`control_matrix_builder.py`, `evidence_tracker.py`, `gap_analyzer.py`) and `compliance-os/scripts/audit_simulator.py` for mock-audit preparation.

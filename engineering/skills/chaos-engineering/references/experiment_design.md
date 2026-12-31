@@ -1,5 +1,20 @@
 # Experiment design
 
+## Contents
+
+- [The 7 sections](#the-7-sections)
+- [1. Hypothesis](#1-hypothesis)
+- [2. Steady-state metric](#2-steady-state-metric)
+- [3. Attack](#3-attack)
+- [4. Blast radius](#4-blast-radius)
+- [5. Abort criteria](#5-abort-criteria)
+- [6. Rollback procedure](#6-rollback-procedure)
+- [7. Learning question](#7-learning-question)
+- [Pre-flight checklist](#pre-flight-checklist)
+- [Time-boxing](#time-boxing)
+- [Escalation](#escalation)
+- [Anti-patterns](#anti-patterns)
+
 A well-designed chaos experiment has 7 sections. Skip any of them and the experiment becomes either useless (no learning) or dangerous (no bounds).
 
 ## The 7 sections

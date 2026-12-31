@@ -1,5 +1,15 @@
 # Query Optimization Guide
 
+## Contents
+
+- [Reading EXPLAIN Plans](#reading-explain-plans)
+- [Index Types](#index-types)
+- [Query Plan Operators](#query-plan-operators)
+- [Connection Pooling](#connection-pooling)
+- [Statistics and Maintenance](#statistics-and-maintenance)
+- [Performance Checklist](#performance-checklist)
+- [Quick Reference: When to Use Which Index](#quick-reference-when-to-use-which-index)
+
 How to read EXPLAIN plans, choose the right index types, understand query plan operators, and configure connection pooling.
 
 ---

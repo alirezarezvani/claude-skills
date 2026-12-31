@@ -1,5 +1,13 @@
 # Event Taxonomy Guide
 
+## Contents
+
+- [Why Taxonomy Matters](#why-taxonomy-matters)
+- [Naming Convention: Full Specification](#naming-convention-full-specification)
+- [Complete SaaS Event Catalog](#complete-saas-event-catalog)
+- [Custom Dimensions & Metrics](#custom-dimensions--metrics)
+- [Taxonomy Governance](#taxonomy-governance)
+
 Complete reference for naming conventions, event structure, and parameter standards.
 
 ---

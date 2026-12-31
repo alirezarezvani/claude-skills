@@ -1,5 +1,15 @@
 # Crisis Playbook — When Things Go Really Wrong
 
+## Contents
+
+- [Framework: The First Response](#framework-the-first-response)
+- [Crisis 1: Cash Crisis](#crisis-1-cash-crisis)
+- [Crisis 2: Key Person Departure](#crisis-2-key-person-departure)
+- [Crisis 3: PR Disaster](#crisis-3-pr-disaster)
+- [Crisis 4: Legal Threat](#crisis-4-legal-threat)
+- [Crisis 5: Lost Major Customer](#crisis-5-lost-major-customer)
+- [Crisis 6: Failed Fundraise](#crisis-6-failed-fundraise)
+
 Crises aren't random. They fall into predictable categories. The companies that survive them have usually thought through the response before it happened.
 
 This playbook covers six crisis types: cash crisis, key person departure, PR disaster, legal threat, lost major customer, failed fundraise.

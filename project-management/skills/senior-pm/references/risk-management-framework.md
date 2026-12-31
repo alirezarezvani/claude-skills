@@ -1,5 +1,17 @@
 # Risk Management Framework for Senior Project Managers
 
+## Contents
+
+- [Executive Summary](#executive-summary)
+- [Risk Classification & Quantification](#risk-classification--quantification)
+- [Quantitative Risk Analysis Methodologies](#quantitative-risk-analysis-methodologies)
+- [Advanced Risk Modeling Techniques](#advanced-risk-modeling-techniques)
+- [Risk Response Strategies with Decision Trees](#risk-response-strategies-with-decision-trees)
+- [Risk Monitoring & Key Performance Indicators](#risk-monitoring--key-performance-indicators)
+- [Integration with Portfolio Management](#integration-with-portfolio-management)
+- [Advanced Topics](#advanced-topics)
+- [Implementation Guidelines](#implementation-guidelines)
+
 ## Executive Summary
 
 This framework provides senior project managers with quantitative risk analysis methodologies, decision frameworks, and portfolio-level risk management strategies. It goes beyond basic risk identification to provide sophisticated tools for risk quantification, Monte Carlo simulation, expected monetary value (EMV) analysis, and enterprise risk appetite frameworks.

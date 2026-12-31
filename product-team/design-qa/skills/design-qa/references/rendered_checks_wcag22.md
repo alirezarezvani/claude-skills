@@ -1,5 +1,11 @@
 # Rendered checks and the WCAG 2.2 criteria behind them
 
+## Contents
+
+- [The checks](#the-checks)
+- [What the rendered pass cannot see](#what-the-rendered-pass-cannot-see)
+- [Sources](#sources)
+
 Every blocking check in `rendered_audit.py` maps to one WCAG 2.2 success
 criterion. This file states the rule as the standard writes it, what the
 script measures, and where measurement and conformance can disagree.

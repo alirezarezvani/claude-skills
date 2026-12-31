@@ -1,5 +1,14 @@
 # Operational Cadence: Meetings, Async, Decisions, and Reporting
 
+## Contents
+
+- [Philosophy](#philosophy)
+- [Meeting Cadence Templates](#meeting-cadence-templates)
+- [Async Communication Frameworks](#async-communication-frameworks)
+- [Decision-Making Frameworks](#decision-making-frameworks)
+- [Reporting Templates](#reporting-templates)
+- [Cadence Anti-Patterns to Eliminate](#cadence-anti-patterns-to-eliminate)
+
 > The rhythm of your company determines its output. Bad cadence = constant context-switching, decisions made without information, and a leadership team that's always reactive.
 
 ---

@@ -1,5 +1,18 @@
 # SOC 2 Type I vs Type II Comparison
 
+## Contents
+
+- [Overview](#overview)
+- [When to Start with Type I](#when-to-start-with-type-i)
+- [When to Go Directly to Type II](#when-to-go-directly-to-type-ii)
+- [Timeline Comparison](#timeline-comparison)
+- [Cost Breakdown](#cost-breakdown)
+- [Upgrade Path: Type I to Type II](#upgrade-path-type-i-to-type-ii)
+- [What Auditors Test Differently](#what-auditors-test-differently)
+- [Report Distribution and Use](#report-distribution-and-use)
+- [Decision Framework](#decision-framework)
+- [Common Mistakes in the Upgrade Path](#common-mistakes-in-the-upgrade-path)
+
 Detailed guide for understanding the differences between SOC 2 Type I and Type II reports, selecting the right starting point, planning timelines, and managing the upgrade path.
 
 ---

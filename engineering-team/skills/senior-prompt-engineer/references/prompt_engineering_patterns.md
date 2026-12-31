@@ -1,5 +1,20 @@
 # Prompt Engineering Patterns
 
+## Contents
+
+- [Patterns Index](#patterns-index)
+- [1. Zero-Shot Prompting](#1-zero-shot-prompting)
+- [2. Few-Shot Prompting](#2-few-shot-prompting)
+- [3. Chain-of-Thought (CoT)](#3-chain-of-thought-cot)
+- [4. Role Prompting](#4-role-prompting)
+- [5. Structured Output](#5-structured-output)
+- [6. Self-Consistency](#6-self-consistency)
+- [7. ReAct (Reasoning + Acting)](#7-react-reasoning--acting)
+- [8. Tree of Thoughts](#8-tree-of-thoughts)
+- [9. Retrieval-Augmented Generation](#9-retrieval-augmented-generation)
+- [10. Meta-Prompting](#10-meta-prompting)
+- [Pattern Selection Guide](#pattern-selection-guide)
+
 Specific prompt techniques with example inputs and expected outputs.
 
 ## Patterns Index

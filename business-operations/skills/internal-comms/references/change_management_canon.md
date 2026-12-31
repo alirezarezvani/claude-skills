@@ -1,5 +1,16 @@
 # Change Management Canon
 
+## Contents
+
+- [1. Jeff Hiatt — *ADKAR: A Model for Change in Business, Government and Our Community* (Prosci, 2006)](#1-jeff-hiatt--adkar-a-model-for-change-in-business-government-and-our-community-prosci-2006)
+- [2. John P. Kotter — *Leading Change* (Harvard Business School Press, 1996)](#2-john-p-kotter--leading-change-harvard-business-school-press-1996)
+- [3. William Bridges — *Managing Transitions: Making the Most of Change* (Da Capo Lifelong Books, 1991; 4th ed. 2017)](#3-william-bridges--managing-transitions-making-the-most-of-change-da-capo-lifelong-books-1991-4th-ed-2017)
+- [4. Edgar Schein — *Organizational Culture and Leadership* (Jossey-Bass, 1985; 5th ed. 2017)](#4-edgar-schein--organizational-culture-and-leadership-jossey-bass-1985-5th-ed-2017)
+- [5. McKinsey 7-S Framework (Waterman, Peters, & Phillips, 1980)](#5-mckinsey-7-s-framework-waterman-peters--phillips-1980)
+- [6. Chip Heath & Dan Heath — *Switch: How to Change Things When Change Is Hard* (Crown Business, 2010)](#6-chip-heath--dan-heath--switch-how-to-change-things-when-change-is-hard-crown-business-2010)
+- [7. Patrick Lencioni — *The Advantage: Why Organizational Health Trumps Everything Else in Business* (Jossey-Bass, 2012)](#7-patrick-lencioni--the-advantage-why-organizational-health-trumps-everything-else-in-business-jossey-bass-2012)
+- [Sources at a glance](#sources-at-a-glance)
+
 The seven foundational works on planned organizational change. The internal-comms skill is anchored on the first two (ADKAR + Kotter); the remaining five resolve specific failure modes the first two leave open.
 
 ---

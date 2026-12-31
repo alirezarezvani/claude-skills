@@ -1,5 +1,16 @@
 # AI Team Org Evolution — The Decision: "What AI role do we hire next, and how is the AI team different from the data team?"
 
+## Contents
+
+- [The Wrong Question](#the-wrong-question)
+- [The Right Question](#the-right-question)
+- [The Five Stages](#the-five-stages)
+- [Role Definitions (founders confuse these)](#role-definitions-founders-confuse-these)
+- [AI Team vs Data Team](#ai-team-vs-data-team)
+- [Anti-Patterns](#anti-patterns)
+- [Hiring Sequencing Rule](#hiring-sequencing-rule)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **for our stage and the AI capabilities we need to ship, what is the next AI role to hire — and at what point do we differentiate AI from data team?**
 
 ## The Wrong Question

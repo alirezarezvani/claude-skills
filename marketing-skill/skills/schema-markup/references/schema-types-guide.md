@@ -1,5 +1,19 @@
 # Schema Types Guide
 
+## Contents
+
+- [How to Read This Guide](#how-to-read-this-guide)
+- [Article](#article)
+- [HowTo](#howto)
+- [FAQPage](#faqpage)
+- [Product](#product)
+- [Organization](#organization)
+- [LocalBusiness](#localbusiness)
+- [BreadcrumbList](#breadcrumblist)
+- [VideoObject](#videoobject)
+- [WebSite](#website)
+- [Schema Eligibility Summary](#schema-eligibility-summary)
+
 A practitioner's reference for schema.org types — what they do, what fields matter, and what Google actually uses for rich results.
 
 ---

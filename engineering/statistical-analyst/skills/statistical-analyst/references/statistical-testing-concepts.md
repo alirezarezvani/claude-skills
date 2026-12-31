@@ -1,5 +1,18 @@
 # Statistical Testing Concepts Reference
 
+## Contents
+
+- [The Frequentist Framework](#the-frequentist-framework)
+- [Type I and Type II Errors](#type-i-and-type-ii-errors)
+- [Two-Proportion Z-Test](#two-proportion-z-test)
+- [Welch's Two-Sample t-Test](#welchs-two-sample-t-test)
+- [Chi-Square Test](#chi-square-test)
+- [Wilson Score Interval](#wilson-score-interval)
+- [Sample Size & Power](#sample-size--power)
+- [Multiple Comparisons](#multiple-comparisons)
+- [SUTVA (Stable Unit Treatment Value Assumption)](#sutva-stable-unit-treatment-value-assumption)
+- [References](#references)
+
 Deep-dive reference for the Statistical Analyst skill. Keeps SKILL.md lean while preserving the theory.
 
 ---

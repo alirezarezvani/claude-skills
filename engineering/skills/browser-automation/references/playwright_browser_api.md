@@ -1,5 +1,20 @@
 # Playwright Browser API Reference (Automation Focus)
 
+## Contents
+
+- [Browser Launch & Context](#browser-launch--context)
+- [Page Navigation](#page-navigation)
+- [Element Interaction](#element-interaction)
+- [Data Extraction](#data-extraction)
+- [Network Interception](#network-interception)
+- [Dialog Handling](#dialog-handling)
+- [File Downloads](#file-downloads)
+- [Frames & Iframes](#frames--iframes)
+- [Cookie Management](#cookie-management)
+- [Concurrency Patterns](#concurrency-patterns)
+- [Init Scripts (Stealth)](#init-scripts-stealth)
+- [Common Automation Patterns](#common-automation-patterns)
+
 This reference covers Playwright's Python async API for browser automation tasks — NOT testing. For test-specific APIs (assertions, fixtures, test runners), see playwright-pro.
 
 ## Browser Launch & Context

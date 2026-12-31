@@ -1,5 +1,16 @@
 # LinkedIn Platform Canon — what is known, what is inferred, what is folklore
 
+## Contents
+
+- [1. How the feed actually ranks — 🟢](#1-how-the-feed-actually-ranks--)
+- [2. Comments are the expensive signal — 🟡 (mechanism 🟢)](#2-comments-are-the-expensive-signal---mechanism-)
+- [3. Reach is falling and the base has shifted — 🟡](#3-reach-is-falling-and-the-base-has-shifted--)
+- [4. External links in the post body — 🟡, contested](#4-external-links-in-the-post-body---contested)
+- [5. The first 60-90 minutes — 🟡](#5-the-first-60-90-minutes--)
+- [6. Hashtags — 🟡, declining relevance](#6-hashtags---declining-relevance)
+- [7. What LinkedIn does *not* publish — worth knowing](#7-what-linkedin-does-not-publish--worth-knowing)
+- [Sources](#sources)
+
 Every quantitative claim below carries a confidence level. This matters more on
 LinkedIn than on most platforms: the advice ecosystem is dominated by people
 selling LinkedIn advice, almost none of the numbers come from LinkedIn, and the

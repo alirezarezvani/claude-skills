@@ -1,5 +1,11 @@
 # Worked examples
 
+## Contents
+
+- [Scenario A — a name that only breaks on paper](#scenario-a--a-name-that-only-breaks-on-paper)
+- [Scenario B — a good name with one unfinished job](#scenario-b--a-good-name-with-one-unfinished-job)
+- [Scenario C — two independent failures, and alternatives that failed too](#scenario-c--two-independent-failures-and-alternatives-that-failed-too)
+
 Three hypothetical scenarios showing the skill applied end to end. All companies, founders
 and details are invented for illustration.
 

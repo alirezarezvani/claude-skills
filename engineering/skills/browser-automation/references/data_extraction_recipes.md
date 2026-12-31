@@ -1,5 +1,14 @@
 # Data Extraction Recipes
 
+## Contents
+
+- [CSS Selector Patterns for Common Structures](#css-selector-patterns-for-common-structures)
+- [Table Extraction Recipes](#table-extraction-recipes)
+- [Product Listing Extraction](#product-listing-extraction)
+- [Pagination Handling](#pagination-handling)
+- [Nested Data Extraction](#nested-data-extraction)
+- [Data Cleaning Utilities](#data-cleaning-utilities)
+
 Practical patterns for extracting structured data from web pages using Playwright. Each recipe is a self-contained pattern you can adapt to your target site.
 
 ## CSS Selector Patterns for Common Structures

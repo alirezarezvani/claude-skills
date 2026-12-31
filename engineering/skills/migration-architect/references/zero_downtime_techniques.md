@@ -1,5 +1,16 @@
 # Zero-Downtime Migration Techniques
 
+## Contents
+
+- [Overview](#overview)
+- [Core Principles](#core-principles)
+- [Database Zero-Downtime Techniques](#database-zero-downtime-techniques)
+- [Application Zero-Downtime Techniques](#application-zero-downtime-techniques)
+- [Load Balancer and Traffic Management](#load-balancer-and-traffic-management)
+- [Monitoring and Validation](#monitoring-and-validation)
+- [Rollback Strategies](#rollback-strategies)
+- [Best Practices Summary](#best-practices-summary)
+
 ## Overview
 
 Zero-downtime migrations are critical for maintaining business continuity and user experience during system changes. This guide provides comprehensive techniques, patterns, and implementation strategies for achieving true zero-downtime migrations across different system components.

@@ -1,5 +1,17 @@
 # Comment Strategy — the cheapest distribution on LinkedIn
 
+## Contents
+
+- [What a comment is competing on](#what-a-comment-is-competing-on)
+- [Tiering, and why the biggest accounts are the wrong target](#tiering-and-why-the-biggest-accounts-are-the-wrong-target)
+- [The rules the planner enforces](#the-rules-the-planner-enforces)
+- [What the planner will not do](#what-the-planner-will-not-do)
+- [Engagement pods](#engagement-pods)
+- [Replying to your own comments](#replying-to-your-own-comments)
+- [Groups and communities](#groups-and-communities)
+- [Measuring it](#measuring-it)
+- [Sources](#sources)
+
 From a standing start, your posts reach almost nobody. That is not a failure of
 the writing; it is what an empty follower graph and a relevance-based retrieval
 system produce together. Publishing harder does not fix it.

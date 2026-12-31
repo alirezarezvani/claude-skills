@@ -1,5 +1,18 @@
 # Interview Craft Guide
 
+## Contents
+
+- [The Core Problem](#the-core-problem)
+- [Before You Start](#before-you-start)
+- [Reading the Room](#reading-the-room)
+- [Follow-Up Probe Library](#follow-up-probe-library)
+- [Red Flag Patterns and What to Do](#red-flag-patterns-and-what-to-do)
+- [Capturing Implicit Context](#capturing-implicit-context)
+- [Handling Reluctant Founders](#handling-reluctant-founders)
+- [After the Interview](#after-the-interview)
+- [Quality Check](#quality-check)
+- [The One-Sentence Version](#the-one-sentence-version)
+
 Deep operational guide for conducting the `/cs-onboard setup` founder interview. Not a script — a thinking tool. Read before every interview. Internalize it, then put it away.
 
 ---

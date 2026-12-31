@@ -1,5 +1,17 @@
 # ORM Patterns Reference
 
+## Contents
+
+- [Schema Definition](#schema-definition)
+- [CRUD Operations](#crud-operations)
+- [Relations and Eager Loading](#relations-and-eager-loading)
+- [Raw SQL Escape Hatches](#raw-sql-escape-hatches)
+- [Transaction Patterns](#transaction-patterns)
+- [Migration Workflows](#migration-workflows)
+- [N+1 Prevention Cheat Sheet](#n1-prevention-cheat-sheet)
+- [Connection Pooling](#connection-pooling)
+- [Best Practices Summary](#best-practices-summary)
+
 Side-by-side comparison of Prisma, Drizzle, TypeORM, and SQLAlchemy patterns for common database operations.
 
 ---

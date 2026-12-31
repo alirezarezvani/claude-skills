@@ -1,5 +1,14 @@
 # Configuration Reference
 
+## Contents
+
+- [Config file locations](#config-file-locations)
+- [First-run prompt behaviour](#first-run-prompt-behaviour)
+- [Field reference](#field-reference)
+- [Per-project overrides](#per-project-overrides)
+- [SessionStart hook](#sessionstart-hook)
+- [Sources](#sources)
+
 The handoff skill is configurable. This document is the field-by-field reference. Setup walks the user through the questions interactively on first run; this doc is for re-reading the config later.
 
 ## Config file locations

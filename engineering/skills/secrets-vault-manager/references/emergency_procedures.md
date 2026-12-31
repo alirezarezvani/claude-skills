@@ -1,5 +1,13 @@
 # Emergency Procedures Reference
 
+## Contents
+
+- [Secret Leak Response Playbook](#secret-leak-response-playbook)
+- [Vault Seal/Unseal Procedures](#vault-sealunseal-procedures)
+- [Mass Credential Rotation Procedure](#mass-credential-rotation-procedure)
+- [Vault Recovery Procedures](#vault-recovery-procedures)
+- [Incident Severity Escalation Matrix](#incident-severity-escalation-matrix)
+
 ## Secret Leak Response Playbook
 
 ### Severity Classification

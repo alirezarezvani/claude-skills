@@ -1,5 +1,12 @@
 # RevOps Metrics Guide
 
+## Contents
+
+- [Metrics Hierarchy](#metrics-hierarchy)
+- [Core Metric Definitions](#core-metric-definitions)
+- [Metric Interdependencies](#metric-interdependencies)
+- [Measurement Cadence](#measurement-cadence)
+
 Complete reference for Revenue Operations metrics hierarchy, definitions, formulas, interpretation guidelines, and common mistakes.
 
 ---

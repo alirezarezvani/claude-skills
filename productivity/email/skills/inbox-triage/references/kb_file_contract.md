@@ -1,5 +1,13 @@
 # Knowledge Base File Contract (Read Perspective)
 
+## Contents
+
+- [The 7 Files at `${WORKSPACE}/Email/`](#the-7-files-at-workspaceemail)
+- [Fail-Fast Behavior on Missing Files](#fail-fast-behavior-on-missing-files)
+- [What Triage Reads From Each File](#what-triage-reads-from-each-file)
+- [Contract Drift Detection](#contract-drift-detection)
+- [Why This Contract Is Strict](#why-this-contract-is-strict)
+
 This reference is the **mirror** of `inbox-setup/references/kb_file_contract.md`, viewed from the read side. It answers exactly one decision: **what 7 files does `inbox-triage` read on every run, and what happens if they're missing or malformed?**
 
 PR #657's cross-skill consistency audit verified that the 7 KB filenames align verbatim between the two megaprompts. This reference is the canonical read-side spec.

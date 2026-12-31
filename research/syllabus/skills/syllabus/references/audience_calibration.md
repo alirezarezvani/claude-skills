@@ -1,5 +1,17 @@
 # Audience Calibration — Undergrad vs Grad Summary Jargon + Question Complexity
 
+## Contents
+
+- [The Core Rule](#the-core-rule)
+- [Audience Buckets (Q2)](#audience-buckets-q2)
+- [Summary Calibration](#summary-calibration)
+- [Discussion Question Calibration](#discussion-question-calibration)
+- [Discussion Question Validator](#discussion-question-validator)
+- [Tying Discussion Questions to Learning Outcomes](#tying-discussion-questions-to-learning-outcomes)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist](#operational-checklist)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **how does the syllabus skill calibrate summary jargon and discussion question complexity to the course's audience (Q2)?**
 
 ## The Core Rule

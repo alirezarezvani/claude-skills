@@ -1,5 +1,13 @@
 # Joint GTM Canon
 
+## Contents
+
+- [Core principle](#core-principle)
+- [The 4 sales motions](#the-4-sales-motions)
+- [The 90-day milestone structure](#the-90-day-milestone-structure)
+- [Industry profile notes](#industry-profile-notes)
+- [Sources (≥ 7 authoritative references)](#sources--7-authoritative-references)
+
 Source material behind `joint_gtm_planner.py`'s tier-validated motion matrix and the
 90-day milestone defaults. The discipline encoded here is: a partnership does not exist
 until a joint pursuit closes a deal that neither side would have closed alone.

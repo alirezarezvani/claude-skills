@@ -1,5 +1,14 @@
 # Meeting Facilitation Guide
 
+## Contents
+
+- [Keeping Phase 2 Contributions Focused](#keeping-phase-2-contributions-focused)
+- [Handling Role Conflicts in Phase 3](#handling-role-conflicts-in-phase-3)
+- [When to Extend vs Cut Short a Meeting](#when-to-extend-vs-cut-short-a-meeting)
+- [Handling Founder Disagreement with All Agents](#handling-founder-disagreement-with-all-agents)
+- [Common Failure Modes](#common-failure-modes)
+- [Meeting Health Metrics](#meeting-health-metrics)
+
 Operational playbook for running board meetings using the 6-phase protocol.
 Reference this when things go sideways — and they will.
 

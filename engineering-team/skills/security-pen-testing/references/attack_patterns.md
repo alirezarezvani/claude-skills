@@ -1,5 +1,16 @@
 # Attack Patterns Reference
 
+## Contents
+
+- [XSS Test Payloads](#xss-test-payloads)
+- [SQL Injection Detection Patterns](#sql-injection-detection-patterns)
+- [SSRF Detection Techniques](#ssrf-detection-techniques)
+- [JWT Manipulation Patterns](#jwt-manipulation-patterns)
+- [API Authorization Testing (IDOR, BOLA)](#api-authorization-testing-idor-bola)
+- [GraphQL Security Testing Patterns](#graphql-security-testing-patterns)
+- [Rate Limiting Bypass Techniques](#rate-limiting-bypass-techniques)
+- [Static Analysis Tool Configurations](#static-analysis-tool-configurations)
+
 Safe, non-destructive test payloads and detection patterns for authorized security testing. All techniques here are for use in authorized penetration tests, CTF challenges, and defensive research only.
 
 ---

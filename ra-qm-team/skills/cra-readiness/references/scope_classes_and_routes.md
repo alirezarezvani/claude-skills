@@ -1,5 +1,14 @@
 # Scope, classes and conformity routes
 
+## Contents
+
+- [1. Is it in scope?](#1-is-it-in-scope)
+- [2. Who is the manufacturer?](#2-who-is-the-manufacturer)
+- [3. Which class?](#3-which-class)
+- [4. Which conformity route? (Art 32)](#4-which-conformity-route-art-32)
+- [5. Support period (Art 13(8))](#5-support-period-art-138)
+- [Sources](#sources)
+
 What `cra_scope_classifier.py` decides, and the article behind each decision.
 
 Confidence: 🟢 regulation text · 🟡 Commission guidance or implementing act · 🔴 our reading, check with counsel or a notified body

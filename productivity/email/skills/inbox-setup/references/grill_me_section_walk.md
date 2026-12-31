@@ -1,5 +1,17 @@
 # Grill-Me Section Walk Discipline
 
+## Contents
+
+- [The Core Tension](#the-core-tension)
+- [The Four Rules](#the-four-rules)
+- [The 8 Sections at a Glance](#the-8-sections-at-a-glance)
+- [Skip-Logic Detail](#skip-logic-detail)
+- [Per-Section File Commit Pattern](#per-section-file-commit-pattern)
+- [Re-Run Mode](#re-run-mode)
+- [Sample-Collection Discipline (S3.SAMPLES)](#sample-collection-discipline-s3samples)
+- [Anti-Patterns To Reject](#anti-patterns-to-reject)
+- [Citations](#citations)
+
 This reference answers exactly one decision: **how does inbox-setup walk 8 sections of ~25-31 questions without violating grill-me discipline, and what makes the discipline survive heavy intake?**
 
 ## The Core Tension

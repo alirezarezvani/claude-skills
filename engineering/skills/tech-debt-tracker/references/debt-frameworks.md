@@ -1,5 +1,16 @@
 # tech-debt-tracker reference
 
+## Contents
+
+- [Technical Debt Classification Framework](#technical-debt-classification-framework)
+- [Severity Scoring Framework](#severity-scoring-framework)
+- [Interest Rate Calculation](#interest-rate-calculation)
+- [Debt Inventory Management](#debt-inventory-management)
+- [Prioritization Frameworks](#prioritization-frameworks)
+- [Refactoring Strategies](#refactoring-strategies)
+- [Sprint Allocation Recommendations](#sprint-allocation-recommendations)
+- [Stakeholder Reporting](#stakeholder-reporting)
+
 ## Technical Debt Classification Framework
 
 ### 1. Code Debt

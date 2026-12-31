@@ -1,5 +1,15 @@
 # Founder Toolkit
 
+## Contents
+
+- [1. Weekly CEO Reflection Template](#1-weekly-ceo-reflection-template)
+- [2. Energy Audit Template](#2-energy-audit-template)
+- [3. Delegation Matrix](#3-delegation-matrix)
+- [4. 1:1 Template for Direct Reports](#4-11-template-for-direct-reports)
+- [5. Personal OKRs for the Founder](#5-personal-okrs-for-the-founder)
+- [6. The "Stop Doing" List](#6-the-stop-doing-list)
+- [7. Evidence File](#7-evidence-file)
+
 Practical tools for founder self-management and leadership development.
 
 ---

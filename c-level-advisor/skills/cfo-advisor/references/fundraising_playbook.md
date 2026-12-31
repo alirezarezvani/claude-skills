@@ -1,5 +1,16 @@
 # Fundraising Playbook
 
+## Contents
+
+- [1. When to Raise](#1-when-to-raise)
+- [2. What Investors Look For at Each Stage](#2-what-investors-look-for-at-each-stage)
+- [3. Valuation Methods](#3-valuation-methods)
+- [4. Term Sheet Breakdown](#4-term-sheet-breakdown)
+- [5. Cap Table Management](#5-cap-table-management)
+- [6. Data Room Preparation](#6-data-room-preparation)
+- [7. Investor Communication Cadence](#7-investor-communication-cadence)
+- [Key Formulas](#key-formulas)
+
 From timing to close. What investors actually look for, how valuation works, and the term sheet clauses that matter.
 
 ---

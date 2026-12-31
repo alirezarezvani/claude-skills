@@ -1,5 +1,17 @@
 # ISO 13485:2016 Internal Audit Playbook
 
+## Contents
+
+- [When to Use This Playbook](#when-to-use-this-playbook)
+- [Key Difference from ISO 27001 Audits](#key-difference-from-iso-27001-audits)
+- [The 7-Phase Audit Workflow](#the-7-phase-audit-workflow)
+- [Common Stage 1 / Stage 2 Findings (the patterns)](#common-stage-1--stage-2-findings-the-patterns)
+- [MDR 2017/745 + FDA QSR Overlap](#mdr-2017745--fda-qsr-overlap)
+- [Risk Management Audit (ISO 14971 Crosswalk)](#risk-management-audit-iso-14971-crosswalk)
+- [CAPA Discipline — The Highest-Stakes Audit Area](#capa-discipline--the-highest-stakes-audit-area)
+- [Cross-Framework Reuse](#cross-framework-reuse)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **how do we conduct an ISO 13485 QMS internal audit (Clause 8.2.4) that satisfies certification body expectations and supports MDR / FDA QSR alignment?**
 
 Pair with `scripts/audit_schedule_optimizer.py` (this skill) for cadence and with `compliance-os/scripts/audit_simulator.py` for mock-audit preparation.

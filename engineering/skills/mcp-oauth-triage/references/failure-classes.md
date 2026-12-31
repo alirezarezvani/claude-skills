@@ -1,5 +1,15 @@
 # Failure Classes: Decision Table and Log Signatures
 
+## Contents
+
+- [The single question that separates the five classes](#the-single-question-that-separates-the-five-classes)
+- [Class A: Envelope mismatch](#class-a-envelope-mismatch)
+- [Class B: Expiry semantics](#class-b-expiry-semantics)
+- [Class C: Rotation clobber](#class-c-rotation-clobber)
+- [Class D: Binding fault](#class-d-binding-fault)
+- [Class E: Poisoned negative cache](#class-e-poisoned-negative-cache)
+- [Reporting a verdict](#reporting-a-verdict)
+
 Companion to `SKILL.md`. Use this file when the classifier returns a class you need to argue for, or
 when it returns `none` against a live symptom and you have to decide which artifact is missing.
 

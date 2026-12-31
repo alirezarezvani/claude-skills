@@ -1,5 +1,17 @@
 # Synthesizing insights from a series of interviews (S5–S7)
 
+## Contents
+
+- [S5 — Nuggets (atomization)](#s5--nuggets-atomization)
+- [Severity / valence rubric (the model sets these by this scale, not at random)](#severity--valence-rubric-the-model-sets-these-by-this-scale-not-at-random)
+- [S6 — Clustering (affinity, done by the model)](#s6--clustering-affinity-done-by-the-model)
+- [S6.5 — Accounting for reliability (script, not by eye)](#s65--accounting-for-reliability-script-not-by-eye)
+- [S7 — Insight cards (the model builds these from the clusters that passed)](#s7--insight-cards-the-model-builds-these-from-the-clusters-that-passed)
+- [S7.5 — Synthesis stability (optional, like S3)](#s75--synthesis-stability-optional-like-s3)
+- [Ranking the output](#ranking-the-output)
+- [S8 — Longitudinal / panel analysis (the same person, N waves)](#s8--longitudinal--panel-analysis-the-same-person-n-waves)
+- [Sources](#sources)
+
 The "N mappings → insights" stage. Main principle: **build up from atoms, don't compress from the top**.
 A summary of summaries = where hallucinations compound ("employees think X" out of thin air).
 

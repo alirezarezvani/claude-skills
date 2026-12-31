@@ -1,5 +1,18 @@
 # Forgetting Policy Design — and where memory hits the hardware
 
+## Contents
+
+- [1. Why forgetting must be designed before the store grows](#1-why-forgetting-must-be-designed-before-the-store-grows)
+- [2. The four forgetting mechanisms](#2-the-four-forgetting-mechanisms)
+- [3. Never auto-merge contradictions](#3-never-auto-merge-contradictions)
+- [4. Where all of this lands on the hardware](#4-where-all-of-this-lands-on-the-hardware)
+- [5. Construction is a background job](#5-construction-is-a-background-job)
+- [6. Prove each pass by hand before you schedule it](#6-prove-each-pass-by-hand-before-you-schedule-it)
+- [7. Ship order](#7-ship-order)
+- [8. The eight checks](#8-the-eight-checks)
+- [Sources](#sources)
+- [Related tools in this skill](#related-tools-in-this-skill)
+
 > The keystone, plus the Nvidia lens: *how do you forget on purpose, and where
 > does all of it land on the GPU?*
 

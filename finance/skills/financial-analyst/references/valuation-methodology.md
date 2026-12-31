@@ -1,5 +1,13 @@
 # Valuation Methodology Guide
 
+## Contents
+
+- [1. Discounted Cash Flow (DCF) Methodology](#1-discounted-cash-flow-dcf-methodology)
+- [2. Comparable Company Analysis](#2-comparable-company-analysis)
+- [3. Precedent Transaction Analysis](#3-precedent-transaction-analysis)
+- [4. Valuation Framework Selection](#4-valuation-framework-selection)
+- [5. Common Pitfalls](#5-common-pitfalls)
+
 Comprehensive reference for business valuation approaches including DCF analysis, comparable company analysis, and precedent transactions.
 
 ## 1. Discounted Cash Flow (DCF) Methodology

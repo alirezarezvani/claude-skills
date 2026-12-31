@@ -1,5 +1,16 @@
 # Competitive Scoring Rubric
 
+## Contents
+
+- [Overview](#overview)
+- [Scoring Scale (1-10)](#scoring-scale-1-10)
+- [Dimension Categories](#dimension-categories)
+- [Weighting Guidelines](#weighting-guidelines)
+- [Calibration Process](#calibration-process)
+- [Bias Mitigation](#bias-mitigation)
+- [Composite Score Calculation](#composite-score-calculation)
+- [Output Format](#output-format)
+
 ## Overview
 
 This rubric provides a standardized framework for evaluating competitors across key dimensions. Consistent scoring enables meaningful comparisons and tracks competitive position changes over time.

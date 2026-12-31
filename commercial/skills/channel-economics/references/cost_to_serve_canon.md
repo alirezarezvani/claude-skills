@@ -1,5 +1,16 @@
 # Cost-to-Serve Canon
 
+## Contents
+
+- [1. Robert Kaplan & Robin Cooper — *Measure Costs Right: Make the Right Decisions* (HBR, 1988)](#1-robert-kaplan--robin-cooper--measure-costs-right-make-the-right-decisions-hbr-1988)
+- [2. Charles Horngren — *Cost Accounting: A Managerial Emphasis*](#2-charles-horngren--cost-accounting-a-managerial-emphasis)
+- [3. Jeremy Hope — *Beyond Budgeting* + channel-allocation writings](#3-jeremy-hope--beyond-budgeting--channel-allocation-writings)
+- [4. IBM Cost-to-Serve transformation case studies](#4-ibm-cost-to-serve-transformation-case-studies)
+- [5. McKinsey & Company — Cost-to-Serve research](#5-mckinsey--company--cost-to-serve-research)
+- [6. Gartner — Service Delivery Cost research](#6-gartner--service-delivery-cost-research)
+- [7. Boston Consulting Group — Channel allocation methodology](#7-boston-consulting-group--channel-allocation-methodology)
+- [How this skill uses the canon](#how-this-skill-uses-the-canon)
+
 The authoritative reference set for fully-loaded cost-to-serve methodology. Use this when validating cost categories, allocation methodology, and the "hidden costs" `cost_to_serve_calculator.py` surfaces.
 
 The core principle across every source below: **without consistent overhead allocation, every cross-channel margin comparison is contaminated**.

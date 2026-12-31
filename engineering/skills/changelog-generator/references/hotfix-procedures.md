@@ -1,5 +1,15 @@
 # Hotfix Procedures
 
+## Contents
+
+- [Overview](#overview)
+- [Severity Classification](#severity-classification)
+- [Hotfix Workflows by Development Model](#hotfix-workflows-by-development-model)
+- [Emergency Response Procedures](#emergency-response-procedures)
+- [Testing Strategies for Hotfixes](#testing-strategies-for-hotfixes)
+- [Documentation and Learning](#documentation-and-learning)
+- [Common Pitfalls and Best Practices](#common-pitfalls-and-best-practices)
+
 ## Overview
 
 Hotfixes are emergency releases designed to address critical production issues that cannot wait for the regular release cycle. This document outlines classification, procedures, and best practices for managing hotfixes across different development workflows.

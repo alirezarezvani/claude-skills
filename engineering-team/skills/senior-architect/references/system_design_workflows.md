@@ -1,5 +1,16 @@
 # System Design Workflows
 
+## Contents
+
+- [Workflows Index](#workflows-index)
+- [1. System Design Interview Approach](#1-system-design-interview-approach)
+- [2. Capacity Planning Workflow](#2-capacity-planning-workflow)
+- [3. API Design Workflow](#3-api-design-workflow)
+- [4. Database Schema Design Workflow](#4-database-schema-design-workflow)
+- [5. Scalability Assessment Workflow](#5-scalability-assessment-workflow)
+- [6. Migration Planning Workflow](#6-migration-planning-workflow)
+- [Quick Reference](#quick-reference)
+
 Step-by-step workflows for common system design tasks.
 
 ## Workflows Index

@@ -1,5 +1,15 @@
 # Human-in-the-loop review: the canon
 
+## Contents
+
+- [1. Ironies of automation](#1-ironies-of-automation)
+- [2. Inspection research: structure beats effort](#2-inspection-research-structure-beats-effort)
+- [3. The modern industrial form](#3-the-modern-industrial-form)
+- [4. Egoless review](#4-egoless-review)
+- [5. Reversibility sets the bar](#5-reversibility-sets-the-bar)
+- [6. What this means for agent loops specifically](#6-what-this-means-for-agent-loops-specifically)
+- [Sources](#sources)
+
 Why a human verification lane exists at all, and what decades of inspection research
 say about how to run one. The short version: **automation does not remove the human's
 job, it makes the remaining human job harder and more consequential** — which is

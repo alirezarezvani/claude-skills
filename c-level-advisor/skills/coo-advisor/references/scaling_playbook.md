@@ -1,5 +1,16 @@
 # Scaling Playbook: What Breaks at Each Growth Stage
 
+## Contents
+
+- [How to Use This Playbook](#how-to-use-this-playbook)
+- [Stage 0: Pre-Seed / Seed ($0–$2M ARR, 1–15 people)](#stage-0-pre-seed--seed-02m-arr-115-people)
+- [Stage 1: Series A ($2–$10M ARR, 15–50 people)](#stage-1-series-a-210m-arr-1550-people)
+- [Stage 2: Series B ($10–$30M ARR, 50–150 people)](#stage-2-series-b-1030m-arr-50150-people)
+- [Stage 3: Series C ($30–$75M ARR, 150–500 people)](#stage-3-series-c-3075m-arr-150500-people)
+- [Stage 4: Growth Stage ($75M+ ARR, 500+ people)](#stage-4-growth-stage-75m-arr-500-people)
+- [Cross-Stage Principles](#cross-stage-principles)
+- [Red Flags by Stage](#red-flags-by-stage)
+
 > Compiled from patterns across 100+ high-growth companies. Not theory — this is what actually breaks and what to do about it.
 
 ---

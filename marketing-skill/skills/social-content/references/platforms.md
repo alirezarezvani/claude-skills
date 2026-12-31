@@ -1,5 +1,13 @@
 # Platform-Specific Strategy Guide
 
+## Contents
+
+- [LinkedIn](#linkedin)
+- [Twitter/X](#twitterx)
+- [Instagram](#instagram)
+- [TikTok](#tiktok)
+- [Facebook](#facebook)
+
 Detailed strategies for each major social platform.
 
 ## LinkedIn

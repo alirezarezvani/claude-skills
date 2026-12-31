@@ -1,5 +1,14 @@
 # AI Tells Checklist
 
+## Contents
+
+- [Category 1: Overused Vocabulary](#category-1-overused-vocabulary)
+- [Category 2: Hedging and Qualification Patterns](#category-2-hedging-and-qualification-patterns)
+- [Category 3: Structural Patterns](#category-3-structural-patterns)
+- [Category 4: Punctuation and Formatting Tells](#category-4-punctuation-and-formatting-tells)
+- [Category 5: Tonal Tells](#category-5-tonal-tells)
+- [Quick Audit Scoring](#quick-audit-scoring)
+
 A comprehensive reference for detecting AI-generated or AI-assisted writing patterns. Use this during Mode 1 (Detect) to audit content before editing.
 
 **Last validated:** 2026-06 against then-current frontier models. AI-tell vocabularies age fast — the "delve"-era list below reflects 2023-2025 model output; newer models exhibit different tells. Re-validate this list every ~6 months against fresh model output and date the revision here.

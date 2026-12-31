@@ -1,5 +1,12 @@
 # Authentication & Billing Implementation Guide
 
+## Contents
+
+- [Overview](#overview)
+- [Authentication](#authentication)
+- [Billing & Subscriptions](#billing--subscriptions)
+- [Entitlement System Design](#entitlement-system-design)
+
 ## Overview
 
 Authentication and billing are foundational SaaS capabilities that affect every user interaction. This guide covers implementation patterns, security best practices, and common pitfalls for both systems.

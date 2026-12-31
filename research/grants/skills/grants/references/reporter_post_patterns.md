@@ -1,5 +1,18 @@
 # RePORTER POST Patterns + Plan-Tier Detection
 
+## Contents
+
+- [The Critical Constraint](#the-critical-constraint)
+- [RePORTER API Reference](#reporter-api-reference)
+- [Standard POST Templates](#standard-post-templates)
+- [Dynamic Fiscal Year Window](#dynamic-fiscal-year-window)
+- [Institute Tally + Study Section Ranking](#institute-tally--study-section-ranking)
+- [NOSI Discovery from RePORTER Results](#nosi-discovery-from-reporter-results)
+- [Plan-Tier Detection (Consensus)](#plan-tier-detection-consensus)
+- [Sequential Execution Discipline](#sequential-execution-discipline)
+- [Error Handling](#error-handling)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **how does the grants skill query NIH RePORTER, and what plan-tier signals does it detect from Consensus responses?**
 
 ## The Critical Constraint

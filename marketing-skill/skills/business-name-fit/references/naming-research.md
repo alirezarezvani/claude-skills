@@ -1,5 +1,13 @@
 # Naming research — reference notes
 
+## Contents
+
+- [1. WIPO — *Making a Mark: An Introduction to Trademarks for SMEs*](#1-wipo--making-a-mark-an-introduction-to-trademarks-for-smes)
+- [2. Kohli & LaBahn (1997) — *Creating Effective Brand Names: A Study of the Naming Process*](#2-kohli--labahn-1997--creating-effective-brand-names-a-study-of-the-naming-process)
+- [3. Pogacar, Plant, Rosulek & Kouril (2015) — *Sounds good: Phonetic sound patterns in top brand names*](#3-pogacar-plant-rosulek--kouril-2015--sounds-good-phonetic-sound-patterns-in-top-brand-names)
+- [Additional sources (added at merge review)](#additional-sources-added-at-merge-review)
+- [A note on what is missing](#a-note-on-what-is-missing)
+
 Background for the `business-name-fit` skill. Read this when you need the reasoning
 behind a check, when a founder asks *why* a rule exists, or when you need to explain
 name categories, sound effects, or the naming process in more depth.

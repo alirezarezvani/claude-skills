@@ -1,5 +1,15 @@
 # Cohort Analysis Canon
 
+## Contents
+
+- [Core principle](#core-principle)
+- [Why cohort decomposition matters](#why-cohort-decomposition-matters)
+- [NRR vs. GRR — definitions used by this skill](#nrr-vs-grr--definitions-used-by-this-skill)
+- [Source register (≥ 7 cited)](#source-register--7-cited)
+- [Leak detection rule (used by this skill)](#leak-detection-rule-used-by-this-skill)
+- [Default retention curves (used when per-quarter data is missing)](#default-retention-curves-used-when-per-quarter-data-is-missing)
+- [Hard rules surfaced from canon](#hard-rules-surfaced-from-canon)
+
 Source material behind `cohort_arr_projector.py`'s NRR/GRR projection and the leaky-cohort callout.
 
 ## Core principle

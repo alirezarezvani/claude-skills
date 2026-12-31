@@ -1,5 +1,15 @@
 # Product Org Design Reference
 
+## Contents
+
+- [1. Team Topologies for Product Orgs](#1-team-topologies-for-product-orgs)
+- [2. Org Models at Each Stage](#2-org-models-at-each-stage)
+- [3. PM:Engineer Ratios](#3-pmengineer-ratios)
+- [4. When to Hire Key Roles](#4-when-to-hire-key-roles)
+- [5. The Product Trio](#5-the-product-trio)
+- [6. Remote vs. Co-located Product Teams](#6-remote-vs-co-located-product-teams)
+- [Quick Reference](#quick-reference)
+
 How to structure, hire, and run product organizations at different stages. No generic advice — stage-specific, role-specific, and honest about what breaks.
 
 ---

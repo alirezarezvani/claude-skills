@@ -1,5 +1,17 @@
 # monorepo-navigator reference
 
+## Contents
+
+- [Turborepo](#turborepo)
+- [Nx](#nx)
+- [pnpm Workspaces](#pnpm-workspaces)
+- [Cross-Package Impact Analysis](#cross-package-impact-analysis)
+- [Dependency Graph Visualization](#dependency-graph-visualization)
+- [Claude Code Configuration (Workspace-Aware CLAUDE.md)](#claude-code-configuration-workspace-aware-claudemd)
+- [Migration: Multi-Repo → Monorepo](#migration-multi-repo--monorepo)
+- [CI Patterns](#ci-patterns)
+- [Publishing with Changesets](#publishing-with-changesets)
+
 ## Turborepo
 
 ### turbo.json pipeline config

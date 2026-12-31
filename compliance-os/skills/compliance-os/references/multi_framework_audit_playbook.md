@@ -1,5 +1,18 @@
 # Multi-Framework Audit Playbook — Orchestrating Audits Across N Frameworks
 
+## Contents
+
+- [The Multi-Framework Audit Problem](#the-multi-framework-audit-problem)
+- [The Integrated Audit Programme](#the-integrated-audit-programme)
+- [The 12-Month Calendar Pattern](#the-12-month-calendar-pattern)
+- [Auditor Independence Across Frameworks](#auditor-independence-across-frameworks)
+- [Cross-Framework Finding Impact](#cross-framework-finding-impact)
+- [Shared Evidence Discipline](#shared-evidence-discipline)
+- [Integrated Management Review (Clause 9.3 Across Frameworks)](#integrated-management-review-clause-93-across-frameworks)
+- [Pre-Audit Readiness Checklist (per framework)](#pre-audit-readiness-checklist-per-framework)
+- [Post-Audit Disciplines](#post-audit-disciplines)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **when 2+ frameworks operate simultaneously, how do we run audits in coordinated cycles with minimal duplication?**
 
 Pair with `scripts/audit_simulator.py` (multi-framework mock audits) + the per-framework audit playbooks (`isms-audit-expert/references/iso27001_audit_playbook.md`, `qms-audit-expert/references/iso13485_audit_playbook.md`, `gdpr-dsgvo-expert/references/gdpr_audit_playbook.md`, `soc2-compliance/references/soc2_audit_playbook.md`).

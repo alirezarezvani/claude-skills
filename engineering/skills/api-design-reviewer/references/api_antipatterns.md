@@ -1,5 +1,28 @@
 # Common API Anti-Patterns and How to Avoid Them
 
+## Contents
+
+- [Introduction](#introduction)
+- [1. Verb-Based URLs (The RPC Trap)](#1-verb-based-urls-the-rpc-trap)
+- [2. Inconsistent Naming Conventions](#2-inconsistent-naming-conventions)
+- [3. Ignoring HTTP Status Codes](#3-ignoring-http-status-codes)
+- [4. Overly Complex Nested Resources](#4-overly-complex-nested-resources)
+- [5. Inconsistent Error Response Formats](#5-inconsistent-error-response-formats)
+- [6. Missing or Poor Pagination](#6-missing-or-poor-pagination)
+- [7. Exposing Internal Implementation Details](#7-exposing-internal-implementation-details)
+- [8. Overloading Single Endpoint](#8-overloading-single-endpoint)
+- [9. Lack of Versioning Strategy](#9-lack-of-versioning-strategy)
+- [10. Poor Error Messages](#10-poor-error-messages)
+- [11. Ignoring Content Negotiation](#11-ignoring-content-negotiation)
+- [12. Stateful API Design](#12-stateful-api-design)
+- [13. Inconsistent HTTP Method Usage](#13-inconsistent-http-method-usage)
+- [14. Missing Rate Limiting Information](#14-missing-rate-limiting-information)
+- [15. Chatty API Design](#15-chatty-api-design)
+- [16. No Input Validation](#16-no-input-validation)
+- [17. Synchronous Long-Running Operations](#17-synchronous-long-running-operations)
+- [Prevention Strategies](#prevention-strategies)
+- [Conclusion](#conclusion)
+
 ## Introduction
 
 This document outlines common anti-patterns in REST API design that can lead to poor developer experience, maintenance nightmares, and scalability issues. Each anti-pattern is accompanied by examples and recommended solutions.

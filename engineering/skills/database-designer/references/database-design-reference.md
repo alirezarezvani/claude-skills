@@ -1,5 +1,18 @@
 # database-designer reference
 
+## Contents
+
+- [Database Design Principles](#database-design-principles)
+- [Index Optimization Strategies](#index-optimization-strategies)
+- [Query Analysis & Optimization](#query-analysis--optimization)
+- [Data Modeling Patterns](#data-modeling-patterns)
+- [Migration Strategies](#migration-strategies)
+- [Partitioning Strategies](#partitioning-strategies)
+- [Connection Management](#connection-management)
+- [Caching Layers](#caching-layers)
+- [Database Selection Guide](#database-selection-guide)
+- [Tools & Scripts](#tools--scripts)
+
 ## Database Design Principles
 
 ### Normalization Forms

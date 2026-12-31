@@ -1,5 +1,18 @@
 # SaaS Metric Formulas
 
+## Contents
+
+- [ARR (Annual Recurring Revenue)](#arr-annual-recurring-revenue)
+- [MoM MRR Growth Rate](#mom-mrr-growth-rate)
+- [Monthly Churn Rate](#monthly-churn-rate)
+- [ARPA (Avg Revenue Per Account)](#arpa-avg-revenue-per-account)
+- [CAC (Customer Acquisition Cost)](#cac-customer-acquisition-cost)
+- [LTV (Customer Lifetime Value)](#ltv-customer-lifetime-value)
+- [LTV:CAC Ratio](#ltvcac-ratio)
+- [CAC Payback Period](#cac-payback-period)
+- [NRR (Net Revenue Retention)](#nrr-net-revenue-retention)
+- [Rule of 40](#rule-of-40)
+
 Complete reference with worked examples for all metrics calculated by the SaaS Metrics Coach.
 
 ## ARR (Annual Recurring Revenue)

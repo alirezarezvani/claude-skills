@@ -1,5 +1,14 @@
 # Brand Positioning Reference
 
+## Contents
+
+- [1. Category Design Frameworks](#1-category-design-frameworks)
+- [2. Messaging Architecture](#2-messaging-architecture)
+- [3. Competitive Positioning Maps](#3-competitive-positioning-maps)
+- [4. Brand Voice Development](#4-brand-voice-development)
+- [5. Rebrand Decision Framework](#5-rebrand-decision-framework)
+- [Quick Reference: Brand Positioning Diagnostic](#quick-reference-brand-positioning-diagnostic)
+
 Practical frameworks for defining, communicating, and defending your market position. Not theory — applied tools for CMOs who need to get this right.
 
 ---

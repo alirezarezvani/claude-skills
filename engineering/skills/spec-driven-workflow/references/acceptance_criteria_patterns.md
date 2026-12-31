@@ -1,5 +1,19 @@
 # Acceptance Criteria Patterns
 
+## Contents
+
+- [Pattern Structure](#pattern-structure)
+- [Authentication Patterns](#authentication-patterns)
+- [CRUD Patterns](#crud-patterns)
+- [Search Patterns](#search-patterns)
+- [File Upload Patterns](#file-upload-patterns)
+- [Payment Patterns](#payment-patterns)
+- [Notification Patterns](#notification-patterns)
+- [Negative Test Patterns](#negative-test-patterns)
+- [Performance Criteria Patterns](#performance-criteria-patterns)
+- [Accessibility Criteria Patterns](#accessibility-criteria-patterns)
+- [Writing Tips](#writing-tips)
+
 A pattern library for writing Given/When/Then acceptance criteria across common feature types. Use these as starting points — adapt to your domain.
 
 ---

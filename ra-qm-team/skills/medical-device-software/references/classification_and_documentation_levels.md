@@ -1,5 +1,14 @@
 # Classification: IEC 62304 safety class, FDA documentation level, 524B cyber device
 
+## Contents
+
+- [1. IEC 62304 software safety class (clause 4.3)](#1-iec-62304-software-safety-class-clause-43)
+- [2. FDA documentation level (Basic / Enhanced)](#2-fda-documentation-level-basic--enhanced)
+- [3. FD&C Act 524B "cyber device"](#3-fdc-act-524b-cyber-device)
+- [4. EU context](#4-eu-context)
+- [5. IEC 62304 Edition 2](#5-iec-62304-edition-2)
+- [Sources](#sources)
+
 Three classifications sit on the same software and are routinely confused. They
 use different inputs, so the same product can land in different places.
 

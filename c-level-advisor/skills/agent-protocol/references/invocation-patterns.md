@@ -1,5 +1,15 @@
 # Invocation Patterns — Inter-Agent Protocol
 
+## Contents
+
+- [Pattern 1: Revenue Planning Chain](#pattern-1-revenue-planning-chain)
+- [Pattern 2: Hiring Decision Chain](#pattern-2-hiring-decision-chain)
+- [Pattern 3: Product Launch Chain](#pattern-3-product-launch-chain)
+- [Pattern 4: Crisis Broadcast](#pattern-4-crisis-broadcast)
+- [When to Invoke vs When to Assume](#when-to-invoke-vs-when-to-assume)
+- [Handling Conflicting Responses](#handling-conflicting-responses)
+- [Anti-Patterns to Avoid](#anti-patterns-to-avoid)
+
 Common cross-functional patterns, with examples and guidance on when to invoke vs assume.
 
 ---

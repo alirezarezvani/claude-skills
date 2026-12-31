@@ -1,5 +1,14 @@
 # Content Architecture for Competitor Pages
 
+## Contents
+
+- [Centralized Competitor Data](#centralized-competitor-data)
+- [Competitor Data Template](#competitor-data-template)
+- [Your Product Data](#your-product-data)
+- [Page Generation](#page-generation)
+- [Index Page Structure](#index-page-structure)
+- [Footer Navigation](#footer-navigation)
+
 How to structure and maintain competitor data for scalable comparison pages.
 
 ## Centralized Competitor Data

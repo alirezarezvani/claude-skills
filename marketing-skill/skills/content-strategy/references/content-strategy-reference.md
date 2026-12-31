@@ -1,5 +1,14 @@
 # content-strategy reference
 
+## Contents
+
+- [Searchable vs Shareable](#searchable-vs-shareable)
+- [Content Types](#content-types)
+- [Content Pillars and Topic Clusters](#content-pillars-and-topic-clusters)
+- [Keyword Research by Buyer Stage](#keyword-research-by-buyer-stage)
+- [Content Ideation Sources](#content-ideation-sources)
+- [Prioritizing Content Ideas](#prioritizing-content-ideas)
+
 ## Searchable vs Shareable
 
 Every piece of content must be searchable, shareable, or both. Prioritize in that order—search traffic is the foundation.

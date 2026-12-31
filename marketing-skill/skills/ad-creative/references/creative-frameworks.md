@@ -1,5 +1,22 @@
 # Creative Frameworks — Headline and Copy Formulas by Platform and Funnel Stage
 
+## Contents
+
+- [The Golden Rule](#the-golden-rule)
+- [Framework Index](#framework-index)
+- [1. PAS — Problem, Agitate, Solution](#1-pas--problem-agitate-solution)
+- [2. BAB — Before, After, Bridge](#2-bab--before-after-bridge)
+- [3. FAB — Feature, Advantage, Benefit](#3-fab--feature-advantage-benefit)
+- [4. AIDA — Attention, Interest, Desire, Action](#4-aida--attention-interest-desire-action)
+- [5. Social Proof Frame](#5-social-proof-frame)
+- [6. Contrarian Frame](#6-contrarian-frame)
+- [7. Specificity Frame](#7-specificity-frame)
+- [8. How-It-Works Frame](#8-how-it-works-frame)
+- [Platform-Specific Framework Match](#platform-specific-framework-match)
+- [Funnel Stage → Framework Selector](#funnel-stage--framework-selector)
+- [Headline Formula Quick Reference](#headline-formula-quick-reference)
+- [Anti-Patterns to Avoid](#anti-patterns-to-avoid)
+
 A working catalog of the copy frameworks that consistently outperform generic ads. Use these as starting points, not templates to fill in blindly.
 
 ---

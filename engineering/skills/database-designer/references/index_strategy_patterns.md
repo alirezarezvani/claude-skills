@@ -1,5 +1,16 @@
 # Index Strategy Patterns
 
+## Contents
+
+- [Overview](#overview)
+- [Index Types and Use Cases](#index-types-and-use-cases)
+- [Composite Index Design Patterns](#composite-index-design-patterns)
+- [Performance Optimization Patterns](#performance-optimization-patterns)
+- [Common Anti-Patterns](#common-anti-patterns)
+- [Advanced Patterns](#advanced-patterns)
+- [Index Monitoring and Maintenance](#index-monitoring-and-maintenance)
+- [Conclusion](#conclusion)
+
 ## Overview
 
 Database indexes are critical for query performance, but they come with trade-offs. This guide covers proven patterns for index design, optimization strategies, and common pitfalls to avoid.

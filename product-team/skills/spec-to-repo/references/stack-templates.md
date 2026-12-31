@@ -1,5 +1,18 @@
 # Stack Templates
 
+## Contents
+
+- [Next.js (TypeScript + Tailwind)](#nextjs-typescript--tailwind)
+- [FastAPI (Python)](#fastapi-python)
+- [Express (TypeScript)](#express-typescript)
+- [Go (net/http or Gin)](#go-nethttp-or-gin)
+- [Rust (Actix-web or Axum)](#rust-actix-web-or-axum)
+- [Flutter (Dart)](#flutter-dart)
+- [Rails (Ruby)](#rails-ruby)
+- [Django (Python)](#django-python)
+- [CI Template (.github/workflows/ci.yml)](#ci-template-githubworkflowsciyml)
+- [.gitignore Essentials by Stack](#gitignore-essentials-by-stack)
+
 Quick-reference templates for common tech stacks. Each template defines: file structure, manifest, entry point, and build/run commands.
 
 ---

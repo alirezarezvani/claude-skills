@@ -1,5 +1,18 @@
 # CPC/IPC Classification — Why the Class Follow-Up Catches What Keywords Miss
 
+## Contents
+
+- [The Core Claim](#the-core-claim)
+- [What Are CPC and IPC?](#what-are-cpc-and-ipc)
+- [The CPC Class Follow-Up Pattern](#the-cpc-class-follow-up-pattern)
+- [Concrete Examples](#concrete-examples)
+- [Why This Matters Per Sub-Use-Case](#why-this-matters-per-sub-use-case)
+- [Operational Pattern](#operational-pattern)
+- [How to Identify the Right Class](#how-to-identify-the-right-class)
+- [Anti-Patterns](#anti-patterns)
+- [Operational Checklist](#operational-checklist)
+- [Citations (7 sources)](#citations-7-sources)
+
 This reference answers exactly one decision: **why does the patent skill always run a CPC/IPC class-restricted query after initial keyword searches, and how does class follow-up systematically surface art that pure keyword search misses?**
 
 ## The Core Claim

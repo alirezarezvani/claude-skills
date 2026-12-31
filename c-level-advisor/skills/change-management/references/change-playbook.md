@@ -1,5 +1,13 @@
 # Change Management Playbook
 
+## Contents
+
+- [1. ADKAR Deep Dive with Startup Examples](#1-adkar-deep-dive-with-startup-examples)
+- [2. Resistance Patterns and Counter-Strategies](#2-resistance-patterns-and-counter-strategies)
+- [3. Communication Plan Template per Change Type](#3-communication-plan-template-per-change-type)
+- [4. The Change Fatigue Problem](#4-the-change-fatigue-problem)
+- [5. Measuring Adoption vs. Compliance](#5-measuring-adoption-vs-compliance)
+
 Deep reference for rolling out organizational changes effectively.
 
 ---

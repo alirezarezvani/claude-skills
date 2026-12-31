@@ -1,5 +1,14 @@
 # performance-profiler reference
 
+## Contents
+
+- [Node.js Profiling](#nodejs-profiling)
+- [Python Profiling](#python-profiling)
+- [Go Profiling with pprof](#go-profiling-with-pprof)
+- [Bundle Size Analysis](#bundle-size-analysis)
+- [Database Query Optimization](#database-query-optimization)
+- [Load Testing with k6](#load-testing-with-k6)
+
 ## Node.js Profiling
 
 ### CPU Flamegraph

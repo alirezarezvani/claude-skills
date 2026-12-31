@@ -1,5 +1,11 @@
 # Tool Types Guide — Comprehensive Reference for Free Marketing Tools
 
+## Contents
+
+- [The 7 Tool Types](#the-7-tool-types)
+- [Build vs. No-Code Decision Guide](#build-vs-no-code-decision-guide)
+- [What Makes a Tool "10x Better Than the Existing Free Option"](#what-makes-a-tool-10x-better-than-the-existing-free-option)
+
 Each tool type explained with examples, build complexity, typical outcomes, and design guidance.
 
 ---

@@ -1,5 +1,15 @@
 # Review-loop discipline: waiting, capping, escalating
 
+## Contents
+
+- [1. Never block a turn on a human](#1-never-block-a-turn-on-a-human)
+- [2. Cap the rounds, and make exhaustion mean something](#2-cap-the-rounds-and-make-exhaustion-mean-something)
+- [3. Refuse to close — the verifier's discipline](#3-refuse-to-close--the-verifiers-discipline)
+- [4. Waivers must be explicit, never inferred](#4-waivers-must-be-explicit-never-inferred)
+- [5. Match gate strength to reversibility](#5-match-gate-strength-to-reversibility)
+- [6. What good looks like](#6-what-good-looks-like)
+- [Sources](#sources)
+
 An agent that asks for human review has to decide three things it usually gets wrong:
 **how to wait, when to stop, and what "done" means.** This document is the reasoning
 behind the answers baked into `human_gate.py`.

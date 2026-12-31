@@ -1,5 +1,19 @@
 # Audit Simulation Methodology — ISO 19011 + IIA IPPF + AICPA AT-C
 
+## Contents
+
+- [Why Simulate Audits?](#why-simulate-audits)
+- [Audit Standards That Govern Simulation](#audit-standards-that-govern-simulation)
+- [The Mock Audit Workflow](#the-mock-audit-workflow)
+- [Finding Severity Distribution (the IIA expectation)](#finding-severity-distribution-the-iia-expectation)
+- [Number of Findings Per Audit](#number-of-findings-per-audit)
+- [Interview Question Quality](#interview-question-quality)
+- [Document-Review Requests](#document-review-requests)
+- [Auditor Independence Test](#auditor-independence-test)
+- [Finding Categories (the taxonomy)](#finding-categories-the-taxonomy)
+- [Anti-Patterns in Audit Simulation](#anti-patterns-in-audit-simulation)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what does a realistic internal audit look like, and how do we generate a mock audit that prepares the team without breaking trust?**
 
 Pair with `scripts/audit_simulator.py` for the deterministic mock audit generator.

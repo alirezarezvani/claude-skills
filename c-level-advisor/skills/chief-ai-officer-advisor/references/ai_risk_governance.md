@@ -1,5 +1,15 @@
 # AI Risk & Governance — The Decision: "Is this AI use case high-risk, and how do we govern it?"
 
+## Contents
+
+- [EU AI Act — The Centerpiece (phased application 2025–2028)](#eu-ai-act--the-centerpiece-phased-application-20252028)
+- [NIST AI Risk Management Framework (AI RMF 1.0)](#nist-ai-risk-management-framework-ai-rmf-10)
+- [US State Patchwork](#us-state-patchwork)
+- [Industry-Specific Overlays](#industry-specific-overlays)
+- [Governance Program Checklist](#governance-program-checklist)
+- [When to Hire an AI Counsel](#when-to-hire-an-ai-counsel)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **for a specific AI use case, which regulations apply, what risk tier does it fall into, and what governance program is required?**
 
 Pair with `scripts/ai_risk_classifier.py` for automation. **Not legal advice.**

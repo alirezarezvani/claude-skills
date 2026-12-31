@@ -1,5 +1,18 @@
 # OWASP Top 10:2025 — Detailed Security Checklist
 
+## Contents
+
+- [A01:2025 — Broken Access Control](#a012025--broken-access-control)
+- [A02:2025 — Security Misconfiguration](#a022025--security-misconfiguration)
+- [A03:2025 — Software Supply Chain Failures](#a032025--software-supply-chain-failures)
+- [A04:2025 — Cryptographic Failures](#a042025--cryptographic-failures)
+- [A05:2025 — Injection](#a052025--injection)
+- [A06:2025 — Insecure Design](#a062025--insecure-design)
+- [A07:2025 — Authentication Failures](#a072025--authentication-failures)
+- [A08:2025 — Software or Data Integrity Failures](#a082025--software-or-data-integrity-failures)
+- [A09:2025 — Security Logging and Alerting Failures](#a092025--security-logging-and-alerting-failures)
+- [A10:2025 — Mishandling of Exceptional Conditions](#a102025--mishandling-of-exceptional-conditions)
+
 Comprehensive reference for each [OWASP Top 10:2025](https://owasp.org/Top10/2025/) category with descriptions, test procedures, code patterns to detect, remediation steps, and CVSS scoring guidance.
 
 **Moving from the 2021 list.** Findings and reports written against 2021 codes map as follows. Two categories changed scope: SSRF (A10:2021) is now part of A01, and Vulnerable and Outdated Components (A06:2021) widened into A03 Software Supply Chain Failures, which also covers build pipelines and distribution. A10:2025 is new.

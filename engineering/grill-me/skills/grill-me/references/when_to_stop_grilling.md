@@ -1,5 +1,17 @@
 # When to Stop Grilling
 
+## Contents
+
+- [Matt Pocock's Stopping Condition (Implicit)](#matt-pococks-stopping-condition-implicit)
+- [Three Conditions That Mean "Stop"](#three-conditions-that-mean-stop)
+- [Three Conditions That Mean "Keep Going"](#three-conditions-that-mean-keep-going)
+- [The "Recommended Answer Match" Heuristic](#the-recommended-answer-match-heuristic)
+- [The "Diminishing Returns" Test](#the-diminishing-returns-test)
+- [When to Stop Even Before Conditions Met](#when-to-stop-even-before-conditions-met)
+- [The Locking-In Pattern](#the-locking-in-pattern)
+- [Anti-Patterns](#anti-patterns)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **when is "shared understanding" actually reached, and how do we know to stop the interrogation?**
 
 Pair with `scripts/grill_session_tracker.py` — the session tracker shows progress and surfaces unanswered branches.

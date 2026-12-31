@@ -1,5 +1,16 @@
 # Anti-Detection Patterns for Browser Automation
 
+## Contents
+
+- [Detection Vectors](#detection-vectors)
+- [Stealth Techniques](#stealth-techniques)
+- [Request Throttling Patterns](#request-throttling-patterns)
+- [Proxy Rotation Strategies](#proxy-rotation-strategies)
+- [Headless Detection Avoidance](#headless-detection-avoidance)
+- [Behavioral Evasion](#behavioral-evasion)
+- [Detection Testing](#detection-testing)
+- [Recommended Stealth Stack](#recommended-stealth-stack)
+
 This reference covers techniques to make Playwright automation less detectable by anti-bot services. These are defense-in-depth measures — no single technique is sufficient, but combining them significantly reduces detection risk.
 
 ## Detection Vectors

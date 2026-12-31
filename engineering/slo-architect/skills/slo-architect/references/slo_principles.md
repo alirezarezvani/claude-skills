@@ -1,5 +1,18 @@
 # SLO principles
 
+## Contents
+
+- [SLI vs SLO vs SLA](#sli-vs-slo-vs-sla)
+- [The error budget](#the-error-budget)
+- [Multi-window burn-rate alerts (the canon)](#multi-window-burn-rate-alerts-the-canon)
+- [Choosing a target](#choosing-a-target)
+- [Choosing a window](#choosing-a-window)
+- [Error budget policy (the missing half)](#error-budget-policy-the-missing-half)
+- [SLO ownership](#slo-ownership)
+- [When NOT to define an SLO](#when-not-to-define-an-slo)
+- [Review cadence](#review-cadence)
+- [Reading](#reading)
+
 The Google SRE Workbook canon, distilled to what matters in practice.
 
 ## SLI vs SLO vs SLA

@@ -1,5 +1,16 @@
 # Fee Stack Library (LP perspective)
 
+## Contents
+
+- [How to read this file](#how-to-read-this-file)
+- [At a glance](#at-a-glance)
+- [Equity syndications](#equity-syndications)
+- [Preferred equity](#preferred-equity)
+- [Hard money / bridge debt](#hard-money--bridge-debt)
+- [Private credit funds](#private-credit-funds)
+- [Total-drag framework](#total-drag-framework)
+- [Provenance](#provenance)
+
 The fees an LP pays in a private deal, plus the waterfall mechanics that
 determine how promote / carry actually flows. Use this file to spot when a
 deal's fee stack is in market-norm territory, when it's aggressive enough to

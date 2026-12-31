@@ -1,5 +1,16 @@
 # Production Discipline — The Decision: "Can our team operate production safely as it scales?"
 
+## Contents
+
+- [The Four Pillars](#the-four-pillars)
+- [Pillar 1: On-Call Rotation](#pillar-1-on-call-rotation)
+- [Pillar 2: Incident Response](#pillar-2-incident-response)
+- [Pillar 3: Deployment Cadence](#pillar-3-deployment-cadence)
+- [Pillar 4: SLO Discipline](#pillar-4-slo-discipline)
+- [Maturity Levels](#maturity-levels)
+- [The Operating Model Cadence](#the-operating-model-cadence)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what's our production operating model, and is it ready for the next stage of growth?**
 
 ## The Four Pillars

@@ -1,5 +1,16 @@
 # Data Reconciliation Strategies
 
+## Contents
+
+- [Overview](#overview)
+- [Core Principles](#core-principles)
+- [Types of Data Inconsistencies](#types-of-data-inconsistencies)
+- [Detection Strategies](#detection-strategies)
+- [Correction Strategies](#correction-strategies)
+- [Monitoring and Reporting](#monitoring-and-reporting)
+- [Advanced Reconciliation Techniques](#advanced-reconciliation-techniques)
+- [Performance Optimization](#performance-optimization)
+
 ## Overview
 
 Data reconciliation is the process of ensuring data consistency and integrity across systems during and after migrations. This document provides comprehensive strategies, tools, and implementation patterns for detecting, measuring, and correcting data discrepancies in migration scenarios.

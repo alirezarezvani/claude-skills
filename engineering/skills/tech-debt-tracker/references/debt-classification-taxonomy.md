@@ -1,5 +1,14 @@
 # Technical Debt Classification Taxonomy
 
+## Contents
+
+- [Overview](#overview)
+- [Primary Categories](#primary-categories)
+- [Severity Classification](#severity-classification)
+- [Impact Dimensions](#impact-dimensions)
+- [Effort Estimation Guidelines](#effort-estimation-guidelines)
+- [Usage Guidelines](#usage-guidelines)
+
 ## Overview
 
 This document provides a comprehensive taxonomy for classifying technical debt across different dimensions. Consistent classification is essential for tracking, prioritizing, and managing technical debt effectively across teams and projects.

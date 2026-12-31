@@ -1,5 +1,14 @@
 # Objective to Pillars — turning "grow my LinkedIn" into an editorial constitution
 
+## Contents
+
+- [The six real objectives](#the-six-real-objectives)
+- [Pillars: two to four, and the arithmetic matters](#pillars-two-to-four-and-the-arithmetic-matters)
+- [The exclusion list is the actual positioning](#the-exclusion-list-is-the-actual-positioning)
+- [Success criteria that someone else could verify](#success-criteria-that-someone-else-could-verify)
+- [Reviewing the brief](#reviewing-the-brief)
+- [Sources](#sources)
+
 "Build my personal brand" is not an objective. It is a wish with no failure
 condition, which means no post can ever be judged against it and no post can ever
 be refused. That is why feeds drift: without a stated objective, every idea is

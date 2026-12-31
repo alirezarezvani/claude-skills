@@ -1,5 +1,15 @@
 # Local SEO Checklist — 80 Points
 
+## Contents
+
+- [1. Google Business Profile (GBP) — 25 Points](#1-google-business-profile-gbp--25-points)
+- [2. NAP Consistency — 10 Points](#2-nap-consistency--10-points)
+- [3. On-Page Local SEO — 20 Points](#3-on-page-local-seo--20-points)
+- [4. Review Strategy — 10 Points](#4-review-strategy--10-points)
+- [5. Technical SEO — 15 Points](#5-technical-seo--15-points)
+- [Quick Wins (Highest ROI, Lowest Effort)](#quick-wins-highest-roi-lowest-effort)
+- [Scoring](#scoring)
+
 Complete reference checklist for service-area businesses. Use alongside the `local-seo-manager` skill for full audits.
 
 ---

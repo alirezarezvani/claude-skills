@@ -1,5 +1,15 @@
 # Dunning Guide
 
+## Contents
+
+- [Why Involuntary Churn Matters](#why-involuntary-churn-matters)
+- [Failure Mode Taxonomy](#failure-mode-taxonomy)
+- [Retry Schedule](#retry-schedule)
+- [Card Updater Services](#card-updater-services)
+- [Dunning Email Sequence](#dunning-email-sequence)
+- [Dunning Metrics to Track](#dunning-metrics-to-track)
+- [Third-Party Dunning Tools](#third-party-dunning-tools)
+
 Payment recovery strategies, retry logic, and email sequences for involuntary churn.
 
 ---

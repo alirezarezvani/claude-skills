@@ -1,5 +1,13 @@
 # Regional Expansion Guide
 
+## Contents
+
+- [Europe](#europe)
+- [United States](#united-states)
+- [APAC](#apac)
+- [LATAM](#latam)
+- [Cross-Region Patterns](#cross-region-patterns)
+
 Specific considerations for key regions. Not exhaustive — these are the patterns that trip up most expanding companies.
 
 ## Europe

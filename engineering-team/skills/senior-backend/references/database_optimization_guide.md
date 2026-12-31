@@ -1,5 +1,17 @@
 # Database Optimization Guide
 
+## Contents
+
+- [Guide Index](#guide-index)
+- [1. Query Analysis with EXPLAIN](#1-query-analysis-with-explain)
+- [2. Indexing Strategies](#2-indexing-strategies)
+- [3. N+1 Query Problem](#3-n1-query-problem)
+- [4. Connection Pooling](#4-connection-pooling)
+- [5. Query Optimization Patterns](#5-query-optimization-patterns)
+- [6. Database Migrations](#6-database-migrations)
+- [7. Monitoring and Alerting](#7-monitoring-and-alerting)
+- [Quick Reference: PostgreSQL Commands](#quick-reference-postgresql-commands)
+
 Practical strategies for PostgreSQL query optimization, indexing, and performance tuning.
 
 ## Guide Index

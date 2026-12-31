@@ -1,5 +1,16 @@
 # Customer Success Metrics and Benchmarks
 
+## Contents
+
+- [Core SaaS Metrics](#core-saas-metrics)
+- [Health Score Benchmarks](#health-score-benchmarks)
+- [Churn Metrics](#churn-metrics)
+- [Expansion Metrics](#expansion-metrics)
+- [Engagement Metrics](#engagement-metrics)
+- [CSM Operational Metrics](#csm-operational-metrics)
+- [Industry-Specific Benchmarks](#industry-specific-benchmarks)
+- [Metric Relationships](#metric-relationships)
+
 Industry benchmarks for key customer success metrics, segmented by company size, customer segment, and industry vertical.
 
 ---

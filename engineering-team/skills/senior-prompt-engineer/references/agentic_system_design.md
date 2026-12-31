@@ -1,5 +1,16 @@
 # Agentic System Design
 
+## Contents
+
+- [Architectures Index](#architectures-index)
+- [1. ReAct Pattern](#1-react-pattern)
+- [2. Plan-and-Execute](#2-plan-and-execute)
+- [3. Tool Use / Function Calling](#3-tool-use--function-calling)
+- [4. Multi-Agent Collaboration](#4-multi-agent-collaboration)
+- [5. Memory and State Management](#5-memory-and-state-management)
+- [6. Agent Design Patterns](#6-agent-design-patterns)
+- [Quick Reference: Pattern Selection](#quick-reference-pattern-selection)
+
 Agent architectures, tool use patterns, and multi-agent orchestration with pseudocode.
 
 ## Architectures Index

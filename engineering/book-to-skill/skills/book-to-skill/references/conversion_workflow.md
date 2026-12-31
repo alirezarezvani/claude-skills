@@ -1,5 +1,25 @@
 # Conversion Workflow — Steps 0 through 11
 
+## Contents
+
+- [Step 0 — Scope check](#step-0--scope-check)
+- [Step 1 — Validate input](#step-1--validate-input)
+- [Step 1.5 — Content type](#step-15--content-type)
+- [Step 2 — Extract](#step-2--extract)
+- [Step 2.5 — Pre-flight cost estimate](#step-25--pre-flight-cost-estimate)
+- [Step 2.6 — Large sources (> 50k tokens)](#step-26--large-sources--50k-tokens)
+- [Step 3 — Analyze structure](#step-3--analyze-structure)
+- [Step 4 — Purpose (full conversion only)](#step-4--purpose-full-conversion-only)
+- [Step 5 — Name and destination](#step-5--name-and-destination)
+- [Step 6 — Create the structure](#step-6--create-the-structure)
+- [Step 7 — Chapter summaries](#step-7--chapter-summaries)
+- [Step 8 — Supporting files](#step-8--supporting-files)
+- [Step 9 — Master SKILL.md](#step-9--master-skillmd)
+- [Step 9.5 — Validate](#step-95--validate)
+- [Step 10 — Clean up and report](#step-10--clean-up-and-report)
+- [Step 11 — Package as a claude-skills plugin *(this repo's addition)*](#step-11--package-as-a-claude-skills-plugin-this-repos-addition)
+- [Update / fold-in workflow (Mode 4)](#update--fold-in-workflow-mode-4)
+
 The full step-by-step procedure. `SKILL.md` carries the shape, the hard rules and the
 commands; this file carries the detail: what to ask at each step, the exact templates, the
 per-chapter budget matrix, and the update/fold-in procedure.

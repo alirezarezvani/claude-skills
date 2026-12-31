@@ -1,5 +1,21 @@
 # Spec Format Guide
 
+## Contents
+
+- [The Spec Document Structure](#the-spec-document-structure)
+- [Section 1: Title and Metadata](#section-1-title-and-metadata)
+- [Section 2: Context](#section-2-context)
+- [Section 3: Functional Requirements — RFC 2119](#section-3-functional-requirements--rfc-2119)
+- [Section 4: Non-Functional Requirements](#section-4-non-functional-requirements)
+- [Section 5: Acceptance Criteria — Given/When/Then](#section-5-acceptance-criteria--givenwhenthen)
+- [Section 6: Edge Cases and Error Scenarios](#section-6-edge-cases-and-error-scenarios)
+- [Section 7: API Contracts](#section-7-api-contracts)
+- [Section 8: Data Models](#section-8-data-models)
+- [Section 9: Out of Scope](#section-9-out-of-scope)
+- [Feature-Type Templates](#feature-type-templates)
+- [Checklist: Is This Spec Ready for Review?](#checklist-is-this-spec-ready-for-review)
+- [Full Example: Password Reset](#full-example-password-reset)
+
 Complete reference for writing feature specifications. Every section is explained with examples, rationale, and common mistakes.
 
 ---

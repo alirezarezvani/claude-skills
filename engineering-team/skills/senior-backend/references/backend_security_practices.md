@@ -1,5 +1,19 @@
 # Backend Security Practices
 
+## Contents
+
+- [Guide Index](#guide-index)
+- [1. OWASP Top 10 Mitigations](#1-owasp-top-10-mitigations)
+- [2. Input Validation](#2-input-validation)
+- [3. SQL Injection Prevention](#3-sql-injection-prevention)
+- [4. XSS Prevention](#4-xss-prevention)
+- [5. Authentication Security](#5-authentication-security)
+- [6. Authorization Patterns](#6-authorization-patterns)
+- [7. Security Headers](#7-security-headers)
+- [8. Secrets Management](#8-secrets-management)
+- [9. Logging and Monitoring](#9-logging-and-monitoring)
+- [Quick Reference: Security Checklist](#quick-reference-security-checklist)
+
 Security patterns and OWASP Top 10 mitigations for Node.js/Express applications.
 
 ## Guide Index

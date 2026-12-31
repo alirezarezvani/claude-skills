@@ -1,5 +1,15 @@
 # Handoff Document Structure
 
+## Contents
+
+- [Matt Pocock's Implicit Structure](#matt-pococks-implicit-structure)
+- [The Five Sections](#the-five-sections)
+- [What Doesn't Belong in a Handoff](#what-doesnt-belong-in-a-handoff)
+- [How to Stay Within 100 Lines](#how-to-stay-within-100-lines)
+- [Tailoring to Next-Session Focus](#tailoring-to-next-session-focus)
+- [Anti-Patterns](#anti-patterns)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **what sections does a handoff document need, and what content belongs in each?**
 
 Pair with `scripts/handoff_template_generator.py` for the structured scaffold.

@@ -1,5 +1,14 @@
 # Technology Stack Comparison
 
+## Contents
+
+- [Overview](#overview)
+- [Frontend Frameworks](#frontend-frameworks)
+- [Backend Frameworks](#backend-frameworks)
+- [Database](#database)
+- [Caching Layer](#caching-layer)
+- [Recommended Stacks by Product Type](#recommended-stacks-by-product-type)
+
 ## Overview
 
 Choosing the right technology stack is one of the most impactful early decisions for a SaaS product. This comparison covers the most popular options across frontend, backend, database, and caching layers, with decision criteria for each.

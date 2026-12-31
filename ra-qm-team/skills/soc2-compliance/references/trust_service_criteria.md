@@ -1,5 +1,15 @@
 # SOC 2 Trust Service Criteria Reference
 
+## Contents
+
+- [1. Security (Common Criteria) — Required](#1-security-common-criteria--required)
+- [2. Availability (A1) — Optional](#2-availability-a1--optional)
+- [3. Confidentiality (C1) — Optional](#3-confidentiality-c1--optional)
+- [4. Processing Integrity (PI1) — Optional](#4-processing-integrity-pi1--optional)
+- [5. Privacy (P1-P8) — Optional](#5-privacy-p1-p8--optional)
+- [TSC Selection Guide](#tsc-selection-guide)
+- [Mapping to Other Frameworks](#mapping-to-other-frameworks)
+
 Comprehensive reference for all five AICPA Trust Service Criteria (TSC) categories. Each criterion includes its objective, sub-criteria, typical controls, and evidence examples.
 
 ---

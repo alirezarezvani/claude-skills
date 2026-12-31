@@ -1,5 +1,15 @@
 # Jira Automation Reference
 
+## Contents
+
+- [Rule Structure](#rule-structure)
+- [Triggers](#triggers)
+- [Conditions](#conditions)
+- [Actions](#actions)
+- [Smart Values](#smart-values)
+- [Production-Ready Recipes](#production-ready-recipes)
+- [Best Practices](#best-practices)
+
 Comprehensive guide to Jira automation rules: triggers, conditions, actions, smart values, and production-ready recipes.
 
 ## Rule Structure

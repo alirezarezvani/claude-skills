@@ -1,5 +1,13 @@
 # email-sequence reference
 
+## Contents
+
+- [Core Principles](#core-principles)
+- [Email Sequence Strategy](#email-sequence-strategy)
+- [Sequence Types Overview](#sequence-types-overview)
+- [Email Types by Category](#email-types-by-category)
+- [Email Copy Guidelines](#email-copy-guidelines)
+
 ## Core Principles
 
 ### 1. One Email, One Job

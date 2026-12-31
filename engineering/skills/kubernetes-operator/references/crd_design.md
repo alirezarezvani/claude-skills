@@ -1,5 +1,16 @@
 # CRD design
 
+## Contents
+
+- [Anatomy of a production CRD](#anatomy-of-a-production-crd)
+- [Required structural elements](#required-structural-elements)
+- [Versioning strategy](#versioning-strategy)
+- [Scope: Namespaced vs Cluster](#scope-namespaced-vs-cluster)
+- [Naming](#naming)
+- [Validation tooling](#validation-tooling)
+- [Documentation in the schema](#documentation-in-the-schema)
+- [Anti-patterns](#anti-patterns)
+
 Custom Resource Definitions (CRDs) define the API surface of your operator. A bad CRD design locks you into hard-to-evolve schemas, forces wrapper APIs, and creates user-facing UX problems via `kubectl`.
 
 ## Anatomy of a production CRD

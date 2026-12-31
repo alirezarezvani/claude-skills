@@ -1,5 +1,14 @@
 # Annex III High-Risk AI Categories + Article 6(2)–(3) Decision Tree
 
+## Contents
+
+- [The Article 6 Decision Order](#the-article-6-decision-order)
+- [Annex III — The 8 Categories (Article 6(2))](#annex-iii--the-8-categories-article-62)
+- [Article 6(3) Carve-Out Test](#article-63-carve-out-test)
+- [Provider's Article 6(4) Documentation Duty](#providers-article-64-documentation-duty)
+- [Real-World Decision Heuristic](#real-world-decision-heuristic)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **for a given AI system, is it Annex III high-risk, and does any Article 6(3) carve-out apply?**
 
 Pair with `scripts/ai_system_risk_classifier.py` for the decision-tree implementation.

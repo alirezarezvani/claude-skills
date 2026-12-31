@@ -1,5 +1,14 @@
 # Financial Planning Reference
 
+## Contents
+
+- [1. Startup Financial Modeling](#1-startup-financial-modeling)
+- [2. Three-Statement Model for Startups](#2-three-statement-model-for-startups)
+- [3. SaaS Metrics That Matter](#3-saas-metrics-that-matter)
+- [4. FP&A for Startups: What to Measure When](#4-fpa-for-startups-what-to-measure-when)
+- [5. Budget vs Actual Analysis Framework](#5-budget-vs-actual-analysis-framework)
+- [Key Formulas Reference](#key-formulas-reference)
+
 Startup financial modeling frameworks. Build models that drive decisions, not models that impress investors.
 
 ---

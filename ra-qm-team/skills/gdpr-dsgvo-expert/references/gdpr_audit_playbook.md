@@ -1,5 +1,16 @@
 # GDPR / DSGVO Compliance Audit Playbook
 
+## Contents
+
+- [Key Difference from ISO Audits](#key-difference-from-iso-audits)
+- [When to Use This Playbook](#when-to-use-this-playbook)
+- [The Audit Workflow](#the-audit-workflow)
+- [Common Findings (Practitioner Patterns)](#common-findings-practitioner-patterns)
+- [Schrems II + International Transfers](#schrems-ii--international-transfers)
+- [DPA / Supervisory Authority Readiness](#dpa--supervisory-authority-readiness)
+- [Cross-Framework Reuse](#cross-framework-reuse)
+- [When This Reference Doesn't Help](#when-this-reference-doesnt-help)
+
 This reference answers exactly one decision: **how do we audit GDPR compliance (the binding Regulation (EU) 2016/679) — including DPIA quality, lawful-basis discipline, data subject rights workflow, and supervisory authority readiness?**
 
 Pair with the per-area Python tools in this skill (`gdpr_compliance_checker.py`, `dpia_generator.py`, `data_subject_rights_tracker.py`) and `compliance-os/scripts/audit_simulator.py` for mock-audit preparation.

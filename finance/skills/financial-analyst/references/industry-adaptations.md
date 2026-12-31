@@ -1,5 +1,13 @@
 # Industry Adaptations
 
+## Contents
+
+- [SaaS / Software](#saas--software)
+- [Retail / E-Commerce](#retail--e-commerce)
+- [Manufacturing](#manufacturing)
+- [Financial Services](#financial-services)
+- [Healthcare](#healthcare)
+
 Sector-specific metrics, benchmarks, and considerations for financial analysis.
 
 ## SaaS / Software

@@ -1,5 +1,14 @@
 # Incident Response Reference (Executive Playbook)
 
+## Contents
+
+- [1. Incident Classification](#1-incident-classification)
+- [2. Executive IR Plan](#2-executive-ir-plan)
+- [3. Communication Templates](#3-communication-templates)
+- [4. Tabletop Exercise Design](#4-tabletop-exercise-design)
+- [5. Post-Incident Review Framework](#5-post-incident-review-framework)
+- [6. Insurance and Legal Considerations](#6-insurance-and-legal-considerations)
+
 This is the executive IR playbook — strategic decisions, communication, and leadership during incidents. For technical playbooks (containment procedures, forensics), see your SOC runbooks.
 
 ---

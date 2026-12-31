@@ -1,5 +1,19 @@
 # Agent Architecture Patterns Catalog
 
+## Contents
+
+- [Overview](#overview)
+- [Pattern Categories](#pattern-categories)
+- [Pattern Selection Criteria](#pattern-selection-criteria)
+- [Hybrid Patterns](#hybrid-patterns)
+- [Communication Patterns by Architecture](#communication-patterns-by-architecture)
+- [Scaling Considerations](#scaling-considerations)
+- [Error Handling Patterns](#error-handling-patterns)
+- [Performance Characteristics](#performance-characteristics)
+- [Best Practices by Pattern](#best-practices-by-pattern)
+- [Anti-Patterns to Avoid](#anti-patterns-to-avoid)
+- [Conclusion](#conclusion)
+
 ## Overview
 
 This document provides a comprehensive catalog of multi-agent system architecture patterns, their characteristics, use cases, and implementation considerations.

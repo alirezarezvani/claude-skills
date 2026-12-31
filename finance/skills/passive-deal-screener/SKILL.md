@@ -12,7 +12,7 @@ distributions; keep every output in that lens.
 
 > **Not investment advice.** This skill screens a deal for further diligence. It is
 > not financial, legal or tax advice, and its verdict is not a recommendation to
-> invest. Every report repeats this line directly under the Verdict.
+> invest. Every report puts *Screening output only, not investment advice.* directly under each Verdict as its own paragraph, word for word (in JSON, the `notice` field).
 
 ## Modes
 - **Screen (default):** a deal is pasted → classify, run the workflow, emit the 10-section report.
@@ -20,21 +20,20 @@ distributions; keep every output in that lens.
 - **Compare two deals:** screen each, then contrast — especially distribution timing / J-curve (equal headline IRRs aren't equal if one back-loads to exit).
 
 Source-agnostic: a polished memo or three sentences in an email. Thin input isn't a
-reason to bail — it's the *missing-disclosures* output (a sparse deal scores mostly
-on what it withholds).
+reason to bail — it's the *missing-disclosures* output: a sparse deal scores
+on what it withholds.
 
 ## Workflow
 1. **Classify & parse.** Identify **asset class** (drives the `01` return baseline + `05` comparator) and **deal type** (drives
-the `02` fee section + `03` flag prefixes). Deal type is the spine — equity vs debt diverge; multifamily vs industrial *equity* don't.
+the `02` fee section + `03` flag prefixes). Deal type is the spine: equity and debt diverge.
 2. **Route** by deal type (table below); reconverge on the same 10 sections.
 3. **Analyze & assemble** the report, applying the skepticism contract.
 
 ## Routing — which reference, which slice
-The 5 files in `references/` are the factual foundation.
 
 | Reference | Load when | Gives |
 |---|---|---|
-| `01-asset-class-norms.md` | Always | Hold / net-IRR / risk tier + per-class **essential disclosures** (the baseline an absence flags against). |
+| `01-asset-class-norms.md` | Always | Hold / net-IRR / risk tier + per-class **essential disclosures** (what an absence flags against). |
 | `02-fee-stack-library.md` | Always | Fee inventory by deal type, waterfall mechanics, **total-drag** framework. |
 | `03-red-flag-library.md` | Always | 34 flags: ID, severity, mechanism, response question. |
 | `04-question-bank.md` | GP identified (≈always) | 25 LP questions with good/**bad-answer** signals, cited by `03` ID. |
@@ -48,7 +47,7 @@ The 5 files in `references/` are the factual foundation.
 | Development (equity) | Equity + Development variations | `GEN-`, `EQUITY-` | VNQ — discount the *target* premium heavily |
 | Preferred equity | Preferred equity | `GEN-`, `PREF-`, `EQUITY-04/05` | PFF |
 | Hard money / bridge | Hard money / bridge debt | `GEN-`, `HML-` | HYG + duration-matched Treasury |
-| Private credit | Private credit funds | `GEN-`, `CREDIT-` | HYG / PRIV + 2yr Treasury |
+| Private credit | Private credit funds | `GEN-`, `CREDIT-`, `HML-` | HYG / PRIV + 2yr Treasury |
 
 **"Variable" classes** (office, experiential retail, STR, mixed-use): no category
 baseline and no spread comparator — benchmark against the deal's *own* underwriting;
@@ -68,11 +67,11 @@ not operations → RED (`GEN-07`; ground it in the `05` unlevered overlay).
 
 ## Anti-Patterns
 - **Manufacturing flags** — a sound deal earns "Pursue"; probe genuine absences, never invent a RED. False positives discredit the tool as fast as misses.
-- **Over-firing "insufficient disclosure"** — reserve it for deals *substantially* un-underwritable; residual gaps otherwise are conditions, not a Pass.
+- **Over-firing "insufficient disclosure"** — reserve it for deals *substantially* un-underwritable; residual gaps are conditions, not a Pass.
 - **Citing from memory** — every norm, fee, flag, question, benchmark comes from `references/`.
 - **Operator-lens creep** — reno scope, GC bidding, leasing are the operator's diligence, not the LP's.
 - **Deciding on assumed numbers** — fire flags and decide verdicts on 🟢/🟡 facts only; a finding
-that needs a 🔴 assumption (leverage, cap terms, distribution shape) is a must-ask or condition.
+that needs a 🔴 assumption (leverage, cap terms, distribution shape) is a must-ask or condition, never a reason to Pass.
 - **Forcing a comparator on a variable class** — no analog "clears" table for office / STR / experiential / mixed-use; benchmark their own underwriting.
 
 ## Output schema (in order; lead with the one-line Verdict; cite **every** applicable ID — a flag subsumed by a broader finding is still cited parenthetically, and each fired flag routes to its `04` question by ID)
@@ -89,8 +88,8 @@ track record, waterfall alignment, affiliate fees. Unverified stated as unverifi
 8. **Questions for the GP** — from `04`, must-ask vs nice-to-ask, each with its **bad-answer
 signal** (the specific dodge). Escalate a nice-to-ask when its `03` flag fired.
 9. **Diligence Checklist** — third-party verification still needed (PPM, background/regulatory, comps, appraisal, lender).
-10. **Verdict** — **Pursue / Pass / Pursue with conditions**, reasoning visible, biggest swing factor named, followed on its own line by: *"Screening output only, not investment advice."*; who it suits and what would have to be true. Essential disclosures *substantially* absent (`01`) — too little to underwrite the core
-return story? Then **"Pass as presented — insufficient disclosure"** + the re-screen list. Enough disclosed to underwrite the core story? **Merits verdict** (no "as presented" label) — residual absences become conditions, not the verdict.
+10. **Verdict** — **Pursue / Pass / Pursue with conditions**, followed immediately, after a blank line, by: *Screening output only, not investment advice.*; then reasoning visible, biggest swing factor named; who it suits and what would have to be true. A RED in `03`'s GP-behavior or Structural section, on stated terms no GP answer could cure? **Pass** on the merits. Else, essential disclosures *substantially* absent (`01`; not maturity/refi items the triggers probe) — too little to underwrite the core
+return story? **"Pass as presented — insufficient disclosure"** + the re-screen list. Otherwise a **merits verdict** — residual absences become conditions.
 
 ## Proactive triggers (surface unprompted)
 - Exit cap < going-in cap → `EQUITY-06`, likely financing story.
@@ -98,6 +97,7 @@ return story? Then **"Pass as presented — insufficient disclosure"** + the re-
 - Debt fund quoting LTV on ARV with no as-is → `HML-01`.
 - IRR with no distribution schedule → `GEN-11` (J-curve).
 - Debt maturity stated but hold unstated → probe `GEN-09` via `Q-RISK-01`; don't wait for the hold to be disclosed.
+- Debt with a stated hold but no stated maturity → probe `GEN-09` and, in syndications, `EQUITY-07` (`Q-RISK-01`, `Q-EXIT-02`); fire `EQUITY-07` only on a stated refi plan. A debt type's usual term, even bridge, isn't this loan's maturity or a refi need.
 - Beats its own pro forma but trails the `05` comparator + premium → lock-up uncompensated.
 
 ## Output Artifacts
@@ -116,7 +116,7 @@ return story? Then **"Pass as presented — insufficient disclosure"** + the re-
 §5, and every stated pref / waterfall / debt term has its `04` probe cited by ID in §8.
 
 **JSON:** emit the artifact object, not Markdown
-— `deal_snapshot`, `return_metrics`, `fee_stack`, `structure_analysis`, `red_flags[]`, `missing_disclosures[]`, `gp_operator_signals`, `questions_to_ask[]`, `overall_verdict`.
+— `deal_snapshot`, `return_metrics`, `fee_stack`, `structure_analysis`, `red_flags[]`, `missing_disclosures[]`, `gp_operator_signals`, `questions_to_ask[]`, `overall_verdict`, `notice`.
 
 ## Cross-References
 - **financial-analyst** — corporate-finance ratios, DCF, forecasting; NOT LP deal screening or waterfalls.

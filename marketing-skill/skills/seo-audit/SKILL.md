@@ -29,6 +29,7 @@ Before auditing, understand:
    - Any known issues or concerns?
    - Current organic traffic level?
    - Recent changes or migrations?
+   - If traffic dropped: when did it start? Compare that date with the ranking updates on the [Google Search Status Dashboard](https://status.search.google.com/summary). Overlapping dates are a lead to check, not proof of the cause.
 
 3. **Scope**
    - Full site audit or specific pages?

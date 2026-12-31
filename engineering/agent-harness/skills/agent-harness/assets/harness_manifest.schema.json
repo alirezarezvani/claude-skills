@@ -6,7 +6,8 @@
   "required": ["schema", "domain", "skill_count", "loop_defaults", "skills"],
   "properties": {
     "schema": { "const": "agent-harness/manifest.v1" },
-    "domain": { "type": "string", "description": "Domain folder relative to repo root, e.g. 'engineering-team'." },
+    "domain": { "type": "string", "description": "Domain folder relative to repo root, e.g. 'engineering-team', or the bundle name, e.g. 'chrome'." },
+    "sources": { "type": "array", "items": { "type": "string" }, "description": "Bundles only: the --include folders (relative to repo root) the manifest was built from." },
     "skill_count": { "type": "integer", "minimum": 0 },
     "generated_at": { "type": "string", "description": "UTC ISO-8601; omitted when built with --no-timestamp for diff-stable commits." },
     "loop_defaults": {

@@ -49,6 +49,8 @@ python scripts/pipeline_analyzer.py --input pipeline.json --format text
 - **Concentration Risk** -- Warns when >40% of pipeline is in a single deal
 - **Coverage Gap Analysis** -- Identifies quarters with insufficient pipeline
 
+Deals in `Closed Won` and `Closed Lost` are not open pipeline. Without a positive quota, coverage is `n/a`.
+
 **Input Schema:**
 
 ```json
@@ -97,6 +99,9 @@ python scripts/forecast_accuracy_tracker.py forecast_data.json --format text
 | Good | 10-15% | Reliable forecasting with minor variance |
 | Fair | 15-25% | Needs process improvement |
 | Poor | >25% | Significant forecasting methodology gaps |
+| N/A | none | No non-zero actuals to measure against |
+
+A period that forecast something and closed $0 has no percentage error, so MAPE leaves it out. It is still a miss: the report counts it, and the rating then uses the larger of MAPE and weighted MAPE.
 
 **Input Schema:**
 
@@ -138,6 +143,20 @@ python scripts/gtm_efficiency_calculator.py gtm_data.json --format text
 | Burn Multiple | Net Burn / Net New ARR | <2x |
 | Rule of 40 | Revenue Growth % + FCF Margin % | >40% |
 | Net Dollar Retention | (Begin ARR + Expansion - Contraction - Churn) / Begin ARR | >110% |
+
+**Metrics without a value:** when a ratio has no meaning for the input, the value is `null` in JSON and `n/a` in text, and the label says why. Report the reason and the dollar amounts. Never quote a substitute number.
+
+| Metric | Input | Result |
+|--------|-------|--------|
+| Magic Number | No S&M spend | N/A |
+| LTV:CAC | No churn, or no CAC | N/A |
+| CAC Payback | No gross profit per account | Red, never pays back |
+| CAC Payback | No CAC | N/A |
+| Burn Multiple | Cash burned, ARR shrank | Red, no multiple |
+| Burn Multiple | Cash burned, ARR flat | N/A (normal before revenue, a stall after it) |
+| Burn Multiple | No cash burned, ARR flat or shrinking | N/A |
+| Burn Multiple | Cash generated, ARR grew | Green, value below 0x |
+| Net Dollar Retention | No beginning ARR, or a negative movement | N/A |
 
 **Input Schema:**
 

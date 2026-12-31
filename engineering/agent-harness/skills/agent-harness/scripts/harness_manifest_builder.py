@@ -3,12 +3,18 @@
 machine-readable inventory (skills, tools, verification checks, agentic signals)
 that goal_compiler.py and loop_controller.py consume.
 
+A bundle manifest (--bundle NAME --include PATH ...) inventories skills drawn
+from several folders across domains, e.g. every Chrome/browser-driving skill.
+
 Stdlib-only. Deterministic: same tree in, same manifest out (modulo the
 generated_at stamp, which --no-timestamp suppresses for diff-stable output).
 
 Usage:
   python3 harness_manifest_builder.py --domain engineering --repo-root . --json
   python3 harness_manifest_builder.py --all --repo-root . --out-dir assets/harnesses --no-timestamp
+  python3 harness_manifest_builder.py --bundle chrome \\
+      --include engineering/skills/browser-automation --include engineering-team/playwright-pro \\
+      --repo-root . --out-dir assets/harnesses --no-timestamp
   python3 harness_manifest_builder.py --sample
 """
 
@@ -150,16 +156,19 @@ def build_checks(rel_script, src):
     return checks
 
 
-def build_manifest(domain_path, repo_root, timestamp=True):
-    domain = os.path.relpath(domain_path, repo_root)
-    skills = [scan_skill(d, s, repo_root) for d, s in find_skills(domain_path)]
-    manifest = {
-        "schema": SCHEMA,
-        "domain": domain,
+def build_manifest(domain, scan_paths, repo_root, timestamp=True, sources=None):
+    """Inventory every skill under `scan_paths`. `sources` (bundles only) records
+    the included folders so the manifest says how to regenerate itself."""
+    hits = sorted({hit for p in scan_paths for hit in find_skills(p)})
+    skills = [scan_skill(d, s, repo_root) for d, s in hits]
+    manifest = {"schema": SCHEMA, "domain": domain}
+    if sources:
+        manifest["sources"] = sources
+    manifest.update({
         "skill_count": len(skills),
         "loop_defaults": LOOP_DEFAULTS,
         "skills": skills,
-    }
+    })
     if timestamp:
         manifest["generated_at"] = (
             datetime.datetime.now(datetime.timezone.utc)
@@ -198,14 +207,22 @@ SAMPLE_MANIFEST = {
 
 def main():
     ap = argparse.ArgumentParser(
-        description="Scan a domain folder and emit its agent-harness manifest.")
+        description="Scan a domain folder (or a bundle of skill folders) and "
+                    "emit its agent-harness manifest.")
     ap.add_argument("--domain", action="append", default=[],
                     help="Domain folder relative to --repo-root (repeatable).")
     ap.add_argument("--all", action="store_true",
                     help="Build manifests for every top-level domain folder "
                          "containing at least one SKILL.md.")
+    ap.add_argument("--bundle",
+                    help="Name of a cross-domain bundle manifest built from the "
+                         "--include folders (written as <bundle>.json).")
+    ap.add_argument("--include", action="append", default=[],
+                    help="Folder relative to --repo-root scanned for SKILL.md "
+                         "files into --bundle (repeatable).")
     ap.add_argument("--repo-root", default=".")
-    ap.add_argument("--out-dir", help="Write <domain>.json per domain here.")
+    ap.add_argument("--out-dir",
+                    help="Write <domain>.json per domain (and <bundle>.json) here.")
     ap.add_argument("--json", action="store_true",
                     help="Print manifest(s) to stdout as JSON.")
     ap.add_argument("--no-timestamp", action="store_true",
@@ -227,20 +244,51 @@ def main():
                     and not entry.startswith(".")
                     and find_skills(p)):
                 targets.append(entry)
-    if not targets:
-        ap.error("provide --domain, --all, or --sample")
+    if args.include and not args.bundle:
+        ap.error("--include requires --bundle")
+    if args.bundle and not args.include:
+        ap.error("--bundle requires at least one --include")
+    if not targets and not args.bundle:
+        ap.error("provide --domain, --all, --bundle, or --sample")
 
-    results = []
+    ts = not args.no_timestamp
+    jobs = []  # (output slug, manifest)
     for t in sorted(set(targets)):
         dp = os.path.join(repo_root, t)
         if not os.path.isdir(dp):
             print("ERROR: no such domain folder: %s" % t, file=sys.stderr)
             return 2
-        manifest = build_manifest(dp, repo_root, timestamp=not args.no_timestamp)
+        domain = os.path.relpath(dp, repo_root)
+        jobs.append((t.rstrip("/").replace(os.sep, "-"),
+                     build_manifest(domain, [dp], repo_root, timestamp=ts)))
+
+    if args.bundle:
+        if not re.match(r"^[a-z0-9][a-z0-9-]*$", args.bundle):
+            print("ERROR: bundle name must be lowercase kebab-case: %s"
+                  % args.bundle, file=sys.stderr)
+            return 2
+        if os.path.isdir(os.path.join(repo_root, args.bundle)):
+            print("ERROR: bundle name collides with domain folder: %s"
+                  % args.bundle, file=sys.stderr)
+            return 2
+        paths, sources = [], []
+        for inc in args.include:
+            ip = os.path.join(repo_root, inc)
+            if not os.path.isdir(ip) or not find_skills(ip):
+                print("ERROR: --include has no SKILL.md under it: %s" % inc,
+                      file=sys.stderr)
+                return 2
+            paths.append(ip)
+            sources.append(os.path.relpath(ip, repo_root))
+        jobs.append((args.bundle,
+                     build_manifest(args.bundle, paths, repo_root, timestamp=ts,
+                                    sources=sources)))
+
+    results = []
+    for slug, manifest in jobs:
         results.append(manifest)
         if args.out_dir:
             os.makedirs(args.out_dir, exist_ok=True)
-            slug = t.rstrip("/").replace(os.sep, "-")
             out = os.path.join(args.out_dir, "%s.json" % slug)
             with open(out, "w", encoding="utf-8") as f:
                 json.dump(manifest, f, indent=2, sort_keys=False)

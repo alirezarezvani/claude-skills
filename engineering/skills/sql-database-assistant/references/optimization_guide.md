@@ -248,7 +248,7 @@ Most ORMs and drivers include built-in pooling:
 | **node-postgres** | `new Pool({ max: 20, idleTimeoutMillis: 30000 })` |
 | **SQLAlchemy** | `create_engine(url, pool_size=20, max_overflow=5)` |
 | **HikariCP (Java)** | `maximumPoolSize=20, minimumIdle=5, idleTimeout=300000` |
-| **Prisma** | `connection_limit=20` in connection string |
+| **Prisma** | `new PrismaPg({ connectionString, max: 20 })` (Prisma 6 and earlier: `connection_limit=20` in connection string) |
 
 ### Pool Sizing Guidelines
 

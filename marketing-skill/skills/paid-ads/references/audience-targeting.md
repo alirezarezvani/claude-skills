@@ -51,11 +51,11 @@ Detailed targeting strategies for each major ad platform.
 **Customer match:**
 - Upload email lists
 - Retarget existing customers
-- Create lookalikes from best customers
+- Create Lookalike segments for Demand Gen from best customers
 
-**Similar/lookalike audiences:**
+**Lookalike segments (Demand Gen):**
 - Based on your customer match lists
-- Expand reach while maintaining relevance
+- A suggestion by default, not a limit
 - Best when source list is high-quality customers
 
 ---

@@ -187,6 +187,17 @@ Organized by:
 
 ---
 
+## Run the tool
+
+```bash
+python3 scripts/funnel_drop_analyzer.py --steps steps.json        # step counts in, drop-off per step out
+python3 scripts/funnel_drop_analyzer.py --steps steps.json --json
+python3 scripts/funnel_drop_analyzer.py                           # demo: sample SaaS signup funnel
+```
+
+The demo funnel goes from 12,000 visitors to 420 sign-ups (3.5% overall, health 11/100,
+Critical). Fix the step with the largest absolute drop first, not the lowest rate.
+
 ## Related Skills
 
 - **onboarding-cro** — WHEN: the signup flow itself completes well but users aren't activating or reaching their "aha moment" after account creation. WHEN NOT: don't jump to onboarding-cro when users are dropping off during the signup form itself.

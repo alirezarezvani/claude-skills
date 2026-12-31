@@ -294,6 +294,18 @@ All competitor page outputs should be factually accurate, legally safe (no false
 
 ---
 
+## Run the tool
+
+```bash
+python3 scripts/comparison_matrix_builder.py --input matrix.json            # win/tie/loss per competitor
+python3 scripts/comparison_matrix_builder.py --input matrix.json --markdown # table for the page
+python3 scripts/comparison_matrix_builder.py                                # demo matrix
+```
+
+The demo compares 13 features across two competitors for a 38% overall win rate
+("Competitive parity"). Build the page around the features you win, and say plainly
+where a competitor is the better fit.
+
 ## Related Skills
 
 - **seo-audit** — USE to validate that competitor pages meet on-page SEO requirements before publishing; NOT as a replacement for the keyword strategy built here.

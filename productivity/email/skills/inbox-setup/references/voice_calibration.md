@@ -4,7 +4,7 @@
 
 - [The Core Claim](#the-core-claim)
 - [What S3.SAMPLES Asks For](#what-s3samples-asks-for)
-- [What `voice_sample_analyzer.py` Extracts](#what-voicesampleanalyzerpy-extracts)
+- [What `voice_sample_analyzer.py` Extracts](#what-voice_sample_analyzerpy-extracts)
 - [How Self-Description (S3.Q1-Q6) Combines With Samples](#how-self-description-s3q1-q6-combines-with-samples)
 - [When Samples Aren't Available](#when-samples-arent-available)
 - [Common Anti-Patterns](#common-anti-patterns)

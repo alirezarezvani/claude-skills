@@ -205,6 +205,18 @@ Re-running on an existing setup:
 | `scripts/section_progress_tracker.py` | JSON-backed walk state at `~/.inbox_setup_sessions/<session>.json`. Tracks active section, answered questions, committed files. |
 | `scripts/voice_sample_analyzer.py` | Extracts voice patterns from pasted sent-email samples — opening phrases, sign-offs, length distribution, register markers. |
 
+## Run the tools
+
+```bash
+python3 scripts/voice_sample_analyzer.py --samples-file sent_emails.txt   # register + length profile
+python3 scripts/section_progress_tracker.py --help                        # track which setup sections are done
+python3 scripts/kb_validator.py --workspace ~/workspace                   # verify the 7-file KB contract
+```
+
+`kb_validator.py --sample` builds a sample KB and returns `KB contract verdict: PASS`
+(15/15 checks). Run it on the real workspace before handing over to inbox-triage: a FAIL
+names the missing or empty file.
+
 ## References
 
 - [`references/kb_file_contract.md`](references/kb_file_contract.md) — the canonical 7-file contract (write perspective; mirror lives in `inbox-triage/references/`)

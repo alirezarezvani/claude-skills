@@ -7,7 +7,7 @@
 - [The Tool-Agnostic Vocabulary](#the-tool-agnostic-vocabulary)
 - [Critical Discipline: Never Click Native File Pickers](#critical-discipline-never-click-native-file-pickers)
 - [Login Wall Discipline](#login-wall-discipline)
-- [Async Wait Discipline (See Also: async_action_discipline.md)](#async-wait-discipline-see-also-asyncactiondisciplinemd)
+- [Async Wait Discipline (See Also: async_action_discipline.md)](#async-wait-discipline-see-also-async_action_disciplinemd)
 - [Screenshot Audit Pattern](#screenshot-audit-pattern)
 - [Anti-Patterns](#anti-patterns)
 - [Operational Checklist (Per UI Action)](#operational-checklist-per-ui-action)

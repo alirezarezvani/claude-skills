@@ -274,6 +274,17 @@ All output follows the structured communication standard:
 
 ---
 
+## Run the tool
+
+```bash
+python3 scripts/email_sequence_analyzer.py sequence.json   # scores each email 0-100
+cat sequence.json | python3 scripts/email_sequence_analyzer.py -
+python3 scripts/email_sequence_analyzer.py                 # embedded sample sequence
+```
+
+Each email is scored on word count, reading level, personalization, CTA clarity, spam
+triggers and subject line. Rewrite anything below 70 before it ships, and re-run.
+
 ## Related Skills
 
 - **email-sequence**: For lifecycle and nurture emails to opted-in subscribers. Use email-sequence for onboarding flows, re-engagement campaigns, and automated drips. NOT for cold outreach — that's cold-email.

@@ -16,7 +16,7 @@
       "name": "marketing-skills",
       "source": "./marketing-skill",
       "description": "47 marketing skills across 8 pods: Content, SEO & AEO, CRO, Channels, Growth, Intelligence, Sales enablement, and X/Twitter growth. 62 Python tools, 89 reference docs.",
-      "version": "2.14.20",
+      "version": "2.14.21",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -246,7 +246,7 @@
       "name": "engineering-advanced-skills",
       "source": "./engineering",
       "description": "49 advanced engineering skills: agent designer, agent workflow designer, RAG architect, database designer + schema designer + SQL assistant, migration architect, observability designer, dependency auditor, changelog generator, API design reviewer, API test suite builder, CI/CD pipeline builder, MCP server builder, skill security auditor, skill tester, performance profiler, focused-fix, browser-automation, full-page-screenshot, git-worktree-manager, monorepo-navigator, codebase-onboarding, interview-system-designer, runbook-generator, spec-driven-workflow, secrets-vault-manager, env-secrets-manager, pr-review-expert, self-eval, tc-tracker, feature-flags-architect, kubernetes-operator, chaos-engineering, ship-gate, slo-architect, tech-debt-tracker, agent-regression-evals, coding-agent-rollout, commit-craft, agent-run-forensics, i18n-localization, mobile-release, cloud-finops and game-universe-studio.",
-      "version": "2.14.30",
+      "version": "2.14.31",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -378,7 +378,7 @@
       "name": "finance-skills",
       "source": "./finance",
       "description": "4 finance skills: financial analyst (ratio analysis, DCF valuation, budgeting, forecasting), SaaS metrics coach (ARR, MRR, churn, CAC, LTV, NRR, Quick Ratio, projections), business investment advisor, and month-end close (close calendar, reconciliation proof, flux gate). 10 Python automation tools.",
-      "version": "2.14.20",
+      "version": "2.14.21",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -595,7 +595,7 @@
       "name": "terraform-patterns",
       "source": "./engineering/terraform-patterns",
       "description": "Terraform infrastructure-as-code — module design patterns, state management, provider configuration, CI/CD integration, and multi-environment strategies.",
-      "version": "2.14.7",
+      "version": "2.14.8",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -955,7 +955,7 @@
       "name": "caveman",
       "source": "./engineering/caveman",
       "description": "Ultra-compressed communication mode. Cuts token usage 20-50% (75% upper bound) by dropping filler, articles, pleasantries, and hedging while keeping full technical accuracy. Derived from Matt Pocock's MIT-licensed caveman with: (1) 3 stdlib Python tools (deterministic compressor, token-savings estimator with $/Mtok cost extrapolation, lint that detects banned vocab with code-block + exception-zone whitelisting), (2) 3 references citing 7-8 sources (compression principles, when caveman backfires, companion tooling), (3) cs-caveman-mode persona agent + /cs-caveman slash command. Matt's persistence rules + auto-clarity exception preserved verbatim per MIT.",
-      "version": "2.14.10",
+      "version": "2.14.11",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1074,7 +1074,7 @@
       "name": "grill-me",
       "source": "./engineering/grill-me",
       "description": "Relentless plan-and-design interrogator. Walks the decision tree one branch at a time, asking forcing questions sequentially with recommended answers. Explores codebase before asking. Derived from Matt Pocock's MIT-licensed grill-me with: (1) 3 stdlib Python tools (decision-tree extractor across 6 branch kinds, question generator with dependency-aware ordering, JSON-backed session tracker for multi-day grills), (2) 3 references citing 7-8 sources (6 forcing-question patterns, when to stop grilling, companion tooling), (3) cs-grill-master persona agent + /cs-grill-me slash command. Matt's relentless one-at-a-time interview discipline preserved verbatim per MIT.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1093,7 +1093,7 @@
       "name": "handoff-engineering",
       "source": "./engineering/handoff",
       "description": "Conversation-handoff document generator. Compacts the current session into a markdown handoff for a fresh agent — references existing artifacts (PRDs, plans, ADRs, issues, commits) by path/URL instead of duplicating them. Derived from Matt Pocock's MIT-licensed handoff with: (1) 3 stdlib Python tools (template generator tailored to 5 next-session emphases, artifact deduplicator across 5 categories of duplication, skill recommender matching content to 14 skills in this repo), (2) 4 references citing 7-8 sources (handoff structure, deduplication discipline, next-session skill matching, companion tooling), (3) cs-handoff-author persona agent + /cs-handoff slash command. Matt's no-duplication discipline + mktemp convention preserved verbatim per MIT.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1149,7 +1149,7 @@
       "name": "email-pair",
       "source": "./productivity/email",
       "description": "Email-workflow skill pair: inbox-setup builds your taxonomy/KB; inbox-triage classifies + drafts (drafts-only, never auto-send). KB-file contract between them. Path-B from megaprompts 06+07.",
-      "version": "2.14.7",
+      "version": "2.14.8",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1535,7 +1535,7 @@
       "name": "notebooklm",
       "source": "./research/notebooklm",
       "description": "Google NotebookLM browser-automation skill. 4 actions (read/extract, add-source, Studio outputs, create notebook). Screenshot-first + find-before-click + fire-and-notify async discipline. Path-B from megaprompt 03.",
-      "version": "2.14.6",
+      "version": "2.14.7",
       "author": {
         "name": "Alireza Rezvani"
       },
@@ -1719,7 +1719,7 @@
       "name": "commercial-skills",
       "source": "./commercial",
       "description": "Per-deal-and-packaging Commercial domain. v2.8.0 ships 8 skills: orchestrator + pricing-strategist (model picker + Van Westendorp WTP + packaging) + deal-desk (deal scorer + discount approval routing + redline) + partnerships-architect (5-tier classifier + joint GTM + revshare modeler) + channel-economics (cost-to-serve + ROI + mix optimizer) + commercial-policy (data-backed discount matrix + exception flow + linter) + rfp-responder (Shipley structured RFP/RFI/RFQ + win-theme + winrate predictor, context: fork) + commercial-forecaster (4Q-weighted bookings + cohort NRR/GRR + funnel-confidence with mandatory assumption disclosure). Hard rules: pricing outputs model+range (never a single number), deal outputs route to named human approver (never auto-approve), forecast outputs surface conversion assumption, RFP never invents claims for GAP requirements. 21 stdlib Python tools, 28+ reference docs. Distinct from business-growth (sales execution), c-level-advisor/cro-advisor (strategic), finance (close+report).",
-      "version": "2.14.7",
+      "version": "2.14.8",
       "author": {
         "name": "Alireza Rezvani"
       },

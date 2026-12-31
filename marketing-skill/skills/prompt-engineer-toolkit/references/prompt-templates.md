@@ -2,12 +2,12 @@
 
 ## Contents
 
-- [1) Ad Copy Variants — `ad_copy_shortform`](#1-ad-copy-variants--adcopyshortform)
-- [2) Email Campaign Sequence — `email_campaign_writer`](#2-email-campaign-sequence--emailcampaignwriter)
-- [3) Social Media Post Set — `social_post_repurposer`](#3-social-media-post-set--socialpostrepurposer)
-- [4) Landing Page Section Copy — `landing_section_writer`](#4-landing-page-section-copy--landingsectionwriter)
-- [5) SEO Title + Meta Description — `seo_meta_writer`](#5-seo-title--meta-description--seometawriter)
-- [6) Brand-Voice Content Rewrite — `brand_voice_rewriter`](#6-brand-voice-content-rewrite--brandvoicerewriter)
+- [1) Ad Copy Variants — `ad_copy_shortform`](#1-ad-copy-variants--ad_copy_shortform)
+- [2) Email Campaign Sequence — `email_campaign_writer`](#2-email-campaign-sequence--email_campaign_writer)
+- [3) Social Media Post Set — `social_post_repurposer`](#3-social-media-post-set--social_post_repurposer)
+- [4) Landing Page Section Copy — `landing_section_writer`](#4-landing-page-section-copy--landing_section_writer)
+- [5) SEO Title + Meta Description — `seo_meta_writer`](#5-seo-title--meta-description--seo_meta_writer)
+- [6) Brand-Voice Content Rewrite — `brand_voice_rewriter`](#6-brand-voice-content-rewrite--brand_voice_rewriter)
 - [7) Generic Building Blocks](#7-generic-building-blocks)
 - [Citations (6 sources)](#citations-6-sources)
 

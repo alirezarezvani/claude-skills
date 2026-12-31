@@ -12,11 +12,11 @@
 - [TCP Server Pattern](#tcp-server-pattern)
 - [Buffers](#buffers)
 - [Resolver (DNS)](#resolver-dns)
-- [Multi-Threaded io_context](#multi-threaded-iocontext)
+- [Multi-Threaded io_context](#multi-threaded-io_context)
 - [Composed Async Operations (Custom)](#composed-async-operations-custom)
 - [Line-Based Protocols](#line-based-protocols)
 - [Length-Prefixed Binary Framing](#length-prefixed-binary-framing)
-- [Graceful Shutdown (signal_set)](#graceful-shutdown-signalset)
+- [Graceful Shutdown (signal_set)](#graceful-shutdown-signal_set)
 - [Quick Reference](#quick-reference)
 
 The preferred style when the toolchain allows it. Read `SKILL.md` first — the rules there (write queue, buffer lifetime, version floors) apply here and are not repeated.

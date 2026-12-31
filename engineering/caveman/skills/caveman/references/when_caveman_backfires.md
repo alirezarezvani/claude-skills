@@ -5,7 +5,7 @@
 - [Matt Pocock's Auto-Clarity Exception (Verbatim)](#matt-pococks-auto-clarity-exception-verbatim)
 - [The Five Failure Modes](#the-five-failure-modes)
 - [Less-Obvious Backfire Cases](#less-obvious-backfire-cases)
-- [Detection Patterns (How `caveman_lint.py` Helps)](#detection-patterns-how-cavemanlintpy-helps)
+- [Detection Patterns (How `caveman_lint.py` Helps)](#detection-patterns-how-caveman_lintpy-helps)
 - [Resuming Caveman After Exception](#resuming-caveman-after-exception)
 - [Tooling Recommendation](#tooling-recommendation)
 - [When This Reference Doesn't Help](#when-this-reference-doesnt-help)

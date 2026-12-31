@@ -6,7 +6,7 @@
 - [Pattern 2: Nested Modules (Composition)](#pattern-2-nested-modules-composition)
 - [Pattern 3: Registry Module Pattern](#pattern-3-registry-module-pattern)
 - [Pattern 4: Mono-Repo with Workspaces](#pattern-4-mono-repo-with-workspaces)
-- [Pattern 5: for_each vs count](#pattern-5-foreach-vs-count)
+- [Pattern 5: for_each vs count](#pattern-5-for_each-vs-count)
 - [Variable Design Patterns](#variable-design-patterns)
 - [Anti-Patterns to Avoid](#anti-patterns-to-avoid)
 

@@ -113,6 +113,10 @@ def audit(rows, region=None):
             report["forced_upgrade"].append({"id": name, "version": version})
             continue
 
+        cluster = row.get("DBClusterIdentifier")
+        if cluster and row.get("Engine") == "postgres":
+            cluster_rows.setdefault(cluster, []).append(name)
+
         where = region_of(row, region)
         rates = RATES.get(where)
         instance_class = str(row.get("DBInstanceClass") or "")
@@ -131,12 +135,9 @@ def audit(rows, region=None):
             continue
 
         multi_az = row.get("MultiAZ")
-        if multi_az not in (None, True, False, "true", "false", "True", "False"):
+        if multi_az is not None and str(multi_az).lower() not in ("true", "false"):
             report["warnings"].append(f"{name}: MultiAZ value {multi_az!r} not understood, priced as "
                                       "single-AZ; set it to true or false")
-        cluster = row.get("DBClusterIdentifier")
-        if cluster and row.get("Engine") == "postgres":
-            cluster_rows.setdefault(cluster, []).append(name)
         # A cluster member never doubles: each Aurora or Multi-AZ DB cluster member has its own row.
         standby = str(multi_az).lower() == "true" and not cluster
         billable = cpu * (2 if standby else 1)

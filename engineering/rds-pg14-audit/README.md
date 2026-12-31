@@ -13,7 +13,7 @@ python3 scripts/pg14_surcharge.py rds.json --json
 `rds.json` is the output of `aws rds describe-db-instances --output json`, or a list of rows with the
 same keys. The script uses only the Python standard library and makes no network calls.
 
-Exit codes: `0` nothing to act on, `1` a PostgreSQL 14 database was found (priced, not priced or facing a forced upgrade), `2` bad input.
+Exit codes: `0` nothing to act on, `1` a PostgreSQL 14 database was found (priced, not priced or facing a forced upgrade), `2` bad input. Rows with no engine version are listed as CHECK VERSION and do not change the exit code.
 
 ## Limits
 

@@ -5,7 +5,8 @@ Reads `aws rds describe-db-instances --output json` (a file, or "-" for stdin) o
 hand-written list of rows with the same keys. Makes no network or AWS calls.
 
 Exit codes: 0 nothing to act on, 1 a PostgreSQL 14 database was found (priced, not priced
-or facing a forced upgrade), 2 bad input. Older majors alone are listed but exit 0.
+or facing a forced upgrade), 2 bad input. Older majors and rows with no engine
+version (CHECK VERSION) are listed but do not change the exit code.
 """
 import argparse
 import json
@@ -92,7 +93,8 @@ def region_of(row, override):
 
 
 def audit(rows, region=None):
-    report = {"instances": [], "not_priced": [], "forced_upgrade": [], "older_majors": []}
+    report = {"instances": [], "not_priced": [], "forced_upgrade": [], "older_majors": [],
+              "unknown_version": []}
     for row in rows:
         if row.get("Engine") not in ENGINES:
             continue
@@ -100,7 +102,7 @@ def audit(rows, region=None):
         version = str(row.get("EngineVersion") or "")
         major = version.split(".")[0]
         if not major.isdigit():
-            report["not_priced"].append({"id": name, "reason": "engine version missing"})
+            report["unknown_version"].append({"id": name, "reason": "engine version missing"})
             continue
         if int(major) < 14:
             report["older_majors"].append({"id": name, "version": version})
@@ -180,6 +182,8 @@ def render(report):
     for item in report["forced_upgrade"]:
         lines.append(f"FORCED UPGRADE  {item['id']}: Extended Support is disabled, AWS schedules "
                      "a major upgrade with downtime after 2027-02-28")
+    for item in report["unknown_version"]:
+        lines.append(f"CHECK VERSION  {item['id']}: engine version missing, so it may be PostgreSQL 14")
     for item in report["older_majors"]:
         lines.append(f"OLDER MAJOR  {item['id']}: PostgreSQL {item['version']} is not priced here")
     return "\n".join(lines)

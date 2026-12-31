@@ -1,0 +1,7 @@
+{
+  "source": {
+    "spec": "v2.14.22 new-skill pick (2026-12-31): daily friction for agent harness users, sourced from published evidence cited in references/",
+    "build_pattern": "One deterministic stdlib script with typed exit codes, --sample and --output json; adversarial pass recorded in references",
+    "distinct_from": "see SKILL.md metadata.distinct_from"
+  }
+}

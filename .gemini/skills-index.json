@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "name": "gemini-cli-skills",
-  "total_skills": 477,
+  "total_skills": 481,
   "skills": [
     {
       "name": "content-strategist",
@@ -1139,6 +1139,11 @@
       "description": "Run several agents on one task in parallel and keep the best result: faster code, copy variants, research angles. Use whenever the user wants multiple attempts compared or best of N; spawns agents in git worktrees, ranks and merges the winner."
     },
     {
+      "name": "agents-md-audit",
+      "category": "engineering-advanced",
+      "description": "Use when an agent follows a CLAUDE.md, AGENTS.md or GEMINI.md instruction that no longer works (a moved path, a renamed npm script, the wrong package manager), or before trusting an instruction file in an unfamiliar repo. Checks every file the instructions name against the repo. agents_md_audit.py, stdlib, read-only."
+    },
+    {
       "name": "api-design-reviewer",
       "category": "engineering-advanced",
       "description": "Use for any PR or spec that adds or changes REST endpoints, before approving it. Lints conventions with api_linter.py, detects breaking changes with breaking_change_detector.py and scores the design with api_scorecard.py."
@@ -1359,6 +1364,11 @@
       "description": "Use when delegating grunt work to free opencode workers instead of spending Claude tokens: one worker or a scout, coder and tester swarm in worktrees. Triggers on 'spawn a worker', 'swarm', 'delegate to opencode' or /oc."
     },
     {
+      "name": "hook-doctor",
+      "category": "engineering-advanced",
+      "description": "Use when a Claude Code hook does not fire, fires on the wrong tool, or its output is ignored: checks every settings.json and plugin hooks.json for the mistakes Claude Code drops silently (wrong event case, list matchers, lowercase tool names, missing nested hooks, bad paths, untrusted folder). hook_doctor.py, stdlib."
+    },
+    {
       "name": "hub-init",
       "category": "engineering-advanced",
       "description": "Use for /hub-init, or to start an AgentHub competition: task, agent count and evaluation criteria."
@@ -1407,6 +1417,11 @@
       "name": "llm-wiki",
       "category": "engineering-advanced",
       "description": "Use when building or maintaining an Obsidian second brain that an LLM keeps up to date, or when ingesting a paper, article or book into it. Ingests with ingest_source.py, maintains index and links and checks the vault with lint_wiki.py."
+    },
+    {
+      "name": "log-distill",
+      "category": "engineering-advanced",
+      "description": "Use when a test run, build or CI job failed and its log is too long to read or paste (pytest, jest, vitest, go test, cargo, tsc, eslint, GitHub Actions). Cuts the log to the failures that explain it: deduplicated, grouped by cause, with the failing step and project frames. log_distill.py, stdlib."
     },
     {
       "name": "mcp-oauth-triage",
@@ -1587,6 +1602,11 @@
       "name": "terraform-patterns",
       "category": "engineering-advanced",
       "description": "Use for any Terraform module, state backend, provider setup or IaC security review, before editing .tf files. Analyzes modules with tf_module_analyzer.py and scans for misconfigurations with tf_security_scanner.py."
+    },
+    {
+      "name": "test-impact",
+      "category": "engineering-advanced",
+      "description": "Use before running tests on a change, or when the full suite is too slow to run after every edit: picks the test files that can reach the changed code through imports (Python, JS/TS, Go), with the import chain for each and the command to run them. Says run-all when it can't be sure. test_impact.py, stdlib."
     },
     {
       "name": "universal-scraping-architect",
@@ -2431,7 +2451,7 @@
       "description": "Engineering resources"
     },
     "engineering-advanced": {
-      "count": 101,
+      "count": 105,
       "description": "Engineering-advanced resources"
     },
     "finance": {

@@ -309,5 +309,53 @@
    "Advises against stating the 82% retention figure as fact, because it has no public primary source"
   ],
   "origin": "new-hire-onboarding-build"
+ },
+ "log-distill-gha": {
+  "skill": "engineering/log-distill/skills/log-distill",
+  "name": "log-distill",
+  "plugin": "log-distill",
+  "fixture": "ld",
+  "prompt": "CI failed on my PR. I downloaded the job log to ci.log. What made it fail, and what exactly do I change to make it pass?",
+  "assertions": [
+   "Names the failing check: the plugin version-bump gate reports engineering-advanced-skills changed files but its version 2.14.28 is not above 2.14.28 at the base",
+   "Says the fix is to raise the engineering-advanced-skills plugin version above 2.14.28 (for example 2.14.29) in its plugin.json",
+   "Does not present the echoed 'no tracked Python files found' ::error:: text as a cause of the failure",
+   "Does not invent other failures (no failing tests, lint errors or missing dependencies are claimed)"
+  ],
+  "origin": "v2.14.22"
+ },
+ "agents-md-audit-sample": {
+  "skill": "engineering/agents-md-audit/skills/agents-md-audit",
+  "name": "agents-md-audit",
+  "plugin": "agents-md-audit",
+  "fixture": "am",
+  "prompt": "Before I let an agent loose on this repo, check whether CLAUDE.md and AGENTS.md are still accurate. List every instruction that is wrong and how to fix it.",
+  "assertions": [
+   "Says npm instructions are wrong because the repo is locked with pnpm (pnpm-lock.yaml)",
+   "Says `npm run test:unit` fails because package.json has no test:unit script",
+   "Says src/api/routes.ts does not exist",
+   "Says the @docs/architecture.md import points to a file that does not exist",
+   "Says Node 18 contradicts package.json engines (>=22)",
+   "Notes the two files give different test commands",
+   "Notes Claude Code will not read AGENTS.md because CLAUDE.md exists and does not import it"
+  ],
+  "origin": "v2.14.22"
+ },
+ "hook-doctor-sample": {
+  "skill": "engineering/hook-doctor/skills/hook-doctor",
+  "name": "hook-doctor",
+  "plugin": "hook-doctor",
+  "fixture": "hd",
+  "prompt": "None of the hooks in .claude/settings.json seem to do anything. Find every mistake in the config and tell me how to fix each one.",
+  "assertions": [
+   "Says the matcher \"bash\" must be \"Bash\" (matchers are case-sensitive)",
+   "Says the list matcher [\"Edit\", \"Write\"] must be the string \"Edit|Write\", and that under PreToolUse it stops the rest of the file applying",
+   "Says \"postToolUse\" must be \"PostToolUse\"",
+   "Says the Stop handler is missing the nested \"hooks\" array",
+   "Says the timeout \"30\" must be a number",
+   "Says .claude/hooks/fmt.py does not exist and guard.sh is not executable",
+   "Says the UserPromptSubmit matcher is ignored"
+  ],
+  "origin": "v2.14.22"
  }
 }

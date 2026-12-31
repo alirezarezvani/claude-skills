@@ -1,0 +1,1 @@
+{"name": "demo", "scripts": {"test": "vitest run", "lint": "eslint .", "dev": "vite"}, "engines": {"node": ">=22"}}

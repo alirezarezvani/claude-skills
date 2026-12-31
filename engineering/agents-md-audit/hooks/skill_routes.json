@@ -1,0 +1,18 @@
+{
+  "plugin": "agents-md-audit",
+  "note": "Patterns for hooks/skill_router.py. High precision first: a missed prompt costs nothing, a wrong hint costs attention.",
+  "routes": [
+    {
+      "skill": "agents-md-audit",
+      "why": "an agent follows a CLAUDE.md, AGENTS.md or GEMINI.md instruction that no longer works, or before trusting one in an unfamiliar repo",
+      "any": [
+        "\\b(claude\\.md|agents\\.md|gemini\\.md|copilot-instructions)\\b.{0,60}\\b(stale|outdated|out of date|wrong|old|lying|audit|check|still (accurate|correct|valid)|drift\\w*)\\b",
+        "\\b(stale|outdated|out of date|wrong)\\b.{0,40}\\b(claude\\.md|agents\\.md|gemini\\.md|instruction files?)\\b",
+        "\\b(agent|claude|codex)\\b.{0,30}\\bkeeps? (using|running|following)\\b.{0,40}\\b(old|wrong|outdated|deleted|renamed)\\b"
+      ],
+      "not": [
+        "\\b(write|create|generate|draft|init\\w*) (a |an |my |the )?(new )?(claude\\.md|agents\\.md)\\b"
+      ]
+    }
+  ]
+}

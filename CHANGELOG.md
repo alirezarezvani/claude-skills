@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.14.21] - 2026-12-31 — rds-pg14-audit, data-broker-removal, metric-contracts, new-hire-onboarding and 14 community fixes
+
 ### Added
 - **rds-pg14-audit** (engineering-advanced-skills, community, thanks @stephanet88): finds PostgreSQL 14 databases on Amazon RDS and Aurora from Terraform, CDK, CloudFormation or `describe-db-instances` JSON, and prices the RDS Extended Support surcharge that starts on 1 March 2027 (standard support ends 28 February 2027, enrollment is on by default) with `pg14_surcharge.py`, offline and stdlib only (#1221).
 - **data-broker-removal** (ra-qm-skills): helps a person find their own listings on data-broker and people-search sites and draft GDPR, UK GDPR or CCPA removal requests for the US with California, the UK, the EU/EEA and Sweden. It drafts only: the person sends every request. Ships `request_letter.py` (erasure, objection, ID-pushback, opt-out and delete letters that warn on new personal data) and `followup_log.py` (statutory deadlines per request) (#1202 via #1203, thanks @mh-mansouri).

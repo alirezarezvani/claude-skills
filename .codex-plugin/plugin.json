@@ -1,6 +1,6 @@
 {
   "name": "claude-code-skills",
-  "version": "2.14.20",
+  "version": "2.14.21",
   "description": "441 production-ready skills across 21 domains — engineering, marketing, product, compliance, C-level advisory, research, business operations, and more. 890 Python tools, 995 reference guides, 139 agents (cs-* + personas), 193 slash commands, 123 marketplace plugins. The largest open-source skills library for AI coding agents.",
   "author": {
     "name": "Alireza Rezvani",

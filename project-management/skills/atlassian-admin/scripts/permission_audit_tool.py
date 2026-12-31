@@ -46,6 +46,20 @@ RECOMMENDED_GROUP_ONLY_PERMISSIONS = {
     "edit_all_comments",
 }
 
+# Default groups that hold every licensed user (or, for "anyone", the public).
+# A sensitive permission granted to one of these is granted to everyone.
+BROAD_GROUPS = {
+    "anyone",
+    "jira-users",
+    "jira-software-users",
+    "jira-servicemanagement-users",
+    "jira-core-users",
+    "confluence-users",
+    "users",
+    "all-users",
+    "org-all-employees",
+}
+
 SEVERITY_WEIGHTS = {
     "critical": 25,
     "high": 15,
@@ -90,6 +104,28 @@ def check_over_permissioned_groups(
                                f"in scheme '{scheme_name}': {', '.join(sorted(admin_perms))}. "
                                f"Review if all are necessary.",
                 })
+
+            if group.lower() in BROAD_GROUPS:
+                for perm in sorted(admin_perms):
+                    findings.append({
+                        "rule": "sensitive_permission_to_broad_group",
+                        "severity": "critical" if group.lower() == "anyone" else "high",
+                        "scheme": scheme_name,
+                        "group": group,
+                        "message": f"Sensitive permission '{perm}' is granted to '{group}' in "
+                                   f"'{scheme_name}', which holds every user. Grant it to a "
+                                   f"named role or a small admin group instead.",
+                    })
+                if group.lower() == "anyone" and "browse_projects" in perms:
+                    findings.append({
+                        "rule": "anonymous_browse",
+                        "severity": "high",
+                        "scheme": scheme_name,
+                        "group": group,
+                        "message": f"'browse_projects' is granted to 'anyone' in '{scheme_name}': "
+                                   f"issues are readable without logging in. Confirm the "
+                                   f"project is meant to be public.",
+                    })
 
             if "system_admin" in perms or "administer_jira" in perms:
                 findings.append({
@@ -340,6 +376,10 @@ def _generate_remediations(findings: List[Dict[str, str]]) -> List[str]:
 
         if rule == "over_permissioned_group":
             remediations.append("Review and reduce sensitive permissions for over-permissioned groups. Apply principle of least privilege.")
+        elif rule == "sensitive_permission_to_broad_group":
+            remediations.append("Remove sensitive permissions from default all-user groups (jira-users, confluence-users, anyone) and grant them to project roles or a small admin group.")
+        elif rule == "anonymous_browse":
+            remediations.append("Remove 'anyone' from Browse Projects unless the project is meant to be public; anonymous access exposes every issue.")
         elif rule == "admin_access_warning":
             remediations.append("Audit admin group membership. Limit system/Jira admin access to essential personnel only.")
         elif rule == "direct_user_permission":

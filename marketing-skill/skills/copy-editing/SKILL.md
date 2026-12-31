@@ -159,6 +159,21 @@ This iterative process ensures each edit doesn't create new problems while respe
 
 ---
 
+## Run the tools
+
+Score a draft before and after the sweeps, so the edit is measured, not felt:
+
+```bash
+python3 scripts/readability_scorer.py --file draft.txt          # Flesch, grade level, passive voice, adverbs, filler
+python3 scripts/readability_scorer.py --file draft.txt --json   # same, for diffing two versions
+python3 scripts/ai_content_detector.py draft.txt                # 0-20 human, 21-50 mixed, 51-100 likely AI
+python3 scripts/ai_content_detector.py --demo                   # see a flagged example first
+```
+
+`--demo` on the detector scores 59.3/100 (LIKELY_AI) and lists the phrases behind the score
+("in today's digital landscape", "delve into", "game-changer"). Cut those in Sweep 1, re-run,
+and report both scores. Marketing copy should land at Flesch 60-80.
+
 ## References
 
 - [Plain English Alternatives](references/plain-english-alternatives.md): Replace complex words with simpler alternatives

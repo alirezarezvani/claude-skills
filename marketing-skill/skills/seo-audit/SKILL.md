@@ -90,6 +90,17 @@ Same format as above
 
 ---
 
+## Run the tools
+
+```bash
+python3 scripts/seo_checker.py --file page.html        # on-page checks for one page
+python3 scripts/seo_health_scorer.py --checks checks.json --json   # weighted site score from your check results
+python3 scripts/seo_health_scorer.py --demo            # sample report
+```
+
+`--demo` scores 63.4/100 (grade C, 12 pass, 7 warn, 5 fail) and shows the weakest
+categories first (AI readiness 25/100, on-page 40/100). Lead the audit report with those.
+
 ## References
 
 - [SEO Audit Reference](references/seo-audit-reference.md): Full audit framework, scoring, and remediation patterns

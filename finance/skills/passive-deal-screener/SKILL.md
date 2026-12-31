@@ -118,6 +118,20 @@ return story? **"Pass as presented — insufficient disclosure"** + the re-scree
 **JSON:** emit the artifact object, not Markdown
 — `deal_snapshot`, `return_metrics`, `fee_stack`, `structure_analysis`, `red_flags[]`, `missing_disclosures[]`, `gp_operator_signals`, `questions_to_ask[]`, `overall_verdict`, `notice`.
 
+## Run the tools
+
+```bash
+python3 scripts/fee_drag_calculator.py --gross-irr 15 --hold-years 5 --mgmt-fee 2 --carry 20 --hurdle 8
+python3 scripts/benchmark_comparator.py --deal-type industrial --net-irr 9.7 --hold-years 5
+python3 scripts/benchmark_comparator.py --list-types
+```
+
+Percentages are whole numbers (`15` = 15%). A term you leave out is filled with a demo
+default and printed as `ASSUMED`; each one is a disclosure gap for the report. The first
+command nets about 9.7% to the LP (531 bps/yr fee drag); the second compares that with
+the VNQ REIT comparator (478 bps premium against a ~300-400 bps illiquidity hurdle for a
+5-year lock-up: CLEARS comfortably). Add `--json` to either for structured output.
+
 ## Cross-References
 - **financial-analyst** — corporate-finance ratios, DCF, forecasting; NOT LP deal screening or waterfalls.
 - **business-investment-advisor** — generic investment analysis; NOT the LP fee-stack / waterfall / red-flag lens.

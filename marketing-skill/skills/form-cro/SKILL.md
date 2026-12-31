@@ -173,6 +173,17 @@ Ideas to A/B test with expected outcomes
 
 ---
 
+## Run the tool
+
+```bash
+python3 scripts/form_field_analyzer.py form.html          # score every form on the page
+python3 scripts/form_field_analyzer.py form.html --json
+python3 scripts/form_field_analyzer.py                    # demo: sample lead-capture form
+```
+
+The demo form (7 fields, 6 required, CTA "Submit") scores 50/100. Cut or defer fields the
+first conversion does not need and replace the generic CTA, then re-run to show the gain.
+
 ## Related Skills
 
 - **signup-flow-cro** — WHEN: the form being optimized is an account creation or trial registration form specifically. WHEN NOT: don't use signup-flow-cro for lead capture, contact, or demo request forms; form-cro is the right tool.

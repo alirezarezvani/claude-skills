@@ -165,6 +165,27 @@ Navigation: global search, keyboard shortcuts, in-app help.
 6. **Voice of Customer** — Top 3 review complaints (quoted or paraphrased)
 7. **Our Action Plan** — Quick wins, medium-term, strategic priorities; Appendix with raw data
 
+## Run the tool
+
+Score yourself and the competitors on the rubric (1-10 per dimension), then let
+`competitive_matrix_builder.py` rank, find gaps and weight what matters to the buyer:
+
+```bash
+cat > competitors.json <<'JSON'
+{"dimensions": ["pricing", "ux", "integrations"],
+ "your_product": {"name": "Us", "scores": {"pricing": 7, "ux": 8, "integrations": 4}},
+ "competitors": [
+   {"name": "Rival A", "scores": {"pricing": 5, "ux": 6, "integrations": 9}},
+   {"name": "Rival B", "scores": {"pricing": 8, "ux": 5, "integrations": 6}}]}
+JSON
+python3 scripts/competitive_matrix_builder.py competitors.json --weights integrations=2
+python3 scripts/competitive_matrix_builder.py competitors.json --format json --output matrix.json
+```
+
+With integrations weighted 2x this ranks Rival A first (69.4), Us last (52.8), and names
+the gap to close: `integrations: You=4, Best=9, Gap=-5 [HIGH priority]`, with UX as the
+lead to defend (+1.7 over average). Weight only dimensions the ICP said decide the deal.
+
 ## Related Skills
 
 - **Product Strategist** (`product-team/product-strategist/`) — Competitive insights feed OKR and strategy planning
